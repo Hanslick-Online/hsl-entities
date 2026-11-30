@@ -17,7 +17,7 @@ from config import BASEROW_URL, BASEROW_TOKEN, br_client
 LOBID_GND_URL = "https://lobid.org/gnd/{}.json"
 WIKIDATA_API_URL = "https://www.wikidata.org/w/api.php"
 TITLES_USER_AGENT = "hsl-entities (https://github.com/Hanslick-Online/hsl-entities)"
-PMB_API_URL = "https://pmb.acdh.oeaw.ac.at/apis/entities/entity/{}/"
+PMB_API_URL = "https://pmb.acdh.oeaw.ac.at/apis/api/entities/{}/{}/"
 PERSON_DATES_CACHE = Path("json_dumps/person_dates_cache.json")
 
 
@@ -492,17 +492,13 @@ def add_alternative_titles(
     )
     return data
 
-
 def _load_person_dates_cache(path=PERSON_DATES_CACHE):
-    """Load the authority-date cache, creating it if necessary."""
+    """Load the person-date cache, creating it if necessary."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
 
     if not path.exists():
-        path.write_text(
-            json.dumps({"gnd": {}, "wikidata": {}, "pmb": {}}, indent=2),
-            encoding="utf-8",
-        )
+        path.write_text("{}", encoding="utf-8")
 
     with path.open(encoding="utf-8") as f:
         return json.load(f)
@@ -518,28 +514,34 @@ def _save_person_dates_cache(cache, path=PERSON_DATES_CACHE):
     )
     temp_path.replace(path)
 
-
 def _get_cached_person_dates(cache, source, identifier, fetcher):
-    """Return cached dates or fetch and cache a new authority record."""
+    """Return cached dates or fetch and cache newly found dates."""
     identifier = str(identifier)
     source_cache = cache.setdefault(source, {})
 
-    if identifier in source_cache:
+    cached = source_cache.get(identifier, {})
+    if any(cached.get(field) for field in ("Geburtsdatum", "Todesdatum")):
         print(f"{source}: cache hit for {identifier}")
-        return source_cache[identifier]
+        return cached
 
     print(f"{source}: fetching {identifier}")
-
     result = fetcher(identifier)
 
-    # None means that the request failed. Do not cache failures.
-    if result is None:
+    # Do not cache failed lookups or empty results.
+    if not result or not any(
+        result.get(field) for field in ("Geburtsdatum", "Todesdatum")
+    ):
         return {}
 
-    source_cache[identifier] = result
+    # Persist only dates actually found.
+    source_cache[identifier] = {
+        field: result[field]
+        for field in ("Geburtsdatum", "Todesdatum")
+        if result.get(field)
+    }
     _save_person_dates_cache(cache)
 
-    return result
+    return source_cache[identifier]
 
 
 def _fetch_gnd_dates(gnd_id, attempts=3):
@@ -583,10 +585,7 @@ def _fetch_gnd_dates(gnd_id, attempts=3):
             sleep(2**attempt)
 
     print(f"GND unavailable for {gnd_id}. Trying fallback sources.")
-    return {
-        "Geburtsdatum": _complete_iso_date(record.get("dateOfBirth")),
-        "Todesdatum": _complete_iso_date(record.get("dateOfDeath")),
-    }
+    return None
 
 
 def _complete_iso_date(value):
@@ -675,7 +674,7 @@ def _fetch_wikidata_dates(qid):
 
 def _fetch_pmb_dates(pmb_id):
     """Fetch birth and death dates from a PMB person record."""
-    url = PMB_API_URL.format(pmb_id)
+    url = PMB_API_URL.format("person", pmb_id)
 
     try:
         r = requests.get(url, headers={"User-Agent": TITLES_USER_AGENT}, timeout=30)
@@ -695,103 +694,118 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
     """
     Fill Geburtsdatum and Todesdatum in a Baserow person table.
 
-    Lookup order:
-    1. GND
-    2. Wikidata
-    3. PMB
+    Cache entries are keyed by hsl_id and contain only the two date fields.
 
-    Existing dates are only overwritten if paramete --overwrite is passed.
+    Lookup order:
+    1. Cache
+    2. Existing Baserow values (unless overwrite=True)
+    3. GND
+    4. Wikidata
+    5. PMB
     """
+    cache = _load_person_dates_cache()
     table = _load_table_rows(br_table_id)
     br_rows_url = f"{BASEROW_URL}database/rows/table/{br_table_id}/"
-
-    gnd_cache = {}
-    wikidata_cache = {}
 
     updated_rows = 0
     updated_birth = 0
     updated_death = 0
 
     for row in table:
-
-        update = {}
+        hsl_id = str(row["hsl_id"])
         birth = row.get("Geburtsdatum")
         death = row.get("Todesdatum")
 
-        if not overwrite and birth and death:
-            continue
+        cached = cache.get(hsl_id, {})
 
-        missing_birth = overwrite or not birth
-        missing_death = overwrite or not death
+        # Start with cached dates.
+        dates = {
+            "Geburtsdatum": cached.get("Geburtsdatum"),
+            "Todesdatum": cached.get("Todesdatum"),
+        }
 
-        dates = {}
+        # Preserve existing Baserow values unless overwrite=True.
+        if not overwrite:
+            if birth:
+                dates["Geburtsdatum"] = birth
+            if death:
+                dates["Todesdatum"] = death
 
-        # 1. GND
-        gnd_url = row.get("gnd") or ""
+        # 1. GND: fetch only dates still missing.
+        if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
+            gnd_url = row.get("gnd") or ""
 
-        if gnd_url:
-            try:
-                gnd_id = get_norm_id(gnd_url)
+            if gnd_url:
+                try:
+                    gnd_id = get_norm_id(gnd_url)
+                    gnd_dates = _fetch_gnd_dates(gnd_id)
 
-                if gnd_id not in gnd_cache:
-                    gnd_cache[gnd_id] = _fetch_gnd_dates(gnd_id)
+                    if gnd_dates:
+                        for field in ("Geburtsdatum", "Todesdatum"):
+                            if not dates[field] and gnd_dates.get(field):
+                                dates[field] = gnd_dates[field]
+
                     sleep(sleep_seconds)
 
-                dates.update(gnd_cache[gnd_id])
+                except Exception as err:
+                    print(f"GND processing error: {err}")
 
-            except Exception as err:
-                print(f"GND processing error: {err}")
+        # 2. Wikidata: fetch only dates still missing.
+        if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
+            wikidata_url = row.get("wikidata") or ""
 
-        # 2. Wikidata: fill only dates still missing.
-        wikidata_url = row.get("wikidata") or ""
-
-        if (
-            missing_birth
-            and not dates.get("Geburtsdatum")
-            or (missing_death and not dates.get("Todesdatum"))
-        ):
             if wikidata_url:
                 try:
                     qid = normalize_wikidata_id(wikidata_url)
+                    wd_dates = _fetch_wikidata_dates(qid)
 
-                    if qid not in wikidata_cache:
-                        wikidata_cache[qid] = _fetch_wikidata_dates(qid)
-                        sleep(sleep_seconds)
+                    if wd_dates:
+                        for field in ("Geburtsdatum", "Todesdatum"):
+                            if not dates[field] and wd_dates.get(field):
+                                dates[field] = wd_dates[field]
 
-                    wd_dates = wikidata_cache[qid]
-
-                    for field, value in wd_dates.items():
-                        if not dates.get(field):
-                            dates[field] = value
+                    sleep(sleep_seconds)
 
                 except Exception as err:
                     print(f"Wikidata processing error: {err}")
-        # 3. PMB: fill any dates still missing.
-        if (missing_birth and not dates.get("Geburtsdatum")) or (
-            missing_death and not dates.get("Todesdatum")
-        ):
+
+        # 3. PMB: fetch only dates still missing.
+        if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
             pmb_url = row.get("pmb") or ""
 
             if pmb_url:
                 try:
                     pmb_id = get_norm_id(pmb_url)
-
                     pmb_dates = _fetch_pmb_dates(pmb_id)
 
-                    for field, value in pmb_dates.items():
-                        if not dates.get(field):
-                            dates[field] = value
+                    if pmb_dates:
+                        for field in ("Geburtsdatum", "Todesdatum"):
+                            if not dates[field] and pmb_dates.get(field):
+                                dates[field] = pmb_dates[field]
 
                     sleep(sleep_seconds)
 
                 except Exception as err:
                     print(f"PMB processing error: {err}")
 
-        # Update only previously empty fields.
-        if missing_birth and dates.get("Geburtsdatum"):
+        # Save resolved dates under hsl_id, regardless of their source.
+        cache_entry = {
+            field: dates[field]
+            for field in ("Geburtsdatum", "Todesdatum")
+            if dates.get(field)
+        }
+
+        if cache_entry and cache_entry != cached:
+            cache[hsl_id] = cache_entry
+            _save_person_dates_cache(cache)
+
+        # Update only previously empty fields, unless overwrite=True.
+        update = {}
+
+        if dates["Geburtsdatum"] and (overwrite or not birth):
             update["Geburtsdatum"] = dates["Geburtsdatum"]
 
-        if missing_death and dates.get("Todesdatum"):
+        if dates["Todesdatum"] and (overwrite or not death):
             update["Todesdatum"] = dates["Todesdatum"]
 
         if not update:
@@ -816,7 +830,7 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
             updated_birth += "Geburtsdatum" in update
             updated_death += "Todesdatum" in update
 
-            print(f"Row {row_id}: {update}")
+            print(f"Row {row_id} (hsl_id {hsl_id}): {update}")
 
         except Exception as err:
             print(f"Failed to update row {row_id}: {err}")

@@ -4,7 +4,7 @@ import argparse
 from baserow_utils import fill_person_dates
 
 
-TABLE_ID = "1499"
+TABLE_ID = "1498"
 
 parser = argparse.ArgumentParser()
 parser.add_argument(
