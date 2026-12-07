@@ -651,16 +651,9 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4039880-8</idno>
                </place>
                <place xml:id="hsl_place_id_39" resp="#awilfing" cert="high">
-                  <settlement type="P">
-                     <placeName type="main">München</placeName>
-                  </settlement>
-                  <desc type="entity_type">city, village,...</desc>
-                  <country>DE, Germany</country>
-                  <location type="coords">
-                     <geo>48.13743, 11.57549</geo>
-                  </location>
-                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2867714/</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q32664319</idno>
+                  <placeName type="main">München</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/6559171/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1726</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4127793-4</idno>
                </place>
                <place xml:id="hsl_place_id_40" resp="#awilfing" cert="high">
@@ -12293,6 +12286,25 @@
                   <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2769110/</idno>
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q671367</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4045105-7</idno>
+               </place>
+               <place xml:id="hsl_place_id_1712" resp="#awilfing" cert="high">
+                  <placeName type="main">Pommern</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3088388/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q104520</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4046744-2</idno>
+               </place>
+               <place xml:id="hsl_place_id_1713" resp="#awilfing" cert="high">
+                  <placeName type="main">Stargard</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3084840/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q106268</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4105583-4</idno>
+               </place>
+               <place xml:id="hsl_place_id_1714" resp="#awilfing" cert="high">
+                  <placeName type="main">Thessalía</placeName>
+                     <placeName type="alternative">Thessalien</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/6697809/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q166919</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4059850-0</idno>
                </place>
             </listPlace>
          </div>
