@@ -804,21 +804,29 @@ def _fetch_oebl_dates(url):
     return _parse_oebl_dates(html) if html else None
 
 
+# Hyphen, en dash, and em dash are all used as birth-death range separators.
+_DASH_CHARS = "-\u2013\u2014"
+_DASH_RE = f"[{_DASH_CHARS}]"
+_DATE_LIKE_RE = re.compile(
+    rf"[0-9]{{4}}|[0-9]{{1,2}}\s*[./{_DASH_CHARS}]\s*[0-9]{{1,2}}"
+)
+
+
 def _parse_lifespan(value):
     """Return birth and death years from a year range, or False for unknowns."""
     if not isinstance(value, str):
         return False, False
 
-    match = re.fullmatch(r"\s*([0-9]{4})\s*-\s*([0-9]{4})\s*", value)
+    match = re.fullmatch(rf"\s*([0-9]{{4}})\s*{_DASH_RE}\s*([0-9]{{4}})\s*", value)
     if match:
         return match.group(1), match.group(2)
 
-    match = re.fullmatch(r"\s*([0-9]{4})\s*-\s*(.*?)\s*", value)
-    if match and not re.search(r"[0-9]{4}|[0-9]{1,2}\s*[./-]\s*[0-9]{1,2}", match.group(2)):
+    match = re.fullmatch(rf"\s*([0-9]{{4}})\s*{_DASH_RE}\s*(.*?)\s*", value)
+    if match and not _DATE_LIKE_RE.search(match.group(2)):
         return match.group(1), False
 
-    match = re.fullmatch(r"\s*(.*?)\s*-\s*([0-9]{4})\s*", value)
-    if match and not re.search(r"[0-9]{4}|[0-9]{1,2}\s*[./-]\s*[0-9]{1,2}", match.group(1)):
+    match = re.fullmatch(rf"\s*(.*?)\s*{_DASH_RE}\s*([0-9]{{4}})\s*", value)
+    if match and not _DATE_LIKE_RE.search(match.group(1)):
         return False, match.group(2)
 
     return False, False
@@ -830,7 +838,7 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
 
     Cache entries are keyed by hsl_id and contain only the two date fields.
 
-    Check available years in lebensdatum against each candidate date.
+    Check available years in lebensdaten against each candidate date.
     Missing or unparseable years do not restrict lookups. Existing Baserow
     dates are preserved unless overwrite=True.
 
@@ -848,7 +856,7 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
         hsl_id = str(row["hsl_id"])
         birth = row.get("Geburtsdatum")
         death = row.get("Todesdatum")
-        birth_year, death_year = _parse_lifespan(row.get("lebensdatum"))
+        birth_year, death_year = _parse_lifespan(row.get("lebensdaten"))
         years = {"Geburtsdatum": birth_year, "Todesdatum": death_year}
 
         cached = cache.get(hsl_id, {})
@@ -865,7 +873,7 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
                     if not date or date[:4] != years[field]:
                         print(
                             f"{source}: {field} {candidate} does not match "
-                            f"lebensdatum year {years[field]} for {hsl_id}"
+                            f"lebensdaten year {years[field]} for {hsl_id}"
                         )
                         continue
                 dates[field] = candidate
