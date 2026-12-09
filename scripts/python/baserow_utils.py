@@ -1,6 +1,7 @@
 import requests
 import geocoder
 import json
+import re
 from pathlib import Path
 from time import sleep
 from acdh_id_reconciler import (
@@ -690,18 +691,150 @@ def _fetch_pmb_dates(pmb_id):
     }
 
 
+def _fetch_html(url, attempts=3):
+    """Fetch a page's HTML, retrying transient errors."""
+    for attempt in range(attempts):
+        try:
+            r = requests.get(url, headers={"User-Agent": TITLES_USER_AGENT}, timeout=30)
+            r.raise_for_status()
+            return r.text
+
+        except requests.exceptions.HTTPError as err:
+            status = err.response.status_code
+
+            if status not in (429, 500, 502, 503, 504):
+                print(f"Lookup failed for {url}: {err}")
+                return None
+
+            print(f"Server error ({status}) for {url}, attempt {attempt + 1}/{attempts}")
+
+        except requests.exceptions.RequestException as err:
+            print(f"Connection error for {url}, attempt {attempt + 1}/{attempts}: {err}")
+
+        if attempt < attempts - 1:
+            sleep(2**attempt)
+
+    print(f"Unavailable: {url}.")
+    return None
+
+
+def _parse_oeml_dates(html):
+    """Parse Geburtsdatum and Todesdatum from an OEML biography page."""
+    if not html:
+        return {}
+
+    result = {}
+
+    # OEML pages embed RDFa dates as hidden ISO-formatted spans.
+    patterns = {
+        "Geburtsdatum": r'property="schema:birthDate[^"]*"[^>]*>([^<]*)<',
+        "Todesdatum": r'property="schema:deathDate[^"]*"[^>]*>([^<]*)<',
+    }
+
+    for field, pattern in patterns.items():
+        match = re.search(pattern, html)
+        if not match:
+            continue
+
+        # Some records contain a stray space, e.g. "1829 -11-16".
+        raw = re.sub(r"\s+", "", match.group(1))
+        date = _complete_iso_date(raw)
+
+        if date:
+            result[field] = date
+
+    return result
+
+
+def _fetch_oeml_dates(url):
+    """Fetch birth and death dates from an OEML biography page."""
+    if not url:
+        return None
+
+    html = _fetch_html(url)
+    return _parse_oeml_dates(html) if html else None
+
+
+# Matches German "d. m. yyyy" dates, e.g. "23. 2. 1865".
+_OEBL_DATE_RE = re.compile(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})")
+
+
+def _parse_oebl_dates(html):
+    """Parse Geburtsdatum and Todesdatum from an OEBL biography page."""
+    if not html:
+        return {}
+
+    # The lead sentence with birth/death info is the first "lemmatext" span.
+    match = re.search(r'<span class="lemmatext">(.*?)</span>', html, re.DOTALL)
+    if not match:
+        return {}
+
+    text = match.group(1)
+    result = {}
+
+    # Birth is marked by "Geb." or "*"; death by "gest." or "†".
+    segments = {
+        "Geburtsdatum": re.search(r"(?:Geb\.|\*)(.*?)(?=gest\.|†|$)", text, re.DOTALL),
+        "Todesdatum": re.search(r"(?:gest\.|†)(.*?)(?=;|$)", text, re.DOTALL),
+    }
+
+    for field, segment in segments.items():
+        if not segment:
+            continue
+
+        date_match = _OEBL_DATE_RE.search(segment.group(1))
+        if not date_match:
+            continue
+
+        day, month, year = date_match.groups()
+        date = _complete_iso_date(f"{year}-{int(month):02d}-{int(day):02d}")
+
+        if date:
+            result[field] = date
+
+    return result
+
+
+def _fetch_oebl_dates(url):
+    """Fetch birth and death dates from an OEBL biography page."""
+    if not url:
+        return None
+
+    html = _fetch_html(url)
+    return _parse_oebl_dates(html) if html else None
+
+
+def _parse_lifespan(value):
+    """Return birth and death years from a year range, or False for unknowns."""
+    if not isinstance(value, str):
+        return False, False
+
+    match = re.fullmatch(r"\s*([0-9]{4})\s*-\s*([0-9]{4})\s*", value)
+    if match:
+        return match.group(1), match.group(2)
+
+    match = re.fullmatch(r"\s*([0-9]{4})\s*-\s*(.*?)\s*", value)
+    if match and not re.search(r"[0-9]{4}|[0-9]{1,2}\s*[./-]\s*[0-9]{1,2}", match.group(2)):
+        return match.group(1), False
+
+    match = re.fullmatch(r"\s*(.*?)\s*-\s*([0-9]{4})\s*", value)
+    if match and not re.search(r"[0-9]{4}|[0-9]{1,2}\s*[./-]\s*[0-9]{1,2}", match.group(1)):
+        return False, match.group(2)
+
+    return False, False
+
+
 def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
     """
     Fill Geburtsdatum and Todesdatum in a Baserow person table.
 
     Cache entries are keyed by hsl_id and contain only the two date fields.
 
-    Lookup order:
-    1. Cache
-    2. Existing Baserow values (unless overwrite=True)
-    3. GND
-    4. Wikidata
-    5. PMB
+    Check available years in lebensdatum against each candidate date.
+    Missing or unparseable years do not restrict lookups. Existing Baserow
+    dates are preserved unless overwrite=True.
+
+    Lookup order: cache, OEML, OEBL, PMB, GND, Wikidata.
     """
     cache = _load_person_dates_cache()
     table = _load_table_rows(br_table_id)
@@ -715,14 +848,29 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
         hsl_id = str(row["hsl_id"])
         birth = row.get("Geburtsdatum")
         death = row.get("Todesdatum")
+        birth_year, death_year = _parse_lifespan(row.get("lebensdatum"))
+        years = {"Geburtsdatum": birth_year, "Todesdatum": death_year}
 
         cached = cache.get(hsl_id, {})
 
-        # Start with cached dates.
-        dates = {
-            "Geburtsdatum": cached.get("Geburtsdatum"),
-            "Todesdatum": cached.get("Todesdatum"),
-        }
+        dates = {"Geburtsdatum": None, "Todesdatum": None}
+
+        def add_dates(candidates, source):
+            for field in dates:
+                candidate = candidates.get(field)
+                if dates[field] or not candidate:
+                    continue
+                if years[field]:
+                    date = _complete_iso_date(candidate)
+                    if not date or date[:4] != years[field]:
+                        print(
+                            f"{source}: {field} {candidate} does not match "
+                            f"lebensdatum year {years[field]} for {hsl_id}"
+                        )
+                        continue
+                dates[field] = candidate
+
+        add_dates(cached, "Cache")
 
         # Preserve existing Baserow values unless overwrite=True.
         if not overwrite:
@@ -731,43 +879,37 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
             if death:
                 dates["Todesdatum"] = death
 
-        # 1. GND: fetch only dates still missing.
+        # 1. OEML: fetch only dates still missing.
         if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
-            gnd_url = row.get("gnd") or ""
+            oeml_url = row.get("oeml") or ""
 
-            if gnd_url:
+            if oeml_url:
                 try:
-                    gnd_id = get_norm_id(gnd_url)
-                    gnd_dates = _fetch_gnd_dates(gnd_id)
+                    oeml_dates = _fetch_oeml_dates(oeml_url)
 
-                    if gnd_dates:
-                        for field in ("Geburtsdatum", "Todesdatum"):
-                            if not dates[field] and gnd_dates.get(field):
-                                dates[field] = gnd_dates[field]
+                    if oeml_dates:
+                        add_dates(oeml_dates, "OEML")
 
                     sleep(sleep_seconds)
 
                 except Exception as err:
-                    print(f"GND processing error: {err}")
+                    print(f"OEML processing error: {err}")
 
-        # 2. Wikidata: fetch only dates still missing.
+        # 2. OEBL: fetch only dates still missing.
         if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
-            wikidata_url = row.get("wikidata") or ""
+            oebl_url = row.get("oebl") or ""
 
-            if wikidata_url:
+            if oebl_url:
                 try:
-                    qid = normalize_wikidata_id(wikidata_url)
-                    wd_dates = _fetch_wikidata_dates(qid)
+                    oebl_dates = _fetch_oebl_dates(oebl_url)
 
-                    if wd_dates:
-                        for field in ("Geburtsdatum", "Todesdatum"):
-                            if not dates[field] and wd_dates.get(field):
-                                dates[field] = wd_dates[field]
+                    if oebl_dates:
+                        add_dates(oebl_dates, "OEBL")
 
                     sleep(sleep_seconds)
 
                 except Exception as err:
-                    print(f"Wikidata processing error: {err}")
+                    print(f"OEBL processing error: {err}")
 
         # 3. PMB: fetch only dates still missing.
         if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
@@ -779,14 +921,46 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
                     pmb_dates = _fetch_pmb_dates(pmb_id)
 
                     if pmb_dates:
-                        for field in ("Geburtsdatum", "Todesdatum"):
-                            if not dates[field] and pmb_dates.get(field):
-                                dates[field] = pmb_dates[field]
+                        add_dates(pmb_dates, "PMB")
 
                     sleep(sleep_seconds)
 
                 except Exception as err:
                     print(f"PMB processing error: {err}")
+
+        # 4. GND: fetch only dates still missing.
+        if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
+            gnd_url = row.get("gnd") or ""
+
+            if gnd_url:
+                try:
+                    gnd_id = get_norm_id(gnd_url)
+                    gnd_dates = _fetch_gnd_dates(gnd_id)
+
+                    if gnd_dates:
+                        add_dates(gnd_dates, "GND")
+
+                    sleep(sleep_seconds)
+
+                except Exception as err:
+                    print(f"GND processing error: {err}")
+
+        # 5. Wikidata: fetch only dates still missing.
+        if not dates["Geburtsdatum"] or not dates["Todesdatum"]:
+            wikidata_url = row.get("wikidata") or ""
+
+            if wikidata_url:
+                try:
+                    qid = normalize_wikidata_id(wikidata_url)
+                    wd_dates = _fetch_wikidata_dates(qid)
+
+                    if wd_dates:
+                        add_dates(wd_dates, "Wikidata")
+
+                    sleep(sleep_seconds)
+
+                except Exception as err:
+                    print(f"Wikidata processing error: {err}")
 
         # Save resolved dates under hsl_id, regardless of their source.
         cache_entry = {
