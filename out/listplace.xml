@@ -230,7 +230,7 @@
                      <geo>52.26594, 10.52673</geo>
                   </location>
                   <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2945024/</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q32067886</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2773</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4008065-1</idno>
                </place>
                <place xml:id="hsl_place_id_11" resp="#awilfing" cert="medium">
@@ -290,6 +290,7 @@
                <place xml:id="hsl_place_id_15" resp="#awilfing" cert="high">
                   <settlement type="P">
                      <placeName type="main">Dresden</placeName>
+                     <placeName type="alternative">Dressden</placeName>
                   </settlement>
                   <desc type="entity_type">city, village,...</desc>
                   <country>DE, Germany</country>
@@ -650,16 +651,9 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4039880-8</idno>
                </place>
                <place xml:id="hsl_place_id_39" resp="#awilfing" cert="high">
-                  <settlement type="P">
-                     <placeName type="main">München</placeName>
-                  </settlement>
-                  <desc type="entity_type">city, village,...</desc>
-                  <country>DE, Germany</country>
-                  <location type="coords">
-                     <geo>48.13743, 11.57549</geo>
-                  </location>
-                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2867714/</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q32664319</idno>
+                  <placeName type="main">München</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/6559171/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1726</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4127793-4</idno>
                </place>
                <place xml:id="hsl_place_id_40" resp="#awilfing" cert="high">
@@ -3421,7 +3415,7 @@
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q727</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4001783-7</idno>
                </place>
-               <place xml:id="hsl_place_id_273" resp="#awilfing" cert="medium">
+               <place xml:id="hsl_place_id_273" resp="#awilfing" cert="high">
                   <settlement type="P">
                      <placeName type="main">Den Haag</placeName>
                   </settlement>
@@ -3514,7 +3508,7 @@
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q1200</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4049795-1</idno>
                </place>
-               <place xml:id="hsl_place_id_280" resp="#awilfing" cert="medium">
+               <place xml:id="hsl_place_id_280" resp="#awilfing" cert="high">
                   <settlement type="P">
                      <placeName type="main">Endenich</placeName>
                   </settlement>
@@ -4284,7 +4278,7 @@
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q218</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4050939-4</idno>
                </place>
-               <place xml:id="hsl_place_id_342" resp="#awilfing" cert="medium">
+               <place xml:id="hsl_place_id_342" resp="#awilfing" cert="high">
                   <settlement type="A">
                      <placeName type="main">Srbija</placeName>
                      <placeName type="alternative">Serbien</placeName>
@@ -12194,6 +12188,123 @@
                   <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3186886/</idno>
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1435</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4108914-5</idno>
+               </place>
+               <place xml:id="hsl_place_id_1699" resp="#awilfing" cert="high">
+                  <placeName type="main">Martinswand</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2771851/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q54997284</idno>
+               </place>
+               <place xml:id="hsl_place_id_1700" resp="#awilfing" cert="high">
+                  <placeName type="main">Hohle Gasse</placeName>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1624016</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/7602688-7</idno>
+               </place>
+               <place xml:id="hsl_place_id_1701" resp="#awilfing" cert="high">
+                  <placeName type="main">Spittelberg, Wien</placeName>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1587233</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4808811-0</idno>
+               </place>
+               <place xml:id="hsl_place_id_1702" resp="#awilfing" cert="high">
+                  <placeName type="main">Wurstelprater</placeName>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3487269</idno>
+               </place>
+               <place xml:id="hsl_place_id_1703" resp="#awilfing" cert="high">
+                  <placeName type="main">Havlíčkův Brod</placeName>
+                     <placeName type="alternative">Deutschbrod</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3075919/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q954596</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1078073783</idno>
+               </place>
+               <place xml:id="hsl_place_id_1704" resp="#awilfing" cert="medium">
+                  <placeName type="main">Clapham</placeName>
+                  <country>GB, United Kingdom</country>
+                  <location type="coords">
+                     <geo>51.46224, -0.13759</geo>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2652951/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q146659</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1087434599</idno>
+               </place>
+               <place xml:id="hsl_place_id_1705" resp="#awilfing" cert="medium">
+                  <placeName type="main">República de Cuba</placeName>
+                     <placeName type="alternative">Cuba</placeName>
+                  <country>CU, Cuba</country>
+                  <location type="coords">
+                     <geo>22.00000, -79.50000</geo>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3562981/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q241</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4033340-1</idno>
+               </place>
+               <place xml:id="hsl_place_id_1706" resp="#awilfing" cert="medium">
+                  <placeName type="main">La Habana</placeName>
+                     <placeName type="alternative">Havana</placeName>
+                  <country>CU, Cuba</country>
+                  <location type="coords">
+                     <geo>23.13302, -82.38304</geo>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3553478/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1563</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4023865-9</idno>
+               </place>
+               <place xml:id="hsl_place_id_1707" resp="#awilfing" cert="medium">
+                  <placeName type="main">Berner Alpen</placeName>
+                  <country>CH, Switzerland</country>
+                  <location type="coords">
+                     <geo>46.41667, 7.75000</geo>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2661549/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q327221</idno>
+                  <idno type="URI" subtype="GND">https://www.wikidata.org/wiki/Q327221</idno>
+               </place>
+               <place xml:id="hsl_place_id_1708" resp="#awilfing" cert="high">
+                  <placeName type="main">Republika Balgarija</placeName>
+                     <placeName type="alternative">Bulgarien</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/732800/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q219</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4008866-2</idno>
+               </place>
+               <place xml:id="hsl_place_id_1709" resp="#awilfing" cert="high">
+                  <placeName type="main">Heiligenkreuz</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/7871707/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q665159</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4024051-4</idno>
+               </place>
+               <place xml:id="hsl_place_id_1710" resp="#awilfing" cert="high">
+                  <placeName type="main">Maria Schutz</placeName>
+                     <placeName type="alternative">Maria-Schutz</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2771904/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1896302</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4378323-5</idno>
+               </place>
+               <place xml:id="hsl_place_id_1711" resp="#awilfing" cert="medium">
+                  <placeName type="main">Perchtoldsdorf</placeName>
+                  <country>AT, Austria</country>
+                  <location type="coords">
+                     <geo>48.11935, 16.26607</geo>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2769110/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q671367</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4045105-7</idno>
+               </place>
+               <place xml:id="hsl_place_id_1712" resp="#awilfing" cert="high">
+                  <placeName type="main">Pommern</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3088388/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q104520</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4046744-2</idno>
+               </place>
+               <place xml:id="hsl_place_id_1713" resp="#awilfing" cert="high">
+                  <placeName type="main">Stargard</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3084840/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q106268</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4105583-4</idno>
+               </place>
+               <place xml:id="hsl_place_id_1714" resp="#awilfing" cert="high">
+                  <placeName type="main">Thessalía</placeName>
+                     <placeName type="alternative">Thessalien</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/6697809/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q166919</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4059850-0</idno>
                </place>
             </listPlace>
          </div>
