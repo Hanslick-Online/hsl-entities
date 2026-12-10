@@ -605,6 +605,21 @@ def _complete_iso_date(value):
         return None
 
 
+def _candidate_year(value):
+    """Return the 4-digit year of a value that is either a complete
+    YYYY-MM-DD date or a bare YYYY year, otherwise None."""
+    if not value:
+        return None
+
+    value = str(value).strip()
+
+    if re.fullmatch(r"[0-9]{4}", value):
+        return value
+
+    date = _complete_iso_date(value)
+    return date[:4] if date else None
+
+
 def _fetch_wikidata_dates(qid):
     """Fetch complete dates of birth and death from Wikidata."""
     params = {
@@ -842,7 +857,10 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
     Missing or unparseable years do not restrict lookups. Existing Baserow
     dates are preserved unless overwrite=True.
 
-    Lookup order: cache, OEML, OEBL, PMB, GND, Wikidata.
+    Lookup order: cache, OEML, OEBL, PMB, GND, Wikidata. If only one of the
+    two fields could be resolved from those sources and lebensdaten provides
+    a year for the other, that field is filled with the bare YYYY year
+    instead of a full ISO date.
     """
     cache = _load_person_dates_cache()
     table = _load_table_rows(br_table_id)
@@ -869,8 +887,8 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
                 if dates[field] or not candidate:
                     continue
                 if years[field]:
-                    date = _complete_iso_date(candidate)
-                    if not date or date[:4] != years[field]:
+                    candidate_year = _candidate_year(candidate)
+                    if not candidate_year or candidate_year != years[field]:
                         print(
                             f"{source}: {field} {candidate} does not match "
                             f"lebensdaten year {years[field]} for {hsl_id}"
@@ -969,6 +987,14 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
 
                 except Exception as err:
                     print(f"Wikidata processing error: {err}")
+
+        # 6. Fallback: if exactly one field could not be resolved from any
+        # source but the other one could, use the known lebensdaten year
+        # (YYYY only, not a full date) to fill the unresolved field.
+        if dates["Geburtsdatum"] and not dates["Todesdatum"] and years["Todesdatum"]:
+            dates["Todesdatum"] = years["Todesdatum"]
+        elif dates["Todesdatum"] and not dates["Geburtsdatum"] and years["Geburtsdatum"]:
+            dates["Geburtsdatum"] = years["Geburtsdatum"]
 
         # Save resolved dates under hsl_id, regardless of their source.
         cache_entry = {
