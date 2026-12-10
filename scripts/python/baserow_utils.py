@@ -857,9 +857,8 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
     Missing or unparseable years do not restrict lookups. Existing Baserow
     dates are preserved unless overwrite=True.
 
-    Lookup order: cache, OEML, OEBL, PMB, GND, Wikidata. If only one of the
-    two fields could be resolved from those sources and lebensdaten provides
-    a year for the other, that field is filled with the bare YYYY year
+    Lookup order: cache, OEML, OEBL, PMB, GND, Wikidata. Any unresolved
+    field with a known lebensdaten year is filled with the bare YYYY year
     instead of a full ISO date.
     """
     cache = _load_person_dates_cache()
@@ -988,13 +987,10 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
                 except Exception as err:
                     print(f"Wikidata processing error: {err}")
 
-        # 6. Fallback: if exactly one field could not be resolved from any
-        # source but the other one could, use the known lebensdaten year
-        # (YYYY only, not a full date) to fill the unresolved field.
-        if dates["Geburtsdatum"] and not dates["Todesdatum"] and years["Todesdatum"]:
-            dates["Todesdatum"] = years["Todesdatum"]
-        elif dates["Todesdatum"] and not dates["Geburtsdatum"] and years["Geburtsdatum"]:
-            dates["Geburtsdatum"] = years["Geburtsdatum"]
+        # 6. Use known lebensdaten years for fields not resolved elsewhere.
+        for field in dates:
+            if not dates[field] and years[field]:
+                dates[field] = years[field]
 
         # Save resolved dates under hsl_id, regardless of their source.
         cache_entry = {
