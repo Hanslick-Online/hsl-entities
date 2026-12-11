@@ -515,6 +515,33 @@ def _save_person_dates_cache(cache, path=PERSON_DATES_CACHE):
     )
     temp_path.replace(path)
 
+
+def merge_person_dates(persons_path="json_dumps/Personen.json", cache_path=PERSON_DATES_CACHE):
+    """Persist cached person dates where the person record has no value."""
+    cache_path = Path(cache_path)
+    if not cache_path.exists():
+        print(f"Person date cache {cache_path} not found; skipping date merge.")
+        return
+
+    with open(persons_path, encoding="utf-8") as f:
+        persons = json.load(f)
+    with cache_path.open(encoding="utf-8") as f:
+        cache = json.load(f)
+
+    changed = False
+    for person in persons.values():
+        cached = cache.get(person.get("hsl_id"), {})
+        for field in ("Geburtsdatum", "Todesdatum", "Lebensdaten"):
+            if not person.get(field) and cached.get(field):
+                person[field] = cached[field]
+                changed = True
+
+    if changed:
+        with open(persons_path, "w", encoding="utf-8") as f:
+            json.dump(persons, f)
+    print(f"Merged cached person dates into {persons_path}.")
+
+
 def _get_cached_person_dates(cache, source, identifier, fetcher):
     """Return cached dates or fetch and cache newly found dates."""
     identifier = str(identifier)

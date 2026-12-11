@@ -70,9 +70,13 @@
                      <surname>{{ x.Alternativname.split(', ')[0] }}</surname>
                   </persName>
                   {% endif %}
+                  {% if x.Geburtsdatum and x.Geburtsdatum|length > 0 %}
+                  <birth {% if x.Geburtsdatum|length == 4 and x.Geburtsdatum.isdecimal() %}notBefore="{{ x.Geburtsdatum|e }}-01-01" notAfter="{{ x.Geburtsdatum|e }}-12-31"{% else %}when="{{ x.Geburtsdatum|e }}"{% endif %}>{{ x.Geburtsdatum|e }}</birth>
+                  {% endif %}
+                  {% if x.Todesdatum and x.Todesdatum|length > 0 %}
+                  <death {% if x.Todesdatum|length == 4 and x.Todesdatum.isdecimal() %}notBefore="{{ x.Todesdatum|e }}-01-01" notAfter="{{ x.Todesdatum|e }}-12-31"{% else %}when="{{ x.Todesdatum|e }}"{% endif %}>{{ x.Todesdatum|e }}</death>
+                  {% endif %}
                   {% if x.lebensdaten and x.lebensdaten|length > 0 %}
-                  <birth>{{ x.lebensdaten }}</birth>
-                  <death>{{ x.lebensdaten }}</death>
                   <note type="lifespan">{{ x.lebensdaten|e }}</note>
                   {% endif %}
                   {% if x.beschreibung and x.beschreibung|length > 0 %}
