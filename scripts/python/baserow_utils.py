@@ -853,8 +853,9 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
 
     Cache entries are keyed by hsl_id and contain only the two date fields.
 
-    Check available years in lebensdaten against each candidate date.
-    Missing or unparseable years do not restrict lookups. Existing Baserow
+    Check each candidate date against its lebensdaten year. A field whose
+    lebensdaten year is missing or unparseable (e.g. BCE lifespans) is left
+    empty rather than filled from an unverifiable source. Existing Baserow
     dates are preserved unless overwrite=True.
 
     Lookup order: cache, OEML, OEBL, PMB, GND, Wikidata. Any unresolved
@@ -876,23 +877,35 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
         birth_year, death_year = _parse_lifespan(row.get("lebensdaten"))
         years = {"Geburtsdatum": birth_year, "Todesdatum": death_year}
 
+        # Neither field can ever be verified without a lebensdaten year,
+        # so skip external lookups entirely rather than query them in vain.
+        if not birth_year and not death_year:
+            print(
+                f"{hsl_id}: lebensdaten {row.get('lebensdaten')!r} has no "
+                "parseable year; leaving Geburtsdatum/Todesdatum empty."
+            )
+            continue
+
         cached = cache.get(hsl_id, {})
 
         dates = {"Geburtsdatum": None, "Todesdatum": None}
 
         def add_dates(candidates, source):
             for field in dates:
+                # Without a lebensdaten year to validate against, a
+                # candidate cannot be verified, so leave the field empty.
+                if not years[field]:
+                    continue
                 candidate = candidates.get(field)
                 if dates[field] or not candidate:
                     continue
-                if years[field]:
-                    candidate_year = _candidate_year(candidate)
-                    if not candidate_year or candidate_year != years[field]:
-                        print(
-                            f"{source}: {field} {candidate} does not match "
-                            f"lebensdaten year {years[field]} for {hsl_id}"
-                        )
-                        continue
+                candidate_year = _candidate_year(candidate)
+                if not candidate_year or candidate_year != years[field]:
+                    print(
+                        f"{source}: {field} {candidate} does not match "
+                        f"lebensdaten year {years[field]} for {hsl_id}"
+                    )
+                    continue
                 dates[field] = candidate
 
         add_dates(cached, "Cache")
