@@ -239,7 +239,8 @@
                <idno type="URL" subtype="Digitalisat">https://anno.onb.ac.at/cgi-content/anno?aid=sam</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_11" resp="#awilfing" cert="high">
-               <title type="main">Die Grille</title>
+               <title type="main">Die Grille. Ländliches Charakterbild</title>
+               <title type="alias" subtype="original">Die Grille</title>
                <title type="alias" xml:lang="en">The Cricket</title>
                <author ref="#hsl_person_id_911">
                   <persName>Birch-Pfeiffer, Charlotte</persName>
@@ -5066,6 +5067,7 @@
                   <persName>Žukovskij, Vasilij Andreevič</persName>
                </author>
                <name type="character" ref="#hsl_person_id_8870">Antonida</name>
+               <name type="character" ref="#hsl_person_id_10404">Ivan Susanin</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/30005999X</idno>
                <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q94737</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/A_Life_for_the_Tsar_(Glinka%2C_Mikhail)</idno>
@@ -6194,6 +6196,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_482" resp="#awilfing" cert="high">
                <title type="main">Aus dem Tonleben unserer Zeit. Gelegentliches</title>
+               <title type="alternative">Aus dem Tonleben der Gegenwart</title>
                <author ref="#hsl_person_id_124">
                   <persName>Hiller, Ferdinand von</persName>
                </author>
@@ -7643,7 +7646,7 @@
             <bibl xml:id="hsl_work_id_619" resp="#awilfing" cert="high">
                <title type="main">Es tönt ein voller Harfenklang, op. 17 Nr. 1</title>
                <title type="alias" subtype="original">Gesänge, Frauenchor, Horn (2), Harfe, op. 17. Es tönt ein voller Harfenklang</title>
-               <title type="alias" subtype="other">Gesänge, Frauenchor, Hr 1 2, Hf, op. 17. Es tönt ein voller Harfenklang; Gesänge op. 17,1; Lieder und Gesänge, op. 17 &amp;lt;Es tönt ein voller Harfenklang&amp;gt;; Es tönt ein voller Harfenklang</title>
+               <title type="alias" subtype="other">Gesänge, Frauenchor, Hr 1 2, Hf, op. 17. Es tönt ein voller Harfenklang; Lieder und Gesänge, op. 17 &amp;lt;Es tönt ein voller Harfenklang&amp;gt;; Gesänge op. 17,1; Es tönt ein voller Harfenklang</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_3254">4 Gesänge für Frauenchor, 2 Hörner und Harfe, op. 17</note>
                </noteGrp>
@@ -8859,6 +8862,8 @@
                <author ref="#hsl_person_id_1220">
                   <persName>Puškin, Aleksandr Sergeevič</persName>
                </author>
+               <name type="character" ref="#hsl_person_id_10406">Ruslan</name>
+               <name type="character" ref="#hsl_person_id_10407">Ljudmila</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/4524275-6</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q2353039</idno>
                <idno type="URL" subtype="Digitalisat">https://aleksandr-pushkin.su/poemy/ruslan-i-lyudmila/</idno>
@@ -12671,8 +12676,6 @@
             <bibl xml:id="hsl_work_id_1036" resp="#awilfing" cert="high">
                <title type="main">Doctor und Apotheker, Kr. 292</title>
                <title type="alternative">Der Apotheker und Doctor</title>
-               <title type="alias" subtype="original">Der Apotheker und der Doktor</title>
-               <title type="alias" subtype="other">Der Doktor und der Apotheker; Doktor und Apotheker</title>
                <author ref="#hsl_person_id_897">
                   <persName>Dittersdorf, Karl Ditters von</persName>
                </author>
@@ -15563,7 +15566,7 @@
                <title type="main">Quartett für 2 Violinen, Viola und Cello Nr. 2 in G-Dur, op. 18 Nr. 2</title>
                <title type="alternative">Complimenten-Quartett</title>
                <title type="alias" subtype="original">Quartette, Violine (2), Viola, Violoncello, op. 18. Nr. 2</title>
-               <title type="alias" xml:lang="de">2. Streichquartett</title>
+               <title type="alias" xml:lang="de">2. Streichquartett; Komplimentierquartett</title>
                <title type="alias" xml:lang="en">String Quartet No. 2; String Quartet No. 2 in G Major, Op. 18, No. 2</title>
                <title type="alias" subtype="other">Quartette, Vl 1 2, Va, Vc, op. 18,2; Quartette, Vl 1 2 Va Vc op. 18, 2</title>
                <author ref="#hsl_person_id_25">
@@ -18789,6 +18792,7 @@
                <author ref="#hsl_person_id_2670">
                   <persName>Markevyč, Mykola Andrijovyč</persName>
                </author>
+               <name type="character" ref="#hsl_person_id_10408">Černomor</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300059949</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q522408</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Ruslan_and_Lyudmila_(Glinka%2C_Mikhail)</idno>
@@ -20579,6 +20583,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_1712" resp="#awilfing" cert="high">
                <title type="main">Die Katakomben</title>
+               <title type="alternative">Lavinia</title>
                <author ref="#hsl_person_id_124">
                   <persName>Hiller, Ferdinand von</persName>
                </author>
@@ -20595,6 +20600,7 @@
                <author ref="#hsl_person_id_3470">
                   <persName>Pasqué, Ernst</persName>
                </author>
+               <name type="character" ref="#hsl_person_id_10379">Daniel Schubart</name>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Der_Deserteur%2C_Op.120_(Hiller%2C_Ferdinand)</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_1714" resp="#awilfing" cert="high">
@@ -28237,6 +28243,9 @@
                   <persName>Léon, Victor</persName>
                </author>
                <name type="character" ref="#hsl_person_id_10283">Simplicius</name>
+               <name type="character" ref="#hsl_person_id_10395">Melchior</name>
+               <name type="character" ref="#hsl_person_id_10396">Schnapslotte</name>
+               <name type="character" ref="#hsl_person_id_10397">Wendelin von Grübben</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300712162</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q7520934</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Simplicius_(Strauss_Jr.,_Johann)</idno>
@@ -32834,6 +32843,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_2862" resp="#awilfing" cert="high">
                <title type="main">Wächterlied aus der Neujahrsnacht 1200, op. 7</title>
+               <title type="alternative">Thürmerlied</title>
                <title type="alias" subtype="original">Wächterlied aus der Neujahrsnacht des Jahres 1200</title>
                <author ref="#hsl_person_id_1018">
                   <persName>Scheffel, Joseph Victor von</persName>
@@ -38428,10 +38438,8 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3384" resp="#awilfing" cert="high">
                <title type="main">Quartett für 2 Violinen, Viola und Cello Nr. 2 in d-Moll, JB1:124</title>
-               <title type="alias" subtype="original">Quartette, Violine (2), Viola, Violoncello, Nr. 2 (d-Moll)</title>
                <title type="alias" xml:lang="de">2. Streichquartett</title>
                <title type="alias" xml:lang="en">String Quartet No. 2</title>
-               <title type="alias" subtype="other">Streichquartett, Nr. 2; Streichquartett (d-Moll); Quartette, Vl 1 2, Va, Vc, Nr. 2; Quartette, Vl 1 2 Va Vc d-Moll</title>
                <author ref="#hsl_person_id_1617">
                   <persName>Smetana, Bedřich</persName>
                </author>
@@ -40698,10 +40706,8 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3615" resp="#awilfing" cert="high">
                <title type="main">Sonate für Horn und Klavier in F-Dur, op. 17</title>
-               <title type="alias" subtype="original">Sonaten, Horn, Klavier, op. 17 (F-Dur)</title>
                <title type="alias" xml:lang="de">Horn-Sonate</title>
                <title type="alias" xml:lang="en">Horn Sonata; Sonata for Horn and Piano in F Major, Op. 17</title>
-               <title type="alias" subtype="other">Sonaten, Hr Kl, op. 17; Sonaten, Violoncello, Klavier, op. 17 (F-Dur); Sonaten, Hr, Kl, op. 17</title>
                <author ref="#hsl_person_id_25">
                   <persName>Beethoven, Ludwig van</persName>
                </author>
@@ -40742,9 +40748,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3619" resp="#awilfing" cert="high">
                <title type="main">Die Lieder des Mirza-Schaffy</title>
-               <title type="alias" subtype="original">Die Lieder des Mirza Schaffy</title>
-               <title type="alias" xml:lang="de">Die Lieder des Mirza Schaffy: mit einem Prolog; Lieder Mirza-Schaffys</title>
-               <title type="alias" subtype="other">Kanids ela Mirza-Jafi; Mirzä Säfi haggynda hatirälär; Pisne Mirzy-Saffyho; Die Lieder des Mirza Schaffy : mit einem Prolog; Mirza-Schaffys Sange</title>
+               <title type="alias" xml:lang="de">Die Lieder des Mirza Schaffy; Die Lieder des Mirza Schaffy: mit einem Prolog; Lieder Mirza-Schaffys</title>
                <author ref="#hsl_person_id_3702">
                   <persName>Bodenstedt, Friedrich</persName>
                </author>
@@ -41069,10 +41073,8 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3650" resp="#awilfing" cert="high">
                <title type="main">Konzert für Klavier und Orchester Nr. 1 in C-Dur, op. 15</title>
-               <title type="alias" subtype="original">Konzerte, Klavier, Orchester, Nr. 1, op. 15 (C-Dur)</title>
                <title type="alias" xml:lang="de">1. Klavierkonzert; Klavierkonzert Nr. 1; Klavierkonzert C-Dur; Klavierkonzert in C-Dur</title>
                <title type="alias" xml:lang="en">Piano Concerto No. 1; Piano Concerto No. 1 in C Major, Op. 15; Piano Concerto in C major; Piano Concerto No. 1 in C major</title>
-               <title type="alias" subtype="other">Klavierkonzert, Nr. 1; Konzerte, Kl Orch, op. 15</title>
                <author ref="#hsl_person_id_25">
                   <persName>Beethoven, Ludwig van</persName>
                </author>
@@ -42167,7 +42169,7 @@
                <title type="alias" subtype="original">Konzerte, Oboe, Orchester, Nr. 3, HWV 287 (g-Moll)</title>
                <title type="alias" xml:lang="de">Oboenkonzert Nr. 3; Oboenkonzert Nr. 3 g-moll</title>
                <title type="alias" xml:lang="en">Oboe Concerto No. 3; Oboe Concerto No. 3 in G minor; HWV 287</title>
-               <title type="alias" subtype="other">Konzerte, Ob Orch HWV 287; Konzerte, Ob, Orch, HWW 287</title>
+               <title type="alias" subtype="other">Konzerte, Ob Orch HWV 287; Konzerte, Querflöte, Orchester, Nr. 3, HWV 287 (g-Moll); Konzerte, Ob, Orch, HWW 287</title>
                <author ref="#hsl_person_id_108">
                   <persName>Händel, Georg Friedrich</persName>
                </author>
@@ -43859,6 +43861,7 @@
                <title type="main">Walzer für Klavier in Des-Dur, op. 70 Nr. 3</title>
                <title type="alias" subtype="original">Walzer, Klavier, op. 70. Nr. 3</title>
                <title type="alias" xml:lang="en">Waltz No. 13 in D-flat major, Op. 70, No. 3; Waltzes, piano, op. 70. No. 3; Waltzes, piano, no. 13, op. 70, no. 3, D♭ major</title>
+               <title type="alias" subtype="other">Walzer, Kl, op. 70, 3; Walzer, Kl op. 70, 3</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_3931">3 Walzer für Klavier, op. 70</note>
                </noteGrp>
@@ -47692,6 +47695,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_4321" resp="#awilfing" cert="high">
                <title type="main">Robert Schumann's Briefe. Neue Folge</title>
+               <title type="alternative">Briefe von Robert Schumann</title>
                <author ref="#hsl_person_id_282">
                   <persName>Schumann, Robert</persName>
                </author>
@@ -51889,6 +51893,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_4757" resp="#awilfing" cert="high">
                <title type="main">Felix Mendelssohn-Bartholdy. Briefe und Erinnerungen</title>
+               <title type="alternative">Erinnerungen an Felix Mendelssohn</title>
                <author ref="#hsl_person_id_124">
                   <persName>Hiller, Ferdinand von</persName>
                </author>
@@ -68599,7 +68604,7 @@ immerwährender Streit</title>
                <idno type="URL" subtype="Digitalisat">https://www.google.at/books/edition/Gesammelte_Schriften_von_David_Friedrich/t1iijgEXs_UC?hl=de&amp;gbpv=1&amp;dq=Verschm%C3%A4htest%20&amp;pg=PA112</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_7449" resp="#awilfing" cert="high">
-               <title type="main">Oberon or The Elf King's Oath, J306</title>
+               <title type="main">Oberon or The Elf King's Oath, J306 (Bearbeitung)</title>
                <author ref="#hsl_person_id_321">
                   <persName>Weber, Carl Maria von</persName>
                </author>
@@ -69223,6 +69228,7 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_7609" resp="#awilfing" cert="high">
                <title type="main">Historische ungarische Bildnisse für Klavier, S205</title>
+               <title type="alternative">Sieben musikalische Porträts</title>
                <title type="alias" subtype="original">Historische ungarische Bildnisse</title>
                <title type="alias" subtype="other">Magyar torténelmi archiépek</title>
                <idno type="URI" subtype="GND">http://d-nb.info/gnd/4342995-6</idno>
@@ -71162,6 +71168,493 @@ immerwährender Streit</title>
                <title type="alias" xml:lang="de">Zeitschrift für Instrumentenbau</title>
                <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q8068624</idno>
                <idno type="URL" subtype="Digitalisat">https://www.simpk.de/bibliothek/digitalisierte-bestaende/zeitschrift-fuer-instrumentenbau.html</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7937" resp="#awilfing" cert="high">
+               <title type="main">Karl Maria von Weber. Geb. 1786.</title>
+               <author ref="#hsl_person_id_825">
+                  <persName>Spitta, Philipp</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/deutscherundscha49stutuoft/deutscherundscha49stutuoft/page/52/mode/1up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7938" resp="#awilfing" cert="high">
+               <title type="main">Aufsatz</title>
+               <title type="alternative">unklarer Bezug</title>
+               <author ref="#hsl_person_id_3015">
+                  <persName>Ábrányi, Kornél</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7939" resp="#awilfing" cert="high">
+               <title type="main">Die Nacht, op. 99</title>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <author ref="#hsl_person_id_3007">
+                  <persName>Hartmann, Moritz</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1351356941</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Die_Nacht,_Op.99_(Hiller,_Ferdinand)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7940" resp="#awilfing" cert="high">
+               <title type="main">Messe in C-Dur, op. 104</title>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7941" resp="#awilfing" cert="high">
+               <title type="main">Nikolaus Lenau. Erinnerung und Betrachtung. Vortrag gehalten in Wien am 21. November 1876 zum Besten des Journalisten- und Schriftstellervereins "Concordia"</title>
+               <title type="alternative">Erinnerungen an Lenau</title>
+               <author ref="#hsl_person_id_4607">
+                  <persName>Auerbach, Berthold</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://books.google.at/books?id=ATzDsybJjfsC</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7943" resp="#awilfing" cert="high">
+               <title type="main">Briefe aus Paris (1852-53). An meine Freunde am Rheine</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_482">Aus dem Tonleben unserer Zeit. Gelegentliches</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://www.digitale-sammlungen.de/de/view/bsb00013304?page=127</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7944" resp="#awilfing" cert="high">
+               <title type="main">Erinnerungsblätter</title>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://catalog.hathitrust.org/Record/011813224</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7945" resp="#awilfing" cert="high">
+               <title type="main">Besuche im Jenseits</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7944">Erinnerungsblätter</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://babel.hathitrust.org/cgi/pt?id=inu.30000092544414&amp;seq=180</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7946" resp="#awilfing" cert="high">
+               <title type="main">Ein deutscher Musikdirector in Barcelona</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7944">Erinnerungsblätter</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://babel.hathitrust.org/cgi/pt?id=inu.30000092544414&amp;seq=180</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7947" resp="#awilfing" cert="high">
+               <title type="main">In St. Petersburg</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7944">Erinnerungsblätter</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://babel.hathitrust.org/cgi/pt?id=inu.30000092544414&amp;seq=180</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7948" resp="#awilfing" cert="high">
+               <title type="main">Fest-Nummer zur Erinnerung an das 150jährige Bestehen des Hamburgischen Correspondenten</title>
+               <title type="alternative">Jubiläums-Festblatt</title>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7949" resp="#awilfing" cert="high">
+               <title type="main">Die Tonkunst seit 150 Jahren</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7948">Fest-Nummer zur Erinnerung an das 150jährige Bestehen des Hamburgischen Correspondenten</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7950" resp="#awilfing" cert="high">
+               <title type="main">Hamburgischer Correspondent</title>
+               <title type="alternative">Hamburg’scher Correspondent</title>
+               <title type="alias" subtype="other">Journal des Départements der Elbmündungen, oder Staats- und gelehrte Zeitung des Hamburgischen unpartheyischen Correspondenten; Stats- und gelehrte Zeitung des Hamburgischen unpartheyischen Correspondenten; Staats- und gelehrte Zeitung des Hamburgischen unpartheyischen Correspondenten; Privilegirter Hollsteinischer Avisen-Correspondente durch Europa und andere Theile der Welt; Journal du Département des Bouchés de l&amp;#39;Élbe oder Staats- und gelehrte Zeitung des Hamburgischen unpartheyischen Correspondenten; Zuerst-bekandte Schiffbecker Stats- und gelehrte Zeitung des hollsteinischen unpartheyischen Correspondenten; Stats- und gelehrte Zeitung des hollsteinischen unpartheyischen Correspondenten</title>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/4387372-8</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q822923</idno>
+               <idno type="URL" subtype="Digitalisat">https://www.deutsche-digitale-bibliothek.de/newspaper/2655538-4</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7951" resp="#awilfing" cert="high">
+               <title type="main">Romilda</title>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <author ref="#hsl_person_id_2124">
+                  <persName>Rossi, Gaetano</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/105899851X</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q109242693</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Romilda_(Hiller,_Ferdinand)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7952" resp="#awilfing" cert="high">
+               <title type="main">Konradin, der letzte Hohenstaufe</title>
+               <title type="alternative">Conradin</title>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <author ref="#hsl_person_id_2174">
+                  <persName>Reinick, Robert</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Konradin,_der_letzte_Hohenstaufen_(Hiller,_Ferdinand)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7953" resp="#awilfing" cert="high">
+               <title type="main">Erzählungen eines Unstäten</title>
+               <author ref="#hsl_person_id_3007">
+                  <persName>Hartmann, Moritz</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://books.google.lu/books?id=TMg_AQAAMAAJ</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7954" resp="#awilfing" cert="high">
+               <title type="main">Johann Valentin Teichmanns literarischer Nachlaß</title>
+               <author ref="#hsl_person_id_2595">
+                  <persName>Dingelstedt, Franz von</persName>
+               </author>
+               <author ref="#hsl_person_id_10375">
+                  <persName>Teichmann, Johann Valentin</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/johannvalentinte00teicuoft/page/n3/mode/1up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7955" resp="#awilfing" cert="high">
+               <title type="main">Der blinde Wilhelm</title>
+               <title type="alternative">Geschichte vom blinden Wilhelm</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7953">Erzählungen eines Unstäten</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_3007">
+                  <persName>Hartmann, Moritz</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://books.google.lu/books?id=TMg_AQAAMAAJ&amp;hl=de&amp;pg=PA258</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7956" resp="#awilfing" cert="high">
+               <title type="main">Histoire de Marie Stuart</title>
+               <author ref="#hsl_person_id_10374">
+                  <persName>Mignet, François Auguste Marie Alexis</persName>
+               </author>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q107194367</idno>
+               <idno type="URL" subtype="Digitalisat">https://doi.org/10.3931/e-rara-139787</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7957" resp="#awilfing" cert="high">
+               <title type="main">Barfüßele</title>
+               <title type="alias" subtype="other">Tuppe Barfod; Yeḥefehfiyah; La fille aux pieds nus; Amreja un Damis; Paljasjalgne tütarlaps; Barfota</title>
+               <author ref="#hsl_person_id_4607">
+                  <persName>Auerbach, Berthold</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/7742034-2</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q111239430</idno>
+               <idno type="URL" subtype="Digitalisat">https://www.digitale-sammlungen.de/de/details/bsb10104781</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7958" resp="#awilfing" cert="high">
+               <title type="main">König und Bauer</title>
+               <author ref="#hsl_person_id_2017">
+                  <persName>Halm, Friedrich</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7959" resp="#awilfing" cert="high">
+               <title type="main">Bellah</title>
+               <author ref="#hsl_person_id_10376">
+                  <persName>Feuillet, Octave</persName>
+               </author>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3637740</idno>
+               <idno type="URL" subtype="Digitalisat">https://fr.wikisource.org/wiki/Bellah</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7960" resp="#awilfing" cert="high">
+               <title type="main">Roswitha</title>
+               <author ref="#hsl_person_id_3007">
+                  <persName>Hartmann, Moritz</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10377">Roswitha</name>
+               <name type="character" ref="#hsl_person_id_10378">Theophania</name>
+               <idno type="URL" subtype="Digitalisat">https://www.digitale-sammlungen.de/de/view/bsb11162784?page=399</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7961" resp="#awilfing" cert="high">
+               <title type="main">Aschenbrödel</title>
+               <author ref="#hsl_person_id_124">
+                  <persName>Hiller, Ferdinand von</persName>
+               </author>
+               <author ref="#hsl_person_id_3007">
+                  <persName>Hartmann, Moritz</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7962" resp="#awilfing" cert="high">
+               <title type="main">5 Lieder für Singstimme und Klavier, op. 94</title>
+               <title type="alias" subtype="original">Lieder, op. 94</title>
+               <title type="alias" subtype="other">Lieder op. 94</title>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/300025947</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/5_Lieder%2C_Op.94_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7963" resp="#awilfing" cert="high">
+               <title type="main">Sapphische Ode, op. 94 Nr. 4</title>
+               <title type="alias" subtype="original">Lieder, op. 94. Sapphische Ode</title>
+               <title type="alias" subtype="other">Lieder op. 94. Sapphische Ode; Rosen brach ich nachts mir; Lieder, op. 94 (Sapphische Ode); Sapphische Ode; Sapphic ode; LIeder, op. 94. Nr. 4; Roses plucked by night</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7962">5 Lieder für Singstimme und Klavier, op. 94</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_1855">
+                  <persName>Schmidt, Hans</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/300025963</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/5_Lieder%2C_Op.94_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7964" resp="#awilfing" cert="high">
+               <title type="main">Kolmas Klage, D217</title>
+               <title type="alternative">Kolma’s Klage</title>
+               <author ref="#hsl_person_id_279">
+                  <persName>Schubert, Franz</persName>
+               </author>
+               <author ref="#hsl_person_id_5107">
+                  <persName>Macpherson, James</persName>
+               </author>
+               <idno type="URI" subtype="GND">ttp://d-nb.info/gnd/300960182</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7965" resp="#awilfing" cert="high">
+               <title type="main">Mädchenlist</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7129">Völkerstimmen. Sammlung von Volksweisen in deutschen Übertragungen für eine Singstimme mit Begleitung des Pianoforte</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_7030">
+                  <persName>Procházka, Jan Ludevít</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7966" resp="#awilfing" cert="high">
+               <title type="main">Der Messias von Bayreuth. Feuilletonistische Briefe an einen Freund in der Provinz</title>
+               <author ref="#hsl_person_id_10389">
+                  <persName>Goering, Theodor</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://books.google.at/books?id=7hlqSkLDKbMC</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7967" resp="#awilfing" cert="high">
+               <title type="main">Odysseus, op. 41</title>
+               <title type="alias" subtype="original">Odysseus</title>
+               <title type="alias" subtype="other">Szenen aus der Odyssee; Scenen aus der Odyssee</title>
+               <author ref="#hsl_person_id_371">
+                  <persName>Bruch, Max</persName>
+               </author>
+               <author ref="#hsl_person_id_10392">
+                  <persName>Graff, Wilhelm Paul</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/300602510</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q85790279</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Odysseus%2C_Op.41_(Bruch%2C_Max)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7968" resp="#awilfing" cert="high">
+               <title type="main">Homers Ilias</title>
+               <title type="alias" subtype="original">Ilias. Deutsch</title>
+               <author ref="#hsl_person_id_1733">
+                  <persName>Homerus</persName>
+               </author>
+               <author ref="#hsl_person_id_4666">
+                  <persName>Voß, Johann Heinrich</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/123622518X</idno>
+               <idno type="URL" subtype="Digitalisat">https://www.e-rara.ch/zut/content/titleinfo/5054639</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7969" resp="#awilfing" cert="medium">
+               <title type="main">Mein Lebensgang</title>
+               <title type="alternative">Selbstbiographie</title>
+               <author ref="#hsl_person_id_379">
+                  <persName>Vischer, Friedrich Theodor</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://viewer.onb.ac.at/1091C709/</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7970" resp="#awilfing" cert="medium">
+               <title type="main">Ferdinand Freiligrath. Ein Dichterleben in Briefen. Zwei Bände</title>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/ferdinandfreilig00frei/page/n5/mode/2up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7971" resp="#awilfing" cert="medium">
+               <title type="main">Nur für Natur, Nr. 11</title>
+               <author ref="#hsl_person_id_299">
+                  <persName>Strauss junior, Johann</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_8566">Marchese Sebastiano</name>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Der_lustige_Krieg_(Strauss_Jr.,_Johann)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7972" resp="#awilfing" cert="high">
+               <title type="main">Quartett für Violine, Viola, Cello und Klavier in D-Dur, B53</title>
+               <title type="alias" subtype="original">Quartette, Violine, Viola, Violoncello, Klavier, B 53 (D-Dur)</title>
+               <title type="alias" xml:lang="en">Piano Quartet No. 1</title>
+               <title type="alias" subtype="other">Klavierquartett B 53; Quartette, Vl Va Vc Kl B 53; Klavierquartett Nr. 1; Quartette, Vl Va Vc Kl, op. 23; Quartette, Vl, Va, Vc, Kl, B 53; Klavierquartett op. 23</title>
+               <author ref="#hsl_person_id_1265">
+                  <persName>Dvořák, Antonín</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/300047665</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q104369235</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Piano_Quartet_No.1,_Op.23_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7973" resp="#awilfing" cert="high">
+               <title type="main">Ein treuer Diener seines Herrn</title>
+               <title type="alternative">Bankban</title>
+               <title type="alias" xml:lang="en">A Loyal Servant of his Master</title>
+               <title type="alias" subtype="other">A Faithful Servant of his Master; Un fedele servitore del suo signore</title>
+               <author ref="#hsl_person_id_721">
+                  <persName>Grillparzer, Franz</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/4737028-2</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q28648395</idno>
+               <idno type="URL" subtype="Digitalisat">https://anno.onb.ac.at/cgi-content/anno-buch?apm=0&amp;aid=245</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7974" resp="#awilfing" cert="high">
+               <title type="main">Schlachtgesang,op. 20</title>
+               <title type="alternative">Altdeutsches Kriegslied</title>
+               <author ref="#hsl_person_id_1327">
+                  <persName>Heuberger, Richard</persName>
+               </author>
+               <author ref="#hsl_person_id_10409">
+                  <persName>Vogel, Jacob</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7975" resp="#awilfing" cert="high">
+               <title type="main">Konzert für Cello und Orchester Nr. 2 in D-Dur, Hob.VIIb:2</title>
+               <title type="alias" subtype="original">Konzerte, Violoncello, Orchester, Hob 7 b 2 (D-Dur)</title>
+               <title type="alias" xml:lang="de">2. Cellokonzert</title>
+               <title type="alias" xml:lang="en">Cello Concerto No. 2; Cello Concerto No. 2 in D Major; Hob. VIIb/2; Op. 101</title>
+               <title type="alias" subtype="other">Konzerte, Vc Orch H 7b, 2; 2. Konzert für Violoncello und Orchester D-Dur Hob. VIIb:2; Konzerte, Violoncello, Orchester (D-Dur); Konzerte, Vc, Orch, Hob 7b,2</title>
+               <author ref="#hsl_person_id_114">
+                  <persName>Haydn, Joseph</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300069421</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q209730</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Cello_Concerto_No.2_in_D_major%2C_Hob.VIIb:2_(Haydn%2C_Joseph)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7976" resp="#awilfing" cert="high">
+               <title type="main">Konzert für Cello und Orchester Nr. 2 in D-Dur, Hob.VIIb:2 (Bearbeitung)</title>
+               <author ref="#hsl_person_id_114">
+                  <persName>Haydn, Joseph</persName>
+               </author>
+               <author ref="#hsl_person_id_4517">
+                  <persName>Sulzer, Joseph</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7977" resp="#awilfing" cert="high">
+               <title type="main">Mädchenlied, op. 95 Nr. 6</title>
+               <title type="alias" subtype="original">Lieder, op. 95. Mädchenlied</title>
+               <title type="alias" subtype="other">Am jüngsten Tag ich aufersteh; Lieder, Singstimme, Klavier, op. 95. Mädchenlied; Mädchenlied</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7978">7 Lieder für Singstimme und Klavier, op. 95</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_1278">
+                  <persName>Heyse, Paul</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/7648226-1</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/7_Lieder%2C_Op.95_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7978" resp="#awilfing" cert="high">
+               <title type="main">7 Lieder für Singstimme und Klavier, op. 95</title>
+               <title type="alias" subtype="original">Lieder, op. 95</title>
+               <title type="alias" subtype="other">Sieben Lieder für eine Singstimme mit Begleitung des Pianoforte, op. 95; Lieder, Singstimme, Klavier, op. 95</title>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/300025971</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/7_Lieder%2C_Op.95_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7979" resp="#awilfing" cert="high">
+               <title type="main">Bei dir sind meine Gedanken, op. 95 Nr. 2</title>
+               <title type="alias" subtype="original">Lieder, op. 95. Bei dir sind meine Gedanken</title>
+               <title type="alias" subtype="other">Lieder op. 95,2; Bei dir sind meine Gedanken; Lieder, op. 95 &amp;lt;Bei dir sind meine Gedanken&amp;gt;</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7978">7 Lieder für Singstimme und Klavier, op. 95</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_2017">
+                  <persName>Halm, Friedrich</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/105857678X</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/7_Lieder%2C_Op.95_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7980" resp="#awilfing" cert="high">
+               <title type="main">Schön war, das ich dir weihte, op. 95 Nr. 7</title>
+               <title type="alternative">Schön war’s, das ich dir weihte, das gold’ne Geschmeide</title>
+               <title type="alias" subtype="original">Lieder, op. 95. Schön war, das ich dir weihte</title>
+               <title type="alias" subtype="other">Schön war, das ich dir weihte; Schön war, dass ich dir</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7978">7 Lieder für Singstimme und Klavier, op. 95</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_2692">
+                  <persName>Daumer, Georg Friedrich</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/1197944273</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/7_Lieder%2C_Op.95_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7981" resp="#awilfing" cert="high">
+               <title type="main">Das Mädchen, op. 95 Nr. 1</title>
+               <title type="alias" subtype="original">Lieder, op. 95. Das Mädchen</title>
+               <title type="alias" subtype="other">Lieder op. 95,1; Lieder, op. 95, Nr. 1; Stand das Mädchen; Das Mädchen</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7978">7 Lieder für Singstimme und Klavier, op. 95</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_3621">
+                  <persName>Kapper, Siegfried</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/1198287004</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/7_Lieder%2C_Op.95_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7982" resp="#awilfing" cert="high">
+               <title type="main">Vorschneller Schwur, op. 95 Nr. 5</title>
+               <title type="alias" subtype="original">Lieder, op. 95. Vorschneller Schwur</title>
+               <title type="alias" subtype="other">Vorschneller Schwur; Lieder op. 95. Vorschneller Schwur; Lieder op. 95,5; Lieder, op. 95, Nr. 5; Schwor ein junges Mädchen</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7978">7 Lieder für Singstimme und Klavier, op. 95</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_3621">
+                  <persName>Kapper, Siegfried</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/300025998</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/7_Lieder%2C_Op.95_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7983" resp="#awilfing" cert="high">
+               <title type="main">Der Jäger, op. 95 Nr. 4</title>
+               <title type="alternative">Mein Schatz ist ein Jäger</title>
+               <title type="alias" subtype="original">Lieder, op. 95. Der Jäger</title>
+               <title type="alias" subtype="other">Lieder, op. 95, Nr. 4; Der Jäger; Lieder op. 95. Der Jäger; Mein Lieb ist ein Jäger; Lieder op. 95,4</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7978">7 Lieder für Singstimme und Klavier, op. 95</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_2017">
+                  <persName>Halm, Friedrich</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/30002598X</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/7_Lieder%2C_Op.95_(Brahms%2C_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7984" resp="#awilfing" cert="high">
+               <title type="main">Mit vierzig Jahren ist der Berg erstiegen, op. 94 Nr. 1</title>
+               <title type="alias" subtype="original">Lieder, op. 94. Mit vierzig Jahren</title>
+               <title type="alias" subtype="other">Mit vierzig Jahren; Lieder, op. 94. Nr. 1; Lieder, op. 94,1</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7962">5 Lieder für Singstimme und Klavier, op. 94</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_41">
+                  <persName>Brahms, Johannes</persName>
+               </author>
+               <author ref="#hsl_person_id_1824">
+                  <persName>Rückert, Friedrich</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/117200918X</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/5_Lieder,_Op.94_(Brahms,_Johannes)</idno>
             </bibl>
       </listBibl>
       </body>
