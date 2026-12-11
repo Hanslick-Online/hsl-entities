@@ -73,6 +73,7 @@
                   {% if x.lebensdaten and x.lebensdaten|length > 0 %}
                   <birth>{{ x.lebensdaten }}</birth>
                   <death>{{ x.lebensdaten }}</death>
+                  <note type="lifespan">{{ x.lebensdaten|e }}</note>
                   {% endif %}
                   {% if x.beschreibung and x.beschreibung|length > 0 %}
                   {% for occupation in x.beschreibung %}

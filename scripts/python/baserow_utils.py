@@ -851,7 +851,10 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
     """
     Fill Geburtsdatum and Todesdatum in a Baserow person table.
 
-    Cache entries are keyed by hsl_id and contain only the two date fields.
+    Cache entries are keyed by hsl_id and contain the two date fields
+    (when resolved) plus a "Lebensdaten" field with the raw lebensdaten
+    text, which is always recorded regardless of whether dates were
+    resolved.
 
     Check each candidate date against its lebensdaten year. A field whose
     lebensdaten year is missing or unparseable (e.g. BCE lifespans) is left
@@ -874,19 +877,27 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
         hsl_id = str(row["hsl_id"])
         birth = row.get("Geburtsdatum")
         death = row.get("Todesdatum")
-        birth_year, death_year = _parse_lifespan(row.get("lebensdaten"))
+        lebensdaten = row.get("lebensdaten")
+        birth_year, death_year = _parse_lifespan(lebensdaten)
         years = {"Geburtsdatum": birth_year, "Todesdatum": death_year}
+
+        cached = cache.get(hsl_id, {})
 
         # Neither field can ever be verified without a lebensdaten year,
         # so skip external lookups entirely rather than query them in vain.
+        # The raw lebensdaten text is still cached for future reference.
         if not birth_year and not death_year:
             print(
-                f"{hsl_id}: lebensdaten {row.get('lebensdaten')!r} has no "
-                "parseable year; leaving Geburtsdatum/Todesdatum empty."
+                f"{hsl_id}: lebensdaten {lebensdaten!r} has no parseable "
+                "year; leaving Geburtsdatum/Todesdatum empty."
             )
-            continue
+            cache_entry = {"Lebensdaten": lebensdaten}
 
-        cached = cache.get(hsl_id, {})
+            if cache_entry != cached:
+                cache[hsl_id] = cache_entry
+                _save_person_dates_cache(cache)
+
+            continue
 
         dates = {"Geburtsdatum": None, "Todesdatum": None}
 
@@ -1006,13 +1017,15 @@ def fill_person_dates(br_table_id, overwrite=False, sleep_seconds=0.25):
                 dates[field] = years[field]
 
         # Save resolved dates under hsl_id, regardless of their source.
+        # The raw lebensdaten text is always cached alongside them.
         cache_entry = {
             field: dates[field]
             for field in ("Geburtsdatum", "Todesdatum")
             if dates.get(field)
         }
+        cache_entry["Lebensdaten"] = lebensdaten
 
-        if cache_entry and cache_entry != cached:
+        if cache_entry != cached:
             cache[hsl_id] = cache_entry
             _save_person_dates_cache(cache)
 
