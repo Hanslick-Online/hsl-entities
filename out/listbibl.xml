@@ -1467,9 +1467,13 @@
                <idno type="URL" subtype="Digitalisat">https://archive.org/details/lifeofmozart03jahn/page/n5/mode/2up</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_100" resp="#awilfing" cert="high">
-               <title type="main">Ein Lied vom Rosengarten</title>
+               <title type="main">Ein Lyd vom Rosengarten</title>
+               <title type="alternative">Ein Lied vom Rosengarten; fälschlich Haßler zugeschrieben</title>
                <author ref="#hsl_person_id_112">
                   <persName>Haßler, Hans Leo</persName>
+               </author>
+               <author ref="#hsl_person_id_121">
+                  <persName>Herbeck, Johann von</persName>
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_101" resp="#awilfing" cert="high">
@@ -3834,6 +3838,7 @@
                <name type="character" ref="#hsl_person_id_5034">La Haine</name>
                <name type="character" ref="#hsl_person_id_5889">Aronte</name>
                <name type="character" ref="#hsl_person_id_5890">Chevalier danois</name>
+               <name type="character" ref="#hsl_person_id_10472">Mélisse</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300060114</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q777582</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Armide,_Wq.45_(Gluck,_Christoph_Willibald)</idno>
@@ -4031,6 +4036,7 @@
                <author ref="#hsl_person_id_284">
                   <persName>Scribe, Eugène</persName>
                </author>
+               <name type="character" ref="#hsl_person_id_10455">Adrienne</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300038208</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q375063</idno>
                <idno type="URL" subtype="Digitalisat">https://www.google.at/books/edition/Adrienne_Lecouvreur/92Stw_mNxBcC</idno>
@@ -11144,7 +11150,7 @@
                <title type="alternative">Klein-Zaches, genannt Zinnober</title>
                <title type="alias" xml:lang="de">Klein Zaches, genannt Zinnober; Klein Zaches</title>
                <title type="alias" xml:lang="en">Little Zaches called Cinnabar</title>
-               <title type="alias" subtype="other">Il piccolo Zaccheo detto Cinabro; Küçük Zaches namidiğer Zinnober; Zolotyj Hornecʹ; Maljuk Caches</title>
+               <title type="alias" subtype="other">Kroška Caches, po prozvaniju Cinnober; Küçük Zaches namidiğer Zinnober; Zolotyj Hornecʹ; Il piccolo Zaccheo detto Cinabro; Maljuk Caches</title>
                <author ref="#hsl_person_id_1412">
                   <persName>Hoffmann, E. T. A.</persName>
                </author>
@@ -11202,7 +11208,7 @@
             <bibl xml:id="hsl_work_id_917" resp="#awilfing" cert="high">
                <title type="main">Der Sandmann</title>
                <title type="alias" xml:lang="en">The Sandman</title>
-               <title type="alias" subtype="other">Sandmannen; Piaskun; L&amp;#39;Homme au sable; L&amp;#39;uomo della sabbia; El hombre de arena; O Homem da Areia</title>
+               <title type="alias" subtype="other">Sandmannen; Piaskun; L&amp;#39;Homme au sable; L&amp;#39;uomo della sabbia; Pesočnyj čelovek; El hombre de arena; O Homem da Areia</title>
                <author ref="#hsl_person_id_1412">
                   <persName>Hoffmann, E. T. A.</persName>
                </author>
@@ -11214,7 +11220,7 @@
                <title type="main">Meister Floh. Ein Märchen in sieben Abenteuern zweier Freunde</title>
                <title type="alias" subtype="original">Meister Floh</title>
                <title type="alias" xml:lang="en">Master Flea; Master Flea: A Fairy-Tale in Seven Adventures of Two Friends</title>
-               <title type="alias" subtype="other">Volodar blich; Meister Floh : ein Märchen in sieben Abenteuern zweier Freunde; Povelitelʹ blokh; Meister Floh : ein Mährchen in sieben Abentheuern zweier Freunde; Maître Puce : conte en sept aventures survenues à deux amis</title>
+               <title type="alias" subtype="other">Volodar blich; Povelitelʹ bloch; Meister Floh : ein Märchen in sieben Abenteuern zweier Freunde; Meister Floh : ein Mährchen in sieben Abentheuern zweier Freunde; Maître Puce : conte en sept aventures survenues à deux amis</title>
                <author ref="#hsl_person_id_1412">
                   <persName>Hoffmann, E. T. A.</persName>
                </author>
@@ -12676,6 +12682,8 @@
             <bibl xml:id="hsl_work_id_1036" resp="#awilfing" cert="high">
                <title type="main">Doctor und Apotheker, Kr. 292</title>
                <title type="alternative">Der Apotheker und Doctor</title>
+               <title type="alias" subtype="original">Der Apotheker und der Doktor</title>
+               <title type="alias" subtype="other">Der Doktor und der Apotheker; Doktor und Apotheker</title>
                <author ref="#hsl_person_id_897">
                   <persName>Dittersdorf, Karl Ditters von</persName>
                </author>
@@ -16731,6 +16739,7 @@
                <author ref="#hsl_person_id_2940">
                   <persName>Dumas der Ältere, Alexandre</persName>
                </author>
+               <name type="character" ref="#hsl_person_id_10453">Belle-Isle, Gabrielle de</name>
                <idno type="URL" subtype="Digitalisat">https://gallica.bnf.fr/ark:/12148/bpt6k5567453j</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_1375" resp="#awilfing" cert="high">
@@ -20001,7 +20010,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_1659" resp="#awilfing" cert="high">
                <title type="main">Der bucklichte Fiedler, op. 93a Nr. 1</title>
-               <title type="alternative">Rheinisches Volkslied</title>
+               <title type="alternative">Der bucklige Fiedler; Rheinisches Volkslied</title>
                <title type="alias" subtype="original">Lieder und Romanzen, Gemischter Chor, op. 93a. Der bucklichte Fiedler</title>
                <title type="alias" subtype="other">Es wohnet ein Fiedler zu Frankfurt am Main; Lieder und Romanzen, Gemischter Chor, op. 93a. Nr. 1; Lieder und Romanzen op. 93a. Der bucklichte Fiedler; Lieder und Romanzen, op. 93a. Der bucklichte Fiedler; The hunchbacked fiddler; There once lived a fiddler in Frankfurt am Main; Der bucklichte Fiedler</title>
                <noteGrp type="Werkbezug">
@@ -27424,7 +27433,7 @@
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/String_Sextet%2C_Op.48_(Dvo%C5%99%C3%A1k%2C_Anton%C3%ADn)</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_2340" resp="#awilfing" cert="high">
-               <title type="main">Quintett für 2 Violinen, Viola, Cell und Klavier Nr. 2 in A-Dur, B155</title>
+               <title type="main">Quintett für 2 Violinen, Viola, Cello und Klavier Nr. 2 in A-Dur, B155</title>
                <title type="alias" subtype="original">Quintette, Violine (2), Viola, Violoncello, Klavier, B 155 (A-Dur)</title>
                <title type="alias" xml:lang="de">2. Klavierquintett; Quintett A-Dur für 2 Violinen, Viola, Violoncello und Klavier op. 81</title>
                <title type="alias" xml:lang="en">Piano Quintet No. 2; quintet for piano, 2 violins, viola, and cello; op. 81</title>
@@ -34344,7 +34353,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3007" resp="#awilfing" cert="high">
                <title type="main">I højlandene, op. 7</title>
-               <title type="alternative">Hochland</title>
+               <title type="alternative">Hochland; Schottische Ouvertüre</title>
                <title type="alias" subtype="original">I højlandene</title>
                <title type="alias" subtype="other">In the highlands; Ouvertüren, Orchester, op. 7; Im Hochland; Schottische Ouverture für Orchester</title>
                <author ref="#hsl_person_id_94">
@@ -35340,7 +35349,7 @@
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_3093" resp="#awilfing" cert="high">
-               <title type="main">Quintett für 2 Violinen, Viola, Cell und Klavier Nr. 1 in A-Dur, B28</title>
+               <title type="main">Quintett für 2 Violinen, Viola, Cello und Klavier Nr. 1 in A-Dur, B28</title>
                <title type="alias" subtype="original">Quintette, Violine (2), Viola, Violoncello, Klavier, B 28 (A-Dur)</title>
                <title type="alias" subtype="other">Klavierquintett B 28; Quintette, Vl 1 2 Va Vc Kl B 28; Klavierquintett op. 5; Quintette, Vl 1 2 Va Vc Kl, B 28; Quintette, Vl 1 2 Va Vc Kl, op. 5</title>
                <author ref="#hsl_person_id_1265">
@@ -36337,6 +36346,7 @@
                <author ref="#hsl_person_id_102">
                   <persName>Gounod, Charles</persName>
                </author>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/lemnestrel48pari/page/395/mode/1up</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_3189" resp="#awilfing" cert="high">
                <title type="main">Mozarts Don Juan</title>
@@ -38438,8 +38448,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3384" resp="#awilfing" cert="high">
                <title type="main">Quartett für 2 Violinen, Viola und Cello Nr. 2 in d-Moll, JB1:124</title>
+               <title type="alias" subtype="original">Quartette, Violine (2), Viola, Violoncello, Nr. 2 (d-Moll)</title>
                <title type="alias" xml:lang="de">2. Streichquartett</title>
                <title type="alias" xml:lang="en">String Quartet No. 2</title>
+               <title type="alias" subtype="other">Streichquartett, Nr. 2; Streichquartett (d-Moll); Quartette, Vl 1 2, Va, Vc, Nr. 2; Quartette, Vl 1 2 Va Vc d-Moll</title>
                <author ref="#hsl_person_id_1617">
                   <persName>Smetana, Bedřich</persName>
                </author>
@@ -40706,8 +40718,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3615" resp="#awilfing" cert="high">
                <title type="main">Sonate für Horn und Klavier in F-Dur, op. 17</title>
+               <title type="alias" subtype="original">Sonaten, Horn, Klavier, op. 17 (F-Dur)</title>
                <title type="alias" xml:lang="de">Horn-Sonate</title>
                <title type="alias" xml:lang="en">Horn Sonata; Sonata for Horn and Piano in F Major, Op. 17</title>
+               <title type="alias" subtype="other">Sonaten, Hr Kl, op. 17; Sonaten, Violoncello, Klavier, op. 17 (F-Dur); Sonaten, Hr, Kl, op. 17</title>
                <author ref="#hsl_person_id_25">
                   <persName>Beethoven, Ludwig van</persName>
                </author>
@@ -40748,7 +40762,9 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3619" resp="#awilfing" cert="high">
                <title type="main">Die Lieder des Mirza-Schaffy</title>
-               <title type="alias" xml:lang="de">Die Lieder des Mirza Schaffy; Die Lieder des Mirza Schaffy: mit einem Prolog; Lieder Mirza-Schaffys</title>
+               <title type="alias" subtype="original">Die Lieder des Mirza Schaffy</title>
+               <title type="alias" xml:lang="de">Die Lieder des Mirza Schaffy: mit einem Prolog; Lieder Mirza-Schaffys</title>
+               <title type="alias" subtype="other">Kanids ela Mirza-Jafi; Mirzä Säfi haggynda hatirälär; Pisne Mirzy-Saffyho; Die Lieder des Mirza Schaffy : mit einem Prolog; Mirza-Schaffys Sange</title>
                <author ref="#hsl_person_id_3702">
                   <persName>Bodenstedt, Friedrich</persName>
                </author>
@@ -41073,8 +41089,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3650" resp="#awilfing" cert="high">
                <title type="main">Konzert für Klavier und Orchester Nr. 1 in C-Dur, op. 15</title>
+               <title type="alias" subtype="original">Konzerte, Klavier, Orchester, Nr. 1, op. 15 (C-Dur)</title>
                <title type="alias" xml:lang="de">1. Klavierkonzert; Klavierkonzert Nr. 1; Klavierkonzert C-Dur; Klavierkonzert in C-Dur</title>
                <title type="alias" xml:lang="en">Piano Concerto No. 1; Piano Concerto No. 1 in C Major, Op. 15; Piano Concerto in C major; Piano Concerto No. 1 in C major</title>
+               <title type="alias" subtype="other">Klavierkonzert, Nr. 1; Konzerte, Kl Orch, op. 15</title>
                <author ref="#hsl_person_id_25">
                   <persName>Beethoven, Ludwig van</persName>
                </author>
@@ -48989,7 +49007,7 @@
             <bibl xml:id="hsl_work_id_4470" resp="#awilfing" cert="high">
                <title type="main">Dors, mon enfant, WWV53</title>
                <title type="alias" subtype="original">Dors, mon enfant</title>
-               <title type="alias" subtype="other">Dors entre mes bras; Berceusen, WWV 53</title>
+               <title type="alias" subtype="other">Dors entre mes bras; Berceusen, WWV 53; Schlaf ein, holdes Kind; Schlaf, holdes Kind, ich wieg&amp;#39; Dich in Schlummer</title>
                <author ref="#hsl_person_id_319">
                   <persName>Wagner, Richard</persName>
                </author>
@@ -53243,6 +53261,8 @@
                <author ref="#hsl_person_id_864">
                   <persName>Molière</persName>
                </author>
+               <name type="character" ref="#hsl_person_id_10417">Sganarelle</name>
+               <name type="character" ref="#hsl_person_id_10418">Martine</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/4286796-4</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q663716</idno>
                <idno type="URL" subtype="Digitalisat">https://gallica.bnf.fr/ark:/12148/bpt6k6132190n.texteImage</idno>
@@ -56663,7 +56683,7 @@ immerwährender Streit</title>
                <idno type="URL" subtype="Digitalisat">https://www.digitale-sammlungen.de/de/details/bsb11319561</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_5329" resp="#awilfing" cert="high">
-               <title type="main">Quintett für 2 Violinen, Viola, Cell und Klavier in g-Moll, op. 99</title>
+               <title type="main">Quintett für 2 Violinen, Viola, Cello und Klavier in g-Moll, op. 99</title>
                <title type="alias" subtype="original">Quintette, Violine (2), Viola, Violoncello, Klavier, op. 99 (g-Moll)</title>
                <title type="alias" subtype="other">Quintette, Vl 1 2 Va Vc Kl op. 99</title>
                <author ref="#hsl_person_id_244">
@@ -56856,6 +56876,7 @@ immerwährender Streit</title>
                <author ref="#hsl_person_id_7752">
                   <persName>Moline, Pierre Louis</persName>
                </author>
+               <name type="character" ref="#hsl_person_id_10466">L’Amour</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300060343</idno>
                <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q723776</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Orph%C3%A9e_et_Eurydice%2C_Wq.41_(Gluck%2C_Christoph_Willibald)</idno>
@@ -68317,6 +68338,9 @@ immerwährender Streit</title>
                <author ref="#hsl_person_id_3496">
                   <persName>Sacchini, Antonio</persName>
                </author>
+               <author ref="#hsl_person_id_10465">
+                  <persName>Chimène</persName>
+               </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1060687518</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Il_Cid_(Sacchini%2C_Antonio)</idno>
             </bibl>
@@ -69546,9 +69570,11 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_7672" resp="#awilfing" cert="high">
                <title type="main">8 Lieder für Männerstimmen, op. 4</title>
+               <title type="alias" subtype="original">Lieder, Männerchor, op. 4</title>
                <author ref="#hsl_person_id_2391">
                   <persName>Mandyczewski, Eusebius</persName>
                </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/107556297X</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_7673" resp="#awilfing" cert="high">
                <title type="main">Spinn! Spinn!</title>
@@ -69789,7 +69815,7 @@ immerwährender Streit</title>
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_7699" resp="#awilfing" cert="medium">
-               <title type="main">Quintett für 2 Violinen, 2 Bratschen und Cello in Es-Dur, op. 4</title>
+               <title type="main">Quintett für 2 Violinen, 2 Violen und Cello in Es-Dur, op. 4</title>
                <title type="alias" subtype="original">Quintett (Es-Dur) nach dem Bläseroktett op. 103 für zwei Violinen, zwei Violen und Violoncello</title>
                <title type="alias" xml:lang="en">String Quintet, Op. 4</title>
                <title type="alias" subtype="other">Quintette, Vl 1 2, Va 1 2, Vc, op. 4; Quintette, Violine (2), Viola (2), Violoncello, op. 4 (Es-Dur); Oktette, op. 103. Fassung Vl 1 2 Va 1 2 Vc; Quintette, Vl 1 2 Va 1 2 Vc op. 4; Streichquintett (Es-Dur) nach dem Oktett für Blasinstrumente opus 103</title>
@@ -70724,7 +70750,7 @@ immerwährender Streit</title>
                   <persName>Door, Anton</persName>
                </author>
                <author ref="#hsl_person_id_5973">
-                  <persName>Wetzler, Emil</persName>
+                  <persName>Wetzler, Emanuel</persName>
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_7888" resp="#awilfing" cert="high">
@@ -71655,6 +71681,709 @@ immerwährender Streit</title>
                </author>
                <idno type="URI" subtype="GND">http://d-nb.info/gnd/117200918X</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/5_Lieder,_Op.94_(Brahms,_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7985" resp="#awilfing" cert="high">
+               <title type="main">Mein Herz ist schwer, mein Auge wacht, op. 94 Nr. 3</title>
+               <title type="alias" subtype="original">Lieder, op. 94. Mein Herz ist schwer</title>
+               <title type="alias" subtype="other">Lieder, op. 94. Nr. 3; Lieder, op. 94,3; Mein Herz ist schwer</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_7962">5 Lieder für Singstimme und Klavier, op. 94</note>
+               </noteGrp>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1172009643</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/5_Lieder,_Op.94_(Brahms,_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7986" resp="#awilfing" cert="high">
+               <title type="main">Suite für Orchester Nr. 2 in F-Dur, op. 194</title>
+               <title type="alias" subtype="original">Suiten, Orchester, Nr. 2, op. 194 (F-Dur)</title>
+               <title type="alias" subtype="other">Suiten, Nr. 2; Suite Nr. 2 in F in ungarischer Weise; Suite &amp;#34;In ungarischer Weise&amp;#34;; Suiten, op. 194; Suite in ungarischer Weise</title>
+               <author ref="#hsl_person_id_1674">
+                  <persName>Raff, Joseph Joachim</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1031743693</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.2%2C_Op.194_(Raff%2C_Joachim)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7987" resp="#awilfing" cert="high">
+               <title type="main">Toccata und Fuge in d-Moll, BWV565 (Bearbeitung)</title>
+               <author ref="#hsl_person_id_18">
+                  <persName>Bach, Johann Sebastian</persName>
+               </author>
+               <author ref="#hsl_person_id_303">
+                  <persName>Tausig, Carl</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Toccata_and_Fugue_in_D_minor,_BWV_565_(Bach,_Johann_Sebastian)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7988" resp="#awilfing" cert="high">
+               <title type="main">Walzer für Klavier in As-Dur, op. 42</title>
+               <title type="alias" subtype="original">Walzer, Klavier, op. 42 (As-Dur)</title>
+               <title type="alias" xml:lang="en">Waltz No. 5 in A-flat major, Op. 42; Waltz in A-flat Major, Op. 42; Waltz no. 5 in A-flat major, op. 42 “Grande valse”; Waltz for piano No. 5 in A flat major, Op. 42, CT. 211; Waltzes, piano, op. 42, A♭ major; Grande valse; Grande valse nouvelle; Grande valse brillante, op. 42</title>
+               <title type="alias" subtype="other">Walzer, Kl, op. 42</title>
+               <author ref="#hsl_person_id_48">
+                  <persName>Chopin, Frédéric</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300038054</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q7966834</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Waltz_in_A-flat_major,_Op.42_(Chopin,_Fr%C3%A9d%C3%A9ric)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7989" resp="#awilfing" cert="high">
+               <title type="main">Samson und Delila</title>
+               <title type="alternative">Simson</title>
+               <author ref="#hsl_person_id_10411">
+                  <persName>Rahl, Carl</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7990" resp="#awilfing" cert="high">
+               <title type="main">Trio für Violine, Cello und Klavier Nr. 2 in d-Moll, op. 36</title>
+               <title type="alias" subtype="original">Trios, Violine, Violoncello, Klavier, Nr. 2, op. 36 (d-Moll)</title>
+               <title type="alias" subtype="other">Trios, Vl, Vc, Kl, op. 36</title>
+               <author ref="#hsl_person_id_1845">
+                  <persName>Herzogenberg, Heinrich von</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300707010</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Piano_Trio_No.2%2C_Op.36_%28Herzogenberg%2C_Heinrich_von%29</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7991" resp="#awilfing" cert="high">
+               <title type="main">Sextett für 2 Violinen, 2 Violen und 2 Celli</title>
+               <title type="alternative">unklarer Bezug</title>
+               <author ref="#hsl_person_id_1671">
+                  <persName>Bronsart von Schellendorf, Hans</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7992" resp="#awilfing" cert="high">
+               <title type="main">Quartett für 2 Violinen, Viola und Cello Nr. 1 in g-Moll, op. 8</title>
+               <author ref="#hsl_person_id_1070">
+                  <persName>Perger, Richard von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/String_Quartet_No.1%2C_Op.8_%28Perger%2C_Richard_von%29</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7993" resp="#awilfing" cert="high">
+               <title type="main">Lied</title>
+               <title type="alternative">unklarer Bezug</title>
+               <author ref="#hsl_person_id_10412">
+                  <persName>Kessel, Franz</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7994" resp="#awilfing" cert="high">
+               <title type="main">Lied</title>
+               <title type="alternative">unklarer Bezug</title>
+               <author ref="#hsl_person_id_1327">
+                  <persName>Heuberger, Richard</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7995" resp="#awilfing" cert="high">
+               <title type="main">Konzert für Klavier und Orchester in g-Moll, B63</title>
+               <title type="alias" subtype="original">Konzerte, Klavier, Orchester, B 63 (g-Moll)</title>
+               <title type="alias" xml:lang="de">Klavierkonzert; Klavierkonzert g-Moll; Klavierkonzert in g-Moll</title>
+               <title type="alias" xml:lang="en">Piano Concerto; Piano Concerto in G Minor, Op. 33; Concerto for Piano and Orchestra in G minor</title>
+               <title type="alias" subtype="other">Konzerte, Kl Orch B 63; Konzerte, Kl Orch, B 63; Konzerte, Klavier, Orchester, op. 33 (g-Moll)</title>
+               <author ref="#hsl_person_id_1265">
+                  <persName>Dvořák, Antonín</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/30004738X</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q383974</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Piano_Concerto%2C_Op.33_%28Dvo%C5%99%C3%A1k%2C_Anton%C3%ADn%29</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7996" resp="#awilfing" cert="high">
+               <title type="main">Konzert für 2 Violinen und Orchester in d-Moll, op. 55</title>
+               <author ref="#hsl_person_id_1485">
+                  <persName>Hoffmann, Karl</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7997" resp="#awilfing" cert="high">
+               <title type="main">24 Walzer für Klavier zu 4 Händen, op. 25 (Bearbeitung)</title>
+               <author ref="#hsl_person_id_1017">
+                  <persName>Fuchs, Robert</persName>
+               </author>
+               <author ref="#hsl_person_id_1327">
+                  <persName>Heuberger, Richard</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7998" resp="#awilfing" cert="high">
+               <title type="main">Symphonie Nr. 1 in g-Moll</title>
+               <author ref="#hsl_person_id_179">
+                  <persName>Méhul, Étienne Nicolas</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Symphony_No.1_in_G_minor_(M%C3%A9hul%2C_Etienne_Nicolas)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_7999" resp="#awilfing" cert="high">
+               <title type="main">Symphonie Nr. 2 in D-Dur</title>
+               <author ref="#hsl_person_id_179">
+                  <persName>Méhul, Étienne Nicolas</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Symphony_No.2_in_D_major_(M%C3%A9hul%2C_Etienne_Nicolas)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8000" resp="#awilfing" cert="high">
+               <title type="main">Scherzo-Phantasie für Violine und Klavier</title>
+               <title type="alternative">Duo für Klavier und Violine</title>
+               <author ref="#hsl_person_id_10414">
+                  <persName>Kern, Louise</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8001" resp="#awilfing" cert="high">
+               <title type="main">Das Mädchen, op. 93a Nr. 2</title>
+               <title type="alternative">Stand ein Mädchen, stand am Bergesabhang</title>
+               <title type="alias" subtype="original">Lieder und Romanzen, Gemischter Chor, op. 93a. Das Mädchen</title>
+               <title type="alias" subtype="other">Stand das Mädchen, stand am Bergesabhang. op. 93a; Lieder und Romanzen, Gemischter Chor, op. 93a. Nr. 1; Stund das Mädchen, op. 93a; The maiden, op. 93a; Lieder und Romanzen, op. 93a &amp;lt;Das Mädchen&amp;gt;; Das Mädchen, op. 93a; Lieder und Romanzen, op. 93a. Das Mädchen</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_622">6 Lieder und Romanzen für gemischten Chor, op. 93a</note>
+               </noteGrp>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1058578537</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/6_Lieder_and_Romances,_Op.93a_(Brahms,_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8002" resp="#awilfing" cert="high">
+               <title type="main">Fahr wohl!, op. 93a</title>
+               <title type="alternative">Fahr’ wohl!</title>
+               <title type="alias" subtype="original">Lieder und Romanzen, Gemischter Chor, op. 93a. Fahr wohl</title>
+               <title type="alias" subtype="other">Fahr wohl, o Vöglein, das nun wandern soll; Bon voyage, ô petit oiseau qui doit maintenant migrer; Farewell; Lieder und Romanzen op. 93a, Nr. 4; Farewell, o little bird, who now must wander; Lieder und Romanzen, Gemischter Chor, op. 93a. Nr. 1; Fahr&amp;#39; wohl, o Vöglein, das nun wandern soll; Lieder und Romanzen, op. 93a. Fahr wohl</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_622">6 Lieder und Romanzen für gemischten Chor, op. 93a</note>
+               </noteGrp>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300766157</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/6_Lieder_and_Romances,_Op.93a_(Brahms,_Johannes)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8003" resp="#awilfing" cert="high">
+               <title type="main">Um Mitternacht, WAB80</title>
+               <title type="alias" subtype="original">Mitternacht</title>
+               <title type="alias" xml:lang="de">Mitternacht (Bruckner)</title>
+               <title type="alias" xml:lang="en">Mitternacht, WAB 80</title>
+               <title type="alias" subtype="other">Die Blumen glüh&amp;#39;n im Mondenlicht</title>
+               <author ref="#hsl_person_id_742">
+                  <persName>Bruckner, Anton</persName>
+               </author>
+               <author ref="#hsl_person_id_10416">
+                  <persName>Mendelssohn, Joseph</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300897944</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q24963354</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Mitternacht,_WAB_80_(Bruckner,_Anton)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8004" resp="#awilfing" cert="high">
+               <title type="main">Quintett für 2 Violinen, 2 Violen und Cello in F-Dur, WAB112</title>
+               <title type="alias" subtype="original">Quintette, Violine (2), Viola (2), Violoncello, WAB 112 (F-Dur)</title>
+               <title type="alias" xml:lang="de">Streichquintett von Anton Bruckner</title>
+               <title type="alias" xml:lang="en">String Quintet (Bruckner)</title>
+               <title type="alias" subtype="other">Quintette, Vl 1 2 Va 1 2 Vc G 112; Streichquintett F-Dur WAB 112; Quintett, Violine 1,2 Viola 1,2 Violoncello G 112; Quintette, Vl 1 2, Va 1 2, Vc, WAB 112; Streichquintett F-Dur</title>
+               <author ref="#hsl_person_id_742">
+                  <persName>Bruckner, Anton</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300029888</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1723173</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/String_Quintet%2C_WAB_112_(Bruckner%2C_Anton)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8005" resp="#awilfing" cert="high">
+               <title type="main">Die geschichtliche Entwickelung der Kammermusik und ihre Bedeutung für den Musiker. Gekrönte Preisschrift von dem St. Petersburger Verein für Kammermusik 1881 veranstalteten internationalen Preis-Concurrenz</title>
+               <author ref="#hsl_person_id_195">
+                  <persName>Nohl, Ludwig</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22258</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8006" resp="#awilfing" cert="medium">
+               <title type="main">Ungarische Rhapsodie für Klavier in Des-Dur, S244/6 Nr. 6</title>
+               <title type="alias" subtype="original">Ungarische Rhapsodien. Nr. 6</title>
+               <title type="alias" xml:lang="de">Ungarische Rhapsodie Nr. 6</title>
+               <title type="alias" xml:lang="en">Hungarian Rhapsody No. 6</title>
+               <title type="alias" subtype="other">Ungarische Rhapsodien R 106, 6; Ungarische Rhapsodien &amp;lt;Rhapsodie Nr. 6&amp;gt;</title>
+               <author ref="#hsl_person_id_164">
+                  <persName>Liszt, Franz</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300094949</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q16155232</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Hungarian_Rhapsody_No.6,_S.244/6_(Liszt,_Franz)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8007" resp="#awilfing" cert="medium">
+               <title type="main">Symfonické variace für Klavier zu 4 Händen, op. 78/B514</title>
+               <title type="alternative">Symphonische Variationen; vierhändiges Arrangement</title>
+               <author ref="#hsl_person_id_1265">
+                  <persName>Dvořák, Antonín</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8008" resp="#awilfing" cert="medium">
+               <title type="main">Sborové písně pro mužské hlasy, B66</title>
+               <author ref="#hsl_person_id_1265">
+                  <persName>Dvořák, Antonín</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Sborové_písně_pro_mužské_hlasy,_B.66_(Dvořák,_Antonín)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8009" resp="#awilfing" cert="medium">
+               <title type="main">Převozníček Nr. 1, B66</title>
+               <title type="alternative">The Ferryman</title>
+               <author ref="#hsl_person_id_1265">
+                  <persName>Dvořák, Antonín</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8010" resp="#awilfing" cert="medium">
+               <title type="main">Milenka travička Nr. 2, B66</title>
+               <title type="alternative">The Beloved as Poisoner</title>
+               <author ref="#hsl_person_id_1265">
+                  <persName>Dvořák, Antonín</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8011" resp="#awilfing" cert="medium">
+               <title type="main">Huslař Nr. 3, B66</title>
+               <title type="alternative">The Fiddler; Já jsem guslar</title>
+               <author ref="#hsl_person_id_1265">
+                  <persName>Dvořák, Antonín</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8012" resp="#awilfing" cert="medium">
+               <title type="main">Mozart auf der Reise nach Prag</title>
+               <title type="alias" subtype="other">Mozart, en el seu viatge a Praga; Mocart na puti v Pragu; A viagem de Mozart a Praga; Mozart de camino a Praga; Mozart na potovanju v Prago; Mozart on the way to Prague; 旅の日のモーツァルト; Mocartovo putovanje u Prag; Mozart på reise til Prag; Mozart prágai utazása; Tabi no hi no mōtsaruto; Mozart in viaggio verso Praga; Mozartova cesta do Prahy; プラークへの旅路のモーツアルト; Mozart de viaje a Praga; O Mótsart ston drómo gia tēn Prága; Mozart Prag yolunda; Muzar fi rahle ila bragh; Mozartin matka Pragiin; Mozart en su viaje a Praga; Un voyage de Mozart; Mozart op reis naar Praag; Purāku eno tabiji no Mōtsuaruto; Mozart&amp;#39;s journey to Prague; Ο Μότσαρτ στον δρόμο για την Πράγα; Mozart på resa till Prag</title>
+               <author ref="#hsl_person_id_2230">
+                  <persName>Mörike, Eduard</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/4202802-4</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q121924567</idno>
+               <idno type="URL" subtype="Digitalisat">https://www.deutschestextarchiv.de/book/show/moerike_mozart_1856</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8013" resp="#awilfing" cert="medium">
+               <title type="main">Geschichte des Prager Theaters, zweiter Theil</title>
+               <author ref="#hsl_person_id_4625">
+                  <persName>Teuber, Oskar</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/bub_gb_nkoOAAAAIAAJ/page/n5/mode/2up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8014" resp="#awilfing" cert="medium">
+               <title type="main">Geschichte des Prager Theaters. Von den Anfängen des Schauspielwesens bis auf die neueste Zeit</title>
+               <author ref="#hsl_person_id_4625">
+                  <persName>Teuber, Oskar</persName>
+               </author>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q122117562</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8015" resp="#awilfing" cert="medium">
+               <title type="main">Geschichte des Prager Theaters, dritter Theil</title>
+               <author ref="#hsl_person_id_4625">
+                  <persName>Teuber, Oskar</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/bub_gb_kK0DAAAAYAAJ/page/n3/mode/2up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8016" resp="#awilfing" cert="medium">
+               <title type="main">Geschichte des Prager Theaters, erster Theil</title>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/bub_gb_xW9JAQAAIAAJ/page/n3/mode/2up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8017" resp="#awilfing" cert="medium">
+               <title type="main">Mozart’s Don Juan 1787–1887</title>
+               <title type="alternative">Festschrift</title>
+               <author ref="#hsl_person_id_7526">
+                  <persName>Freisauff von Neudeck, Rudolf von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://www.musiconn.de/musiconnsearch/Search2Record/bsb11657123?sid=32486348</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8018" resp="#awilfing" cert="high">
+               <title type="main">Japhet, in Search of a Father</title>
+               <author ref="#hsl_person_id_10439">
+                  <persName>Marryat, Frederick</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10440">Japhet</name>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q60172744</idno>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/japhetinsearchof00marruoft/page/n14/mode/1up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8019" resp="#awilfing" cert="high">
+               <title type="main">E mi lasci così?, op. 71</title>
+               <title type="alternative">Tu m'abbandoni ingrato</title>
+               <author ref="#hsl_person_id_293">
+                  <persName>Spohr, Louis</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8020" resp="#awilfing" cert="high">
+               <title type="main">Infelice, MWV H 5</title>
+               <title type="alias" subtype="original">Infelice!</title>
+               <title type="alias" subtype="other">Ah, ritorna, età felice; Kehret wieder, goldne Tage; Unglücksel&amp;#39;ge!</title>
+               <author ref="#hsl_person_id_21">
+                  <persName>Mendelssohn Bartholdy, Felix</persName>
+               </author>
+               <author ref="#hsl_person_id_2118">
+                  <persName>Metastasio, Pietro</persName>
+               </author>
+               <idno type="URI" subtype="GND">http://d-nb.info/gnd/300101678</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Infelice,_Op.94_(Mendelssohn,_Felix)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8021" resp="#awilfing" cert="medium">
+               <title type="main">Memorie di Lorenzo Da Ponte, da Cèneda. Scritte da esso, Band 1</title>
+               <title type="alternative">Memoiren</title>
+               <title type="alias" subtype="original">Memorie di Lorenzo Da Ponte, da Cèneda</title>
+               <title type="alias" subtype="other">Memoiren von Lorenz da Ponte von Ceneda; Mein abenteuerliches Leben</title>
+               <author ref="#hsl_person_id_1890">
+                  <persName>Ponte, Lorenzo Da</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1426072775</idno>
+               <idno type="URL" subtype="Digitalisat">https://books.google.de/books?id=pVtJAQAAMAAJ</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8022" resp="#awilfing" cert="medium">
+               <title type="main">Memorie di Lorenzo Da Ponte, da Cèneda. Scritte da esso, Band 2</title>
+               <title type="alternative">Memoiren</title>
+               <title type="alias" subtype="original">Memorie di Lorenzo Da Ponte, da Cèneda</title>
+               <title type="alias" subtype="other">Memoiren von Lorenz da Ponte von Ceneda; Mein abenteuerliches Leben</title>
+               <author ref="#hsl_person_id_1890">
+                  <persName>Ponte, Lorenzo Da</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1426072775</idno>
+               <idno type="URL" subtype="Digitalisat">https://books.google.de/books?id=pEZAAAAAYAAJ</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8023" resp="#awilfing" cert="medium">
+               <title type="main">Memorie di Lorenzo Da Ponte, da Cèneda. Scritte da esso, Band 3</title>
+               <title type="alternative">Memoiren</title>
+               <title type="alias" subtype="original">Memorie di Lorenzo Da Ponte, da Cèneda</title>
+               <title type="alias" subtype="other">Memoiren von Lorenz da Ponte von Ceneda; Mein abenteuerliches Leben</title>
+               <author ref="#hsl_person_id_1890">
+                  <persName>Ponte, Lorenzo Da</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1426072775</idno>
+               <idno type="URL" subtype="Digitalisat">https://books.google.de/books?id=QHBUAAAAYAAJ</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8024" resp="#awilfing" cert="medium">
+               <title type="main">?Jubiläumsausgabe 1887</title>
+               <title type="alternative">Il dissoluto punito ossia Il Don Giovanni, KV527</title>
+               <author ref="#hsl_person_id_189">
+                  <persName>Mozart, Wolfgang Amadeus</persName>
+               </author>
+               <author ref="#hsl_person_id_1065">
+                  <persName>Kalbeck, Max</persName>
+               </author>
+               <author ref="#hsl_person_id_2405">
+                  <persName>Fuchs, Johann Nepomuk</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8025" resp="#awilfing" cert="medium">
+               <title type="main">Par droit de conquête</title>
+               <author ref="#hsl_person_id_156">
+                  <persName>Legouvé, Ernest</persName>
+               </author>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q110610699</idno>
+               <idno type="URL" subtype="Digitalisat">https://catalogue.bnf.fr/ark:/12148/cb44380830b</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8026" resp="#awilfing" cert="medium">
+               <title type="main">Les Bourgeois de Pont-Arcy</title>
+               <author ref="#hsl_person_id_3375">
+                  <persName>Sardou, Victorien</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8027" resp="#awilfing" cert="medium">
+               <title type="main">La Chanoinesse</title>
+               <author ref="#hsl_person_id_284">
+                  <persName>Scribe, Eugène</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8028" resp="#awilfing" cert="medium">
+               <title type="main">Valérie</title>
+               <author ref="#hsl_person_id_156">
+                  <persName>Legouvé, Ernest</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10452">Valérie</name>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8029" resp="#awilfing" cert="medium">
+               <title type="main">Andromaque</title>
+               <title type="alias" xml:lang="de">Andromache</title>
+               <title type="alias" subtype="other">Andromacha</title>
+               <author ref="#hsl_person_id_223">
+                  <persName>Racine, Jean</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10454">Andromque</name>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/4317607-0</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q512807</idno>
+               <idno type="URL" subtype="Digitalisat">https://catalogue.bnf.fr/ark:/12148/cb11968426t</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8030" resp="#awilfing" cert="medium">
+               <title type="main">Virginie</title>
+               <author ref="#hsl_person_id_10457">
+                  <persName>Guiraud, Alxandre</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10456">Virginie</name>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8031" resp="#awilfing" cert="medium">
+               <title type="main">Polymnie</title>
+               <title type="alternative">Spottgedicht</title>
+               <author ref="#hsl_person_id_173">
+                  <persName>Marmontel, Jean François</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8032" resp="#awilfing" cert="medium">
+               <title type="main">Céphale et Procris</title>
+               <title type="alias" xml:lang="de">Céphale et Procris ou L’amour conjugal; L’amour conjugal</title>
+               <title type="alias" subtype="other">Céphale et Procris ou L&amp;#39;amour conjugal; L&amp;#39; amour conjugal</title>
+               <author ref="#hsl_person_id_103">
+                  <persName>Grétry, André-Ernest-Modeste</persName>
+               </author>
+               <author ref="#hsl_person_id_173">
+                  <persName>Marmontel, Jean François</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300747713</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3010246</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8033" resp="#awilfing" cert="medium">
+               <title type="main">Didon</title>
+               <title type="alternative">Dido</title>
+               <author ref="#hsl_person_id_173">
+                  <persName>Marmontel, Jean François</persName>
+               </author>
+               <author ref="#hsl_person_id_215">
+                  <persName>Piccinni, Niccolò</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10473">Didon</name>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1074854462</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q104884071</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Didon_(Piccinni,_Niccolò)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8034" resp="#awilfing" cert="medium">
+               <title type="main">La Saint Huberty, d’après sa correspondance et ses papiers de famille</title>
+               <author ref="#hsl_person_id_8765">
+                  <persName>Goncourt, Edmond de</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8035" resp="#awilfing" cert="medium">
+               <title type="main">Pénélope</title>
+               <title type="alias" xml:lang="en">Penelope</title>
+               <author ref="#hsl_person_id_215">
+                  <persName>Piccinni, Niccolò</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10474">Pénélope</name>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q608337</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8036" resp="#awilfing" cert="high">
+               <title type="main">Dem aufgehenden Vollmonde, op. 3 Nr. 1</title>
+               <title type="alternative">Dem aufgehenden Vollmond</title>
+               <title type="alias" subtype="original">Dem aufgehenden Vollmonde</title>
+               <title type="alias" xml:lang="de">Lieder, op. 3. Nr. 1</title>
+               <title type="alias" subtype="other">Lieder, Mezzosopran, Violine, Klavier, op. 3, Nr. 1; Willst du mich sogleich verlassen?</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_8037">2 Lieder für Singstimme, Violine und Klavier, op. 3</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_100">
+                  <persName>Goethe, Johann Wolfgang von</persName>
+               </author>
+               <author ref="#hsl_person_id_2391">
+                  <persName>Mandyczewski, Eusebius</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1256967238</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q115157000</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/2_Lieder,_Op.3_(Mandyczewski,_Eusebius)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8037" resp="#awilfing" cert="high">
+               <title type="main">2 Lieder für Singstimme, Violine und Klavier, op. 3</title>
+               <title type="alias" xml:lang="de">Lieder, op. 3. Nr. 1; Dem aufgehenden Vollmonde</title>
+               <author ref="#hsl_person_id_100">
+                  <persName>Goethe, Johann Wolfgang von</persName>
+               </author>
+               <author ref="#hsl_person_id_2097">
+                  <persName>Silberstein, August</persName>
+               </author>
+               <author ref="#hsl_person_id_2391">
+                  <persName>Mandyczewski, Eusebius</persName>
+               </author>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q115157000</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/2_Lieder,_Op.3_(Mandyczewski,_Eusebius)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8038" resp="#awilfing" cert="high">
+               <title type="main">In der Dämmerung, op. 3 Nr. 2</title>
+               <title type="alias" subtype="original">In der Dämmerung</title>
+               <title type="alias" xml:lang="de">Lieder, op. 3. Nr. 1; Dem aufgehenden Vollmonde</title>
+               <title type="alias" subtype="other">Abend wandelt leise; Duette, Sopran, Alt, Violine, Violoncello, Klavier, op. 3, Nr. 2; Quintette, Sopran, Alt, Violine, Violoncello, Klavier, op. 3, Nr. 2</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_8037">2 Lieder für Singstimme, Violine und Klavier, op. 3</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_2097">
+                  <persName>Silberstein, August</persName>
+               </author>
+               <author ref="#hsl_person_id_2391">
+                  <persName>Mandyczewski, Eusebius</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1318124409</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q115157000</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/2_Lieder,_Op.3_(Mandyczewski,_Eusebius)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8039" resp="#awilfing" cert="high">
+               <title type="main">10 Variationen über ein Thema von G. Fr. Händel für Klavier in g-Moll, op. 6</title>
+               <title type="alias" subtype="original">Variationen, Klavier, op. 6</title>
+               <title type="alias" subtype="other">Variationen, Kl op. 6; 10 Variationen über ein Thema von Händel op. 6; Händel-Variationen (g-Moll), op. 6</title>
+               <author ref="#hsl_person_id_2391">
+                  <persName>Mandyczewski, Eusebius</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1204670137</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/10_Variationen_%C3%BCber_ein_Thema_von_G._Fr._H%C3%A4ndel%2C_Op.6_(Mandyczewski%2C_Eusebius)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8040" resp="#awilfing" cert="high">
+               <title type="main">30 Variationen über ein Thema von G. Fr. Händel für Klavier in d-Moll, op. 5</title>
+               <title type="alias" subtype="original">Variationen, Klavier, op. 5</title>
+               <title type="alias" subtype="other">30 Variationen über ein Thema von Händel op. 5; Variationen, Kl op. 5; Händel-Variationen (d-Moll), op. 5</title>
+               <author ref="#hsl_person_id_2391">
+                  <persName>Mandyczewski, Eusebius</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1204669775</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/30_Variationen_%C3%BCber_ein_Thema_von_G._Fr._H%C3%A4ndel%2C_Op.5_(Mandyczewski%2C_Eusebius)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8042" resp="#awilfing" cert="high">
+               <title type="main">Noveletten</title>
+               <title type="alternative">unklarer Bezug</title>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8043" resp="#awilfing" cert="high">
+               <title type="main">Quintett für 2 Violinen, 2 Violen und Cello in F-Dur, op. 4</title>
+               <title type="alias" subtype="original">Quintette, Violine (2), Viola (2), Violoncello, op. 4 (F-Dur)</title>
+               <author ref="#hsl_person_id_8665">
+                  <persName>Heinrich XXIV., Fürst von Reuß-Köstritz</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1232326917</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/String_Quintet,_Op.4_(Reuss,_Heinrich_XXIV)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8044" resp="#awilfing" cert="high">
+               <title type="main">Mozart’s Don Juan</title>
+               <title type="alias" xml:lang="de">Don Juan. Große Oper in zwei Akten. Nach dem Italienischen des Da Ponte. Für die deutsche Bühne bearbeitet</title>
+               <author ref="#hsl_person_id_1065">
+                  <persName>Kalbeck, Max</persName>
+               </author>
+               <author ref="#hsl_person_id_1890">
+                  <persName>Ponte, Lorenzo Da</persName>
+               </author>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q130743615</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8045" resp="#awilfing" cert="high">
+               <title type="main">Wiener Opernabende</title>
+               <author ref="#hsl_person_id_1065">
+                  <persName>Kalbeck, Max</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://www.digitale-sammlungen.de/de/details/bsb11657289</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8046" resp="#awilfing" cert="high">
+               <title type="main">Unsere klassischen Meister. Musikalische Lebens- und Charakterbilder</title>
+               <author ref="#hsl_person_id_5018">
+                  <persName>Gumprecht, Otto</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://catalog.hathitrust.org/Record/008614131</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8047" resp="#awilfing" cert="high">
+               <title type="main">Aus der Tonwelt. Essays. Neue Folge</title>
+               <author ref="#hsl_person_id_1846">
+                  <persName>Ehlert, Louis</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://catalog.hathitrust.org/Record/008962235</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8048" resp="#awilfing" cert="high">
+               <title type="main">Entwürfe. Gedanken. Fragmente. Aus nachgelassenen Papieren zusammengestellt</title>
+               <title type="alternative">Entwürfe, Gedanken und Fragmente</title>
+               <author ref="#hsl_person_id_319">
+                  <persName>Wagner, Richard</persName>
+               </author>
+               <author ref="#hsl_person_id_2768">
+                  <persName>Wolzogen, Hans von</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://archive.org/details/entwrfegedank00wagn/page/n6/mode/1up</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8049" resp="#awilfing" cert="high">
+               <title type="main">Wagner's "Parsifal"</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_8047">Aus der Tonwelt. Essays. Neue Folge</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_1846">
+                  <persName>Ehlert, Louis</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://babel.hathitrust.org/cgi/pt?id=njp.32101067650083&amp;seq=195</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8050" resp="#awilfing" cert="high">
+               <title type="main">The Carman's Whistle, T444</title>
+               <title type="alias" subtype="original">The carman&amp;#39;s whistle</title>
+               <title type="alias" subtype="other">Variation über The carman&amp;#39;s whistle</title>
+               <author ref="#hsl_person_id_1353">
+                  <persName>Byrd, William</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1197942939</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q125355892</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/The_Carman's_Whistle_(Byrd,_William)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8051" resp="#awilfing" cert="high">
+               <title type="main">The King's Hunt, MB125</title>
+               <title type="alias" subtype="original">The Kings hunt</title>
+               <title type="alias" subtype="other">The King&amp;#39;s hunt</title>
+               <author ref="#hsl_person_id_2659">
+                  <persName>Bull, John</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300338945</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/The_King%27s_Hunt%2C_FVB_135_(Bull%2C_John)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8052" resp="#awilfing" cert="high">
+               <title type="main">Sonate für Cembalo in g-Moll, K30</title>
+               <title type="alternative">Katzenfuge</title>
+               <title type="alias" subtype="original">Sonaten, Tasteninstr., K 30</title>
+               <title type="alias" xml:lang="de">Katzenfuge</title>
+               <title type="alias" xml:lang="en">Sonata in G Minor, K. 30; Fugue in G minor; Cat&amp;#39;s fugue; Cat fugue</title>
+               <title type="alias" subtype="other">Sonaten, Cemb K 30; Fuga del gatto</title>
+               <author ref="#hsl_person_id_6611">
+                  <persName>Scarlatti, Domenico</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300135785</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3408309</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Keyboard_Sonata_in_G_minor,_K.30_(Scarlatti,_Domenico)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8053" resp="#awilfing" cert="high">
+               <title type="main">Sonate für Cembalo in A-Dur, K209</title>
+               <title type="alias" subtype="original">Sonaten, Tasteninstrument, K 209 (A-Dur)</title>
+               <title type="alias" xml:lang="de">Sonate K. 209</title>
+               <title type="alias" xml:lang="en">Sonata K. 209</title>
+               <title type="alias" subtype="other">Sonaten, Klavier, K 209 (A-Dur); Sonaten, Tasteninstr., K 209; Sonaten, Cemb K 209; Sonaten, Cembalo, K 209 (A-Dur)</title>
+               <author ref="#hsl_person_id_6611">
+                  <persName>Scarlatti, Domenico</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300135890</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q6132113</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Keyboard_Sonata_in_A_major,_K.209_(Scarlatti,_Domenico)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8054" resp="#awilfing" cert="high">
+               <title type="main">Sämmtliche Werke für das Pianoforte</title>
+               <author ref="#hsl_person_id_1823">
+                  <persName>Czerny, Carl</persName>
+               </author>
+               <author ref="#hsl_person_id_6611">
+                  <persName>Scarlatti, Domenico</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/S%C3%A4mmtliche_Werke_f%C3%BCr_das_Pianoforte_(Scarlatti,_Domenico)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8055" resp="#awilfing" cert="high">
+               <title type="main">Polonaise für Klavier Nr. 4 in d-Moll, WFB A 30</title>
+               <title type="alias" subtype="original">Polonaisen, Klavier, WFB A 27-38. Nr. 4</title>
+               <title type="alias" xml:lang="de">Zwölf Polonaisen</title>
+               <title type="alias" xml:lang="en">12 Polonaises</title>
+               <title type="alias" subtype="other">12 Polonaisen, Nr. 4; Zwölf Polonaisen, Nr. 4; Polonaise d-Moll; Polonaise 4 (d-Moll); Polonaisen, Klavier, WFB A 30 (d-Moll)</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_4827">12 Polonaisen für Klavier, WFB A 27-38</note>
+               </noteGrp>
+               <author ref="#hsl_person_id_1793">
+                  <persName>Bach, Wilhelm Friedemann</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1151671304</idno>
+               <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q139737765</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/12_Polonaises%2C_F.12_(Bach%2C_Wilhelm_Friedemann)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8056" resp="#awilfing" cert="high">
+               <title type="main">Andante mit Variationen für Klavier in f-Moll, Hob. XVII:6</title>
+               <title type="alias" subtype="original">Stücke, Klavier, Hob 17 6 (f-Moll)</title>
+               <title type="alias" xml:lang="de">Andante mit Variationen f-Moll Hob. XVII/6</title>
+               <title type="alias" xml:lang="en">Variations in F minor; Andante with variations in F minor, H.XVII:6; Un piccolo divertimento</title>
+               <title type="alias" subtype="other">Variationen, Kl, H 17, 6; Fmoll Variationen; Andante mit Variationen (f-Moll); Variationen, Kl, Hob 17,6; Stücke, Kl H 17, 6</title>
+               <author ref="#hsl_person_id_114">
+                  <persName>Haydn, Joseph</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300070799</idno>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3554784</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Variations_in_F_minor,_Hob.XVII:6_(Haydn,_Joseph)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8057" resp="#awilfing" cert="high">
+               <title type="main">Sonate für Klavier in B-Dur, op. 24 Nr. 2</title>
+               <title type="alias" subtype="original">Sonaten, Klavier, op. 24. Nr. 2</title>
+               <author ref="#hsl_person_id_5363">
+                  <persName>Clementi, Muzio</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300038534</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/2_Piano_Sonatas%2C_Op.24_(Clementi%2C_Muzio)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8058" resp="#awilfing" cert="high">
+               <title type="main">Fjorton år tror jag visst att jag var</title>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q19528260</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Fjorton_%C3%A5r_tror_jag_visst_att_jag_va%27..._(Folk_Songs%2C_Swedish)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8059" resp="#awilfing" cert="high">
+               <title type="main">Ack, Värmeland, du sköna</title>
+               <title type="alternative">Wermeland</title>
+               <author ref="#hsl_person_id_10477">
+                  <persName>Fryxell, Anders</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://www.wikidata.org/wiki/Q404991</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/100_Folksongs_of_All_Nations_(Bantock,_Granville)</idno>
             </bibl>
       </listBibl>
       </body>
