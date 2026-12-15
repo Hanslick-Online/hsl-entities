@@ -911,6 +911,7 @@
                   <occupation style="background-color: dark-blue;">Theaterdirektor</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/130551716</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q29905780</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_B/Balocchino_Carlo.xml</idno>
                </person>
                <person xml:id="hsl_person_id_20" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -1042,6 +1043,7 @@
                      <bibl n="hsl_work_id_7873">Morgengruß, MWV K 100</bibl>
                      <bibl n="hsl_work_id_7874">Erster Verlust, MWV K 110</bibl>
                      <bibl n="hsl_work_id_8020">Infelice, MWV H 5</bibl>
+                     <bibl n="hsl_work_id_8060">Ouvertüre in C-Dur für Blasorchester, MWV P 1 (Bearbeitung für Orchester)</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_22" resp="#awilfing" cert="high">
@@ -1309,7 +1311,6 @@
                      <bibl n="hsl_work_id_3606">Bianca e Fernando</bibl>
                      <bibl n="hsl_work_id_3608">La straniera</bibl>
                      <bibl n="hsl_work_id_3609">Zaira</bibl>
-                     <bibl n="hsl_work_id_3643">Arie</bibl>
                      <bibl n="hsl_work_id_3811">Ismene</bibl>
                      <bibl n="hsl_work_id_3830">Ernani (Fragment)</bibl>
                   </listBibl>
@@ -1918,6 +1919,7 @@
                      <bibl n="hsl_work_id_7982">Vorschneller Schwur, op. 95 Nr. 5</bibl>
                      <bibl n="hsl_work_id_7983">Der Jäger, op. 95 Nr. 4</bibl>
                      <bibl n="hsl_work_id_7984">Mit vierzig Jahren ist der Berg erstiegen, op. 94 Nr. 1</bibl>
+                     <bibl n="hsl_work_id_7985">Mein Herz ist schwer, mein Auge wacht, op. 94 Nr. 3</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_42" resp="#awilfing" cert="high">
@@ -2674,8 +2676,6 @@
                      <forename/>
                      <surname>Euripides</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">485/80-406</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118531395</idno>
@@ -3690,7 +3690,7 @@
                      <bibl n="hsl_work_id_3334">Symphonie in d-Moll, Hob. I:80</bibl>
                      <bibl n="hsl_work_id_3353">Quartett für 2 Violinen, Viola und Cello in G-Dur</bibl>
                      <bibl n="hsl_work_id_3456">Quartett für 2 Violinen, Viola und Cello in g-Moll, Hob. III:33</bibl>
-                     <bibl n="hsl_work_id_3642">Symphonie</bibl>
+                     <bibl n="hsl_work_id_3642">Symphonie in B-Dur</bibl>
                      <bibl n="hsl_work_id_3714">Symphonie in C-Dur, Hob. I:82</bibl>
                      <bibl n="hsl_work_id_3756">Quartett für 2 Violinen, Viola und Cello in D-Dur, Hob.III:34</bibl>
                      <bibl n="hsl_work_id_3788">Quartett für 2 Violinen, Viola und Cello in G-Dur, Hob. III:4</bibl>
@@ -7156,6 +7156,9 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/13775339X</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q84821</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_H/Heissler_Carl.xml</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_8060">Ouvertüre in C-Dur für Blasorchester, MWV P 1 (Bearbeitung für Orchester)</bibl>
+                  </listBibl>
                </person>
                <person xml:id="hsl_person_id_262" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -7619,10 +7622,8 @@
                      <bibl n="hsl_work_id_7689">Symphonie Nr. 3 in D-Dur, D200</bibl>
                      <bibl n="hsl_work_id_7876">Im Dorfe, D911 Nr. 17</bibl>
                      <bibl n="hsl_work_id_7877">Nacht und Träume, D827</bibl>
-                     <bibl n="hsl_work_id_7964">Kolmas Klage, D217</bibl>
-                  </listBibl>
-                  <listBibl type="characterOf">
                      <bibl n="hsl_work_id_7878">An Sylvia, D891</bibl>
+                     <bibl n="hsl_work_id_7964">Kolmas Klage, D217</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_280" resp="#awilfing" cert="high">
@@ -8082,8 +8083,6 @@
                      <bibl n="hsl_work_id_6537">Timon of Athens</bibl>
                      <bibl n="hsl_work_id_7606">The Tempest</bibl>
                      <bibl n="hsl_work_id_7759">Shakspeare's dramatische Werke, 12. Bd.</bibl>
-                  </listBibl>
-                  <listBibl type="characterOf">
                      <bibl n="hsl_work_id_7878">An Sylvia, D891</bibl>
                   </listBibl>
                </person>
@@ -8697,8 +8696,6 @@
                      <forename/>
                      <surname>Virgil</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0019-09-21">0019-09-21</death>
                   <note type="lifespan">70-19 v.u.Z.</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118626574</idno>
@@ -9521,7 +9518,6 @@
                      <forename/>
                      <surname>Sophokles</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
                   <note type="lifespan">497/496-406/405 v.u.Z.</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
@@ -10247,8 +10243,6 @@
                      <forename/>
                      <surname>Platon</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">428/7-348/7 v.u.Z.</note>
                   <occupation style="background-color: light-orange;">Philosoph</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118594893</idno>
@@ -11131,7 +11125,7 @@
                   <note type="lifespan">unbekannt (6. Jhdt. v.u.Z.)</note>
                   <occupation style="background-color: dark-cyan;">Adeliger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/11865523X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q225198</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q225198</idno>
                </person>
                <person xml:id="hsl_person_id_452" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -12153,7 +12147,6 @@
                      <forename/>
                      <surname>Phythagoras</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
                   <note type="lifespan">ca. 570-ca. 496 v.u.Z.</note>
                   <occupation style="background-color: light-orange;">Philosoph</occupation>
                   <occupation style="background-color: dark-brown;">Mathematiker</occupation>
@@ -12474,8 +12467,6 @@
                      <forename/>
                      <surname>Alexander der Große</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">356-323 v.u.Z.</note>
                   <occupation style="background-color: orange;">Monarch</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118501828</idno>
@@ -13494,8 +13485,6 @@
                      <forename/>
                      <surname>Aristophanes</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">ca. 445-385 v.u.Z.</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118503987</idno>
@@ -14076,6 +14065,7 @@
                      <bibl n="hsl_work_id_7530">Das Kraut Vergessenheit, op. 14 Nr. 1</bibl>
                      <bibl n="hsl_work_id_7531">Ländliches Frühlingslied, op. 14 Nr. 2</bibl>
                      <bibl n="hsl_work_id_7657">Juniuslieder</bibl>
+                     <bibl n="hsl_work_id_7985">Mein Herz ist schwer, mein Auge wacht, op. 94 Nr. 3</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_715" resp="#awilfing" cert="high">
@@ -16257,8 +16247,6 @@
                      <forename/>
                      <surname>Aischylus; Aeschylos</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">525-456 v.u.Z.</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118500856</idno>
@@ -19406,8 +19394,6 @@
                      <forename/>
                      <surname>Aristoteles</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">384-322 v.u.Z.</note>
                   <occupation style="background-color: light-orange;">Philosoph</occupation>
                   <occupation style="background-color: green;">Polyhistor</occupation>
@@ -42133,6 +42119,7 @@
                      <forename>John</forename>
                      <surname>Bull</surname>
                   </persName>
+                  <birth notBefore="1562-01-01" notAfter="1562-12-31">1562</birth>
                   <death when="1628-03-12">1628-03-12</death>
                   <note type="lifespan">1562-1628</note>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
@@ -42462,8 +42449,6 @@
                      <forename/>
                      <surname>Cäsar</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">100-44 v.u.Z.</note>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <occupation style="background-color: light-gray;">Offizier</occupation>
@@ -42477,8 +42462,6 @@
                      <forename>Königin von Ägypten</forename>
                      <surname>Kleopatra VII.</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">69-30 v.u.Z.</note>
                   <occupation style="background-color: darker-purple;">Monarchin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/11856322X</idno>
@@ -51690,6 +51673,7 @@
                   <note type="lifespan">1853-nach 1907</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <occupation style="background-color: dark-gray;">Sängerin (Mezzo-Sopran)</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1318483530</idno>
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q107262334</idno>
                </person>
                <person xml:id="hsl_person_id_3363" resp="#awilfing" cert="medium">
@@ -60594,7 +60578,7 @@
                      <surname>Wessely</surname>
                   </persName>
                   <persName type="alternative">
-                     <forename>Hanns; Wessely</forename>
+                     <forename>Hanns / Joseph</forename>
                      <surname>Wessely</surname>
                   </persName>
                   <birth when="1862-10-23">1862-10-23</birth>
@@ -62456,7 +62440,7 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/140646345</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q654604</idno>
                </person>
-               <person xml:id="hsl_person_id_4173" resp="#awilfing" cert="medium">
+               <person xml:id="hsl_person_id_4173" resp="#awilfing" cert="high">
                   <persName type="main">
                      <forename>Großfürstin von Russland</forename>
                      <surname>Helene</surname>
@@ -62874,7 +62858,7 @@
                   <note type="lifespan">1757-1835</note>
                   <occupation style="background-color: light-orange;">Librettist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1026355931</idno>
-                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q133069391</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q102280670</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_2615">Lodoiska</bibl>
                   </listBibl>
@@ -68188,8 +68172,6 @@
                      <forename/>
                      <surname>Ovid</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0017-01-01">0017-01-01</death>
                   <note type="lifespan">43 v.u.Z.-17 n.u.Z.</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118590995</idno>
@@ -69833,6 +69815,7 @@
                   <occupation style="background-color: dark-orange;">Minnesänger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118586874</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q62708</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/156414</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_N/Neidhard_von_Reuental.xml</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7128">2 Altdeutsche Lieder, BV207</bibl>
@@ -79018,7 +79001,7 @@
                   <note type="lifespan">unbekannt (19. Jhdt.)</note>
                   <occupation style="background-color: light-orange;">Librettist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1051228298</idno>
-                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q139171172</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q102283259</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_2461">Columella o Il pazzo per amore</bibl>
                   </listBibl>
@@ -82216,8 +82199,6 @@
                      <forename/>
                      <surname>Horaz</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0008-11-27">0008-11-27</death>
                   <note type="lifespan">65-8 v.u.Z.</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: light-orange;">Philosoph</occupation>
@@ -83999,8 +83980,6 @@
                      <forename/>
                      <surname>Sokrates</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">469-399 v.u.Z.</note>
                   <occupation style="background-color: light-orange;">Philosoph</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118615270</idno>
@@ -87998,6 +87977,7 @@
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1328479021</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q6389953</idno>
                </person>
                <person xml:id="hsl_person_id_6181" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -89974,7 +89954,7 @@
                   <note type="lifespan">1835-1877</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1329208838</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q102279067</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q102279067</idno>
                </person>
                <person xml:id="hsl_person_id_6343" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -91018,8 +90998,6 @@
                      <forename>Sinopensis</forename>
                      <surname>Diogenes</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">unbekannt (5.-4. Jhdt. v.u.Z.)</note>
                   <occupation style="background-color: light-orange;">Philosoph</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118525867</idno>
@@ -93144,8 +93122,8 @@
                      <surname>Grammann</surname>
                   </persName>
                   <persName type="alternative">
-                     <forename/>
-                     <surname>Gramann; Gramman</surname>
+                     <forename>Karl</forename>
+                     <surname>Gramann / Gramman</surname>
                   </persName>
                   <birth when="1842-06-03">1842-06-03</birth>
                   <death when="1897-01-30">1897-01-30</death>
@@ -96607,8 +96585,6 @@
                      <forename>Titus Maccius</forename>
                      <surname>Plautus</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">ca. 254-184</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118594974</idno>
@@ -98588,8 +98564,6 @@
                      <forename>Marcus Tullius</forename>
                      <surname>Cicero</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0043-12-07">0043-12-07</death>
                   <note type="lifespan">106-43 v.u.Z.</note>
                   <occupation style="background-color: deep-dark-orange;">Redner</occupation>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
@@ -103477,7 +103451,7 @@
                   <note type="lifespan">1799-1864</note>
                   <occupation style="background-color: dark-gray;">Sängerin (Alt)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1326951521</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q23926882</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q23926882</idno>
                </person>
                <person xml:id="hsl_person_id_7710" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -104195,7 +104169,7 @@
                   <note type="lifespan">1815-1891</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1327361345</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3066495</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3066495</idno>
                </person>
                <person xml:id="hsl_person_id_7801" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -104450,8 +104424,6 @@
                      <forename/>
                      <surname>Euclid</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">(unbekannt) 3. Jhdt. v.u.Z.</note>
                   <occupation style="background-color: dark-brown;">Mathematiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118638955</idno>
@@ -110035,8 +110007,6 @@
                      <forename/>
                      <surname>Hippokrates</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">460-370</note>
                   <occupation style="background-color: dark-orange;">Mediziner</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/11855140X</idno>
@@ -112226,8 +112196,6 @@
                      <forename>König von Makedonien</forename>
                      <surname>Philipp II.</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">382-336</note>
                   <occupation style="background-color: orange;">Monarch</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118593838</idno>
@@ -113041,8 +113009,6 @@
                      <forename/>
                      <surname>Herodias</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0039-12-31">0039-12-31</death>
                   <note type="lifespan">8 v.u.Z. - 39 n.u.Z.</note>
                   <occupation style="background-color: darker-purple;">Monarchin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119534355</idno>
@@ -113213,8 +113179,6 @@
                      <forename/>
                      <surname>Buddha</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
-                  <death when="0001-01-01">0001-01-01</death>
                   <note type="lifespan">563-483 v.u.Z.</note>
                   <occupation style="background-color: green;">Religionsstifter</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118664417</idno>
@@ -114271,6 +114235,7 @@
                   <occupation style="background-color: light-gray;">Violinist</occupation>
                   <occupation style="background-color: darker-orange;">Sänger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/136649130</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q141458883</idno>
                </person>
                <person xml:id="hsl_person_id_9115" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -117234,7 +117199,7 @@
                   <occupation style="background-color: orange;">Komponistin</occupation>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1071505408</idno>
-                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q138999956</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94758020</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7083">Petite valse für Klavier, op. 12</bibl>
                   </listBibl>
@@ -119505,7 +119470,6 @@
                      <forename/>
                      <surname>Polykrates</surname>
                   </persName>
-                  <birth when="0001-01-01">0001-01-01</birth>
                   <note type="lifespan">ca. 570-522 v.u.Z.</note>
                   <occupation style="background-color: orange;">Monarch</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/132258900</idno>
@@ -119821,7 +119785,8 @@
                   <occupation style="background-color: gray;">Regisseur</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/131575872</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1706990</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1706990</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_F/Fischer_Familie_1.xml</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_F/Fischer_Joseph_1780_1862.xml</idno>
                </person>
                <person xml:id="hsl_person_id_9924" resp="#awilfing" cert="high">
@@ -120276,7 +120241,7 @@
                   <note type="lifespan">1710-1792</note>
                   <occupation style="background-color: dark-green;">Klavierbauer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1043784780</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q18877545</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q18877545</idno>
                </person>
                <person xml:id="hsl_person_id_9956" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -121699,7 +121664,7 @@
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118804634</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q318337</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q318337</idno>
                </person>
                <person xml:id="hsl_person_id_10100" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121711,7 +121676,7 @@
                   <note type="lifespan">1764-1812</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/100506178</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1488840</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1488840</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7758">La Mort de Henri IV.</bibl>
                   </listBibl>
@@ -121727,7 +121692,7 @@
                   <occupation style="background-color: green;">Jurist</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/172617081</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q113239003</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q113239003</idno>
                </person>
                <person xml:id="hsl_person_id_10102" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121751,7 +121716,7 @@
                   <death when="1641-12-22">1641-12-22</death>
                   <note type="lifespan">1560-1641</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/11879938X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q379953</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q379953</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/258979/</idno>
                </person>
                <person xml:id="hsl_person_id_10104" resp="#awilfing" cert="medium">
@@ -121765,7 +121730,7 @@
                   <occupation style="background-color: darker-blue;">Verleger</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118949047</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q552619</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q552619</idno>
                </person>
                <person xml:id="hsl_person_id_10105" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121789,7 +121754,7 @@
                   <occupation style="background-color: dark-green;">Minister</occupation>
                   <occupation style="background-color: red;">Bankier</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116645148</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q665957</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q665957</idno>
                </person>
                <person xml:id="hsl_person_id_10107" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121802,7 +121767,7 @@
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <occupation style="background-color: green;">Jurist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/10422231X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q512930</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q512930</idno>
                </person>
                <person xml:id="hsl_person_id_10109" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121815,8 +121780,8 @@
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118638475</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q123089</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/15088/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q123089</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/15088</idno>
                </person>
                <person xml:id="hsl_person_id_10110" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121833,7 +121798,7 @@
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: light-purple;">Pädagoge</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1294432486</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3407779</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3407779</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7905">Richard Darlington</bibl>
                      <bibl n="hsl_work_id_7906">Trente ans, ou la Vie d’un joueur</bibl>
@@ -121851,7 +121816,7 @@
                   <occupation style="background-color: dark-orange;">Kunsthistoriker</occupation>
                   <occupation style="background-color: cyan;">Ästhetiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117436658</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q101640</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q101640</idno>
                </person>
                <person xml:id="hsl_person_id_10112" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121866,7 +121831,7 @@
                   <death notBefore="1878-01-01" notAfter="1878-12-31">1878</death>
                   <note type="lifespan">1812-1878</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117436704</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q85088185</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q85088185</idno>
                </person>
                <person xml:id="hsl_person_id_10113" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121882,10 +121847,10 @@
                   <note type="lifespan">1818-1878</note>
                   <occupation style="background-color: dark-gray;">Sängerin (Mezzo-Sopran)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117408581</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q275478</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q275478</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/365026/</idno>
-                  <idno type="URI" subtype="OEML">https://dx.doi.org/10.1553/0x0001e4f1</idno>
-                  <idno type="URI" subtype="OEBL">https://doi-org.uaccess.univie.ac.at/10.1553/0x00284fe3</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_T/Treffz_Henriette.xml</idno>
+                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_S/Strauss_Henriette_1818_1878.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10114" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121902,7 +121867,7 @@
                   <occupation style="background-color: gray;">Sängerin</occupation>
                   <occupation style="background-color: dark-red;">Schauspielerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1083832123</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q85083694</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q85083694</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/364972/</idno>
                </person>
                <person xml:id="hsl_person_id_10115" role="fictional" resp="#awilfing" cert="medium">
@@ -121928,7 +121893,7 @@
                   <note type="lifespan">1880-1948</note>
                   <occupation style="background-color: gray;">Sängerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116870486</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q94752530</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94752530</idno>
                </person>
                <person xml:id="hsl_person_id_10149" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -121967,7 +121932,8 @@
                   <note type="lifespan">1847-1916</note>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117626651</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q79119</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q79119</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/116304</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_T/Thun-Hohenstein_Franz_1847_1916.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10153" resp="#awilfing" cert="medium">
@@ -121980,7 +121946,7 @@
                   <note type="lifespan">1755-1783</note>
                   <occupation style="background-color: gray;">Sängerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/138337705</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q138925169</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q138925169</idno>
                </person>
                <person xml:id="hsl_person_id_10154" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122005,7 +121971,7 @@
                   <note type="lifespan">1859-1910</note>
                   <occupation style="background-color: gray;">Sängerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1171233183</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q134701373</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q134701373</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/194805/</idno>
                </person>
                <person xml:id="hsl_person_id_10156" role="fictional" resp="#awilfing" cert="medium">
@@ -122055,7 +122021,7 @@
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <occupation style="background-color: dark-red;">Diplomat</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/105608104X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q4401542</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q4401542</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7797">Home! Sweet Home!</bibl>
                   </listBibl>
@@ -122070,7 +122036,7 @@
                   <note type="lifespan">1732–1812</note>
                   <occupation style="background-color: dark-green;">Klavierbauer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/132580454</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q264239</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q264239</idno>
                </person>
                <person xml:id="hsl_person_id_10193" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122138,7 +122104,7 @@
                   <death when="1631-07-28">1631-07-28</death>
                   <note type="lifespan">1569-1631</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118667491</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q457209</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q457209</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7832">Le gesta del Cid</bibl>
                   </listBibl>
@@ -122151,7 +122117,7 @@
                   <note type="lifespan">82 - 30 v.u.Z</note>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118503529</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q51673</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q51673</idno>
                </person>
                <person xml:id="hsl_person_id_10264" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122162,7 +122128,7 @@
                   <occupation style="background-color: light-gray;">Apostel</occupation>
                   <occupation style="background-color: red;">Heiliger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118502891</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q43399</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q43399</idno>
                </person>
                <person xml:id="hsl_person_id_10265" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122306,7 +122272,7 @@
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/12390921X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q545451</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q545451</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_P/Perti_Giacomo.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10280" resp="#awilfing" cert="high">
@@ -122320,7 +122286,7 @@
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/134000358</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q594181</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q594181</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_O/Orlandini_Giuseppe.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10281" resp="#awilfing" cert="high">
@@ -122333,7 +122299,7 @@
                   <note type="lifespan">1856–1933</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1170097693</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q27989351</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q27989351</idno>
                </person>
                <person xml:id="hsl_person_id_10282" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122365,9 +122331,9 @@
                   <occupation style="background-color: light-blue;">Sänger (Bariton)</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117133442</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q55913795</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q55913795</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_S/Schuetky_Familie.xml</idno>
-                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_s/Schuetky_Franz-Josef_1817_1893.xml</idno>
+                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_S/Schuetky_Franz-Josef_1817_1893.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10285" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122433,7 +122399,7 @@
                   <note type="lifespan">1867-1894</note>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1184937923</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q102075902</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q102075902</idno>
                </person>
                <person xml:id="hsl_person_id_10292" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122445,7 +122411,7 @@
                   <note type="lifespan">1683-1743</note>
                   <occupation style="background-color: dark-red;">Förster</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1019343583</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q138864044</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q138864044</idno>
                </person>
                <person xml:id="hsl_person_id_10293" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122456,8 +122422,8 @@
                   <death when="1736-04-21">1736-04-21</death>
                   <note type="lifespan">1663-1736</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118605941</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q152428</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/5071/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q152428</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/5071</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_E/Eugen_Prinz_von_Savoyen.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10295" resp="#awilfing" cert="medium">
@@ -122468,7 +122434,7 @@
                   <birth notBefore="1824-01-01" notAfter="1824-12-31">1824</birth>
                   <note type="lifespan">1824-</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1123516146</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q95238579</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q95238579</idno>
                </person>
                <person xml:id="hsl_person_id_10296" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122507,7 +122473,7 @@
                   <note type="lifespan">1847–1932</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1330625277</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q66022774</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q66022774</idno>
                </person>
                <person xml:id="hsl_person_id_10299" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122542,7 +122508,7 @@
                   <occupation style="background-color: yellow;">Unternehmer</occupation>
                   <occupation style="background-color: darker-brown;">Philantrop</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119335344</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q910862</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q910862</idno>
                </person>
                <person xml:id="hsl_person_id_10302" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122555,7 +122521,7 @@
                   </persName>
                   <occupation style="background-color: light-yellow;">Sagenfigur</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118829203</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q320449</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q320449</idno>
                </person>
                <person xml:id="hsl_person_id_10303" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122564,7 +122530,7 @@
                   </persName>
                   <occupation style="background-color: light-yellow;">Sagenfigur</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1053648405</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q192109</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q192109</idno>
                </person>
                <person xml:id="hsl_person_id_10304" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122577,7 +122543,7 @@
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119296225</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q128232</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q128232</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_S/Schweitzer_Anton.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10305" resp="#awilfing" cert="high">
@@ -122590,7 +122556,7 @@
                   <note type="lifespan">1825–1844</note>
                   <occupation style="background-color: darker-cyan;">Maler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1068389397</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q110223289</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q110223289</idno>
                </person>
                <person xml:id="hsl_person_id_10306" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122624,7 +122590,7 @@
                   <occupation style="background-color: light-purple;">Cellist</occupation>
                   <occupation style="background-color: light-gray;">Musikautor</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1055143696</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q19998185</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q19998185</idno>
                </person>
                <person xml:id="hsl_person_id_10310" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122711,7 +122677,7 @@
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <occupation style="background-color: dark-red;">Schauspielerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116638702</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q19758045</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q19758045</idno>
                </person>
                <person xml:id="hsl_person_id_10318" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122751,7 +122717,8 @@
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117457507</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q19127081</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q19127081</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/10580</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7894">Der Feldprediger</bibl>
                   </listBibl>
@@ -122787,7 +122754,7 @@
                   <occupation style="background-color: light-red;">Musiklehrer</occupation>
                   <occupation style="background-color: darker-orange;">Sänger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/133698491</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q4241460</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q4241460</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7897">Těšme se blahou nadějí</bibl>
                   </listBibl>
@@ -122801,7 +122768,7 @@
                   <death when="1878-05-10">1878-05-10</death>
                   <note type="lifespan">1802-1878</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/121167933</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q109832978</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q109832978</idno>
                </person>
                <person xml:id="hsl_person_id_10326" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122812,8 +122779,8 @@
                   <death when="1676-08-17">1676-08-17</death>
                   <note type="lifespan">1622-1676</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118542273</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q31220</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/17407/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q31220</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/17407</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7898">Der abenteuerliche Simplicissimus</bibl>
                   </listBibl>
@@ -122827,7 +122794,7 @@
                   <death when="1833-12-17">1833-12-17</death>
                   <note type="lifespan">1812-1833</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118547070</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q44600</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q44600</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/258178/</idno>
                </person>
                <person xml:id="hsl_person_id_10328" role="fictional" resp="#awilfing" cert="medium">
@@ -122861,7 +122828,7 @@
                   <death when="1876-10-19">1876-10-19</death>
                   <note type="lifespan">1795-1876</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/128645121</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3092326</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3092326</idno>
                </person>
                <person xml:id="hsl_person_id_10331" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122876,7 +122843,7 @@
                   <death when="1877-10-14">1877-10-14</death>
                   <note type="lifespan">1805-1877</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/122691946</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2871646</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q2871646</idno>
                </person>
                <person xml:id="hsl_person_id_10332" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -122887,8 +122854,8 @@
                   <death when="1883-04-24">1883-04-24</death>
                   <note type="lifespan">1811-1883</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118794361</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q609039</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/89380/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q609039</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/89380</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7901">Mademoiselle de La Seiglière</bibl>
                      <bibl n="hsl_work_id_7902">Le Gendre de Monsieur Poirier</bibl>
@@ -122903,7 +122870,7 @@
                   <death when="1833-10-15">1833-10-15</death>
                   <note type="lifespan">1783-1833</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119089769</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1238669</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1238669</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7906">Trente ans, ou la Vie d’un joueur</bibl>
                   </listBibl>
@@ -122922,7 +122889,7 @@
                   <note type="lifespan">1784-1859</note>
                   <occupation style="background-color: darker-orange;">Sänger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1327649748</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3072860</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3072860</idno>
                </person>
                <person xml:id="hsl_person_id_10335" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123032,7 +122999,7 @@
                   <occupation style="background-color: light-gray;">Musikautor</occupation>
                   <occupation style="background-color: light-red;">Musiklehrer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116898798</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q55899341</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q55899341</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7908">Pasticcio, von Canto Spianato</bibl>
                   </listBibl>
@@ -123046,6 +123013,7 @@
                   <occupation style="background-color: green;">Jurist</occupation>
                   <occupation style="background-color: light-gray;">Musikautor</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116806494</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q99031184</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7909">Johann Sebastian Bach's Leben, Wirken und Werke. Ein Beitrag zur Kunstgeschichte des achtzehnten Jahrhunderts. Als Programm zu dem am 28. Julius 1850 eintretenden Säculartage des Todes von Johann Sebastian Bach</bibl>
                   </listBibl>
@@ -123060,7 +123028,8 @@
                   <note type="lifespan">1670-1733</note>
                   <occupation style="background-color: orange;">Monarch</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118505084</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q53437</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q53437</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/112762</idno>
                </person>
                <person xml:id="hsl_person_id_10346" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123072,7 +123041,7 @@
                   <note type="lifespan">1696-1763</note>
                   <occupation style="background-color: orange;">Monarch</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118505092</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q53438</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q53438</idno>
                </person>
                <person xml:id="hsl_person_id_10347" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123084,7 +123053,7 @@
                   <note type="lifespan">1797-1850</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117401773</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q22020690</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q22020690</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_T/Titze_Ludwig.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10348" resp="#awilfing" cert="high">
@@ -123129,7 +123098,7 @@
                   <occupation style="background-color: light-gray;">Beamter</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/100019943</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q5074749</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q5074749</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_1918">Souvenirs de F. Blangini</bibl>
                   </listBibl>
@@ -123237,7 +123206,7 @@
                   </persName>
                   <occupation style="background-color: light-yellow;">Sagenfigur</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119009129</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q6612</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q6612</idno>
                </person>
                <person xml:id="hsl_person_id_10361" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123258,7 +123227,8 @@
                   <note type="lifespan">1833–1892</note>
                   <occupation style="background-color: gray;">Psychiater</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117009334</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q62972</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q62972</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/8934</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_M/Meynert_Theodor_1833_1892.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10363" resp="#awilfing" cert="high">
@@ -123275,7 +123245,7 @@
                   <note type="lifespan">1274–1329</note>
                   <occupation style="background-color: orange;">Monarch</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118789090</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q187312</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q187312</idno>
                </person>
                <person xml:id="hsl_person_id_10364" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123293,7 +123263,7 @@
                   <occupation style="background-color: light-red;">Musiklehrer</occupation>
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118573632</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q348282</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q348282</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7921">Arabeski für Klavier, op. 4</bibl>
                      <bibl n="hsl_work_id_7922">Birjulʹki für Klavier, op. 2</bibl>
@@ -123315,7 +123285,8 @@
                   <occupation style="background-color: blue;">Ingenieur</occupation>
                   <occupation style="background-color: light-gray;">Offizier</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119224151</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q208546</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q208546</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/15166</idno>
                </person>
                <person xml:id="hsl_person_id_10366" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123327,7 +123298,7 @@
                   <note type="lifespan">1816-1844</note>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/139746714</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1356634</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1356634</idno>
                </person>
                <person xml:id="hsl_person_id_10367" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123341,7 +123312,8 @@
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <occupation style="background-color: dark-green;">Minister</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/139158227</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1312870</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1312870</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/149070</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_C/Conrad-Eybesfeld_Siegmund_1821_1898.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10368" resp="#awilfing" cert="high">
@@ -123367,7 +123339,7 @@
                   <occupation style="background-color: dark-brown;">Mathematiker</occupation>
                   <occupation style="background-color: dark-blue;">Geograph</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118510215</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q75845</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q75845</idno>
                </person>
                <person xml:id="hsl_person_id_10370" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123391,7 +123363,7 @@
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <occupation style="background-color: red;">Historiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119059126</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q215375</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q215375</idno>
                </person>
                <person xml:id="hsl_person_id_10372" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123403,7 +123375,8 @@
                   <note type="lifespan">1788-1862</note>
                   <occupation style="background-color: darker-cyan;">Maler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118748181</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q550815</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q550815</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/149942</idno>
                </person>
                <person xml:id="hsl_person_id_10373" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123417,7 +123390,8 @@
                   <occupation style="background-color: darker-orange;">Sänger</occupation>
                   <occupation style="background-color: light-red;">Sekretär</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/132407639</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q769549</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q769549</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/150099</idno>
                </person>
                <person xml:id="hsl_person_id_10374" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123431,7 +123405,7 @@
                   <occupation style="background-color: dark-green;">Journalist</occupation>
                   <occupation style="background-color: green;">Jurist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117029602</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q660553</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q660553</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7956">Histoire de Marie Stuart</bibl>
                   </listBibl>
@@ -123448,7 +123422,7 @@
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: red;">Historiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117253006</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q55126737</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q55126737</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7954">Johann Valentin Teichmanns literarischer Nachlaß</bibl>
                   </listBibl>
@@ -123464,7 +123438,8 @@
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: darker-purple;">Bibliothekar</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118532790</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1091989</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1091989</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/11315</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7959">Bellah</bibl>
                   </listBibl>
@@ -123516,7 +123491,7 @@
                   <occupation style="background-color: light-brown;">Bischof</occupation>
                   <occupation style="background-color: dark-cyan;">Adeliger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/102466505</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1341910</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1341910</idno>
                </person>
                <person xml:id="hsl_person_id_10382" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123530,7 +123505,8 @@
                   <occupation style="background-color: darker-purple;">Bibliothekar</occupation>
                   <occupation style="background-color: light-purple;">Pädagoge</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117581488</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1947855</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1947855</idno>
+                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_B/Becker_Moritz-Alois_1812_1887.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10383" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123553,7 +123529,8 @@
                   <occupation style="background-color: dark-green;">Klavierbauer</occupation>
                   <occupation style="background-color: yellow;">Unternehmer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116099968</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q69789</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q69789</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/149366</idno>
                </person>
                <person xml:id="hsl_person_id_10385" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123565,7 +123542,7 @@
                   <note type="lifespan">1854-1919</note>
                   <occupation style="background-color: dark-gray;">Sängerin (Alt)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116724773</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q95663988</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q95663988</idno>
                   <idno type="URI" subtype="OEML">https://musiklexikon.ac.at/0xc1aa5576_0x0001e519</idno>
                </person>
                <person xml:id="hsl_person_id_10386" resp="#awilfing" cert="high">
@@ -123580,7 +123557,7 @@
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117441511</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q22918553</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q22918553</idno>
                </person>
                <person xml:id="hsl_person_id_10387" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123593,7 +123570,7 @@
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117575364</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q94916106</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94916106</idno>
                </person>
                <person xml:id="hsl_person_id_10388" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123607,7 +123584,7 @@
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <occupation style="background-color: dark-orange;">Pianist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116389060</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q20031622</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q20031622</idno>
                </person>
                <person xml:id="hsl_person_id_10389" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123624,7 +123601,7 @@
                   <occupation style="background-color: light-yellow;">Musikkritiker</occupation>
                   <occupation style="background-color: light-gray;">Musikautor</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116723114</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q94761038</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94761038</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7966">Der Messias von Bayreuth. Feuilletonistische Briefe an einen Freund in der Provinz</bibl>
                   </listBibl>
@@ -123639,7 +123616,7 @@
                   <note type="lifespan">1868-1918</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117140422</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q94738576</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94738576</idno>
                </person>
                <person xml:id="hsl_person_id_10391" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123651,7 +123628,7 @@
                   <note type="lifespan">1869-1939</note>
                   <occupation style="background-color: dark-red;">Schauspielerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1208753010</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q95697314</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q95697314</idno>
                </person>
                <person xml:id="hsl_person_id_10392" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123664,7 +123641,7 @@
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: light-orange;">Librettist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1055113843</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q109854281</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q109854281</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7967">Odysseus, op. 41</bibl>
                   </listBibl>
@@ -123680,7 +123657,8 @@
                   <occupation style="background-color: dark-orange;">Kunsthistoriker</occupation>
                   <occupation style="background-color: darker-green;">Archäologe</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/102510512</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1555941</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1555941</idno>
+                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_H/Heider_Gustav_1819_1897.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10394" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -123752,9 +123730,10 @@
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <occupation style="background-color: light-red;">Musiklehrer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/134489306</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1712896</idno>
-                  <idno type="URI" subtype="OEML">https://musiklexikon.ac.at/ml/musik_P/Pruewer_Julius.xml</idno>
-                  <idno type="URI" subtype="OEBL">https://biographien.ac.at/ID-0.3043170-1</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1712896</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/102051</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_P/Pruewer_Julius.xml</idno>
+                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_P/Pruewer_Julius_1874_1943.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10401" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123776,7 +123755,7 @@
                   <occupation style="background-color: green;">Polyhistor</occupation>
                   <occupation style="background-color: green;">Hochschullehrer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118784919</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q99609</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q99609</idno>
                </person>
                <person xml:id="hsl_person_id_10403" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123785,7 +123764,7 @@
                   </persName>
                   <occupation style="background-color: light-yellow;">Sagenfigur</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1084810107</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q762835</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q762835</idno>
                </person>
                <person xml:id="hsl_person_id_10404" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123810,7 +123789,7 @@
                   <note type="lifespan">1596-1645</note>
                   <occupation style="background-color: orange;">Monarch</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119098229</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q181915</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q181915</idno>
                </person>
                <person xml:id="hsl_person_id_10406" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -123856,11 +123835,11 @@
                      <forename>Jacob</forename>
                      <surname>Vogel</surname>
                   </persName>
-                  <birth notBefore="1584-01-01" notAfter="1584-12-31">1584</birth>
-                  <note type="lifespan">1584-?</note>
+                  <note type="lifespan">1584-nach 1630</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: dark-orange;">Mediziner</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/124559255</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q55193405</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7974">Schlachtgesang,op. 20</bibl>
                   </listBibl>
@@ -123884,7 +123863,8 @@
                   <occupation style="background-color: darker-cyan;">Maler</occupation>
                   <occupation style="background-color: orange;">Zeichner</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116324554</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q671839</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q671839</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/148675</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_R/Rahl_Karl_1812_1865.xml</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7989">Samson und Delila</bibl>
@@ -123895,11 +123875,13 @@
                      <forename>Franz</forename>
                      <surname>Kessel</surname>
                   </persName>
+                  <birth when="1862-03-22">1862-03-22</birth>
+                  <death notBefore="1931-01-01" notAfter="1931-12-31">1931</death>
                   <note type="lifespan">1862-1931</note>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: red;">Dirigent</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1146974914</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q94906407</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94906407</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7993">Lied</bibl>
                   </listBibl>
@@ -123921,12 +123903,14 @@
                      <forename/>
                      <surname>Hofmann-Kern</surname>
                   </persName>
+                  <birth when="1841-06-15">1841-06-15</birth>
+                  <death notBefore="1928-01-01" notAfter="1928-12-31">1928</death>
                   <note type="lifespan">1841-1928</note>
                   <occupation style="background-color: orange;">Komponistin</occupation>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
                   <occupation style="background-color: light-blue;">Musiklehrerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1350225746</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q112246586</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q112246586</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_8000">Scherzo-Phantasie für Violine und Klavier</bibl>
                   </listBibl>
@@ -123951,7 +123935,7 @@
                   <occupation style="background-color: light-green;">Publizist</occupation>
                   <occupation style="background-color: light-orange;">Librettist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116877219</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1291162</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1291162</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_8003">Um Mitternacht, WAB80</bibl>
                   </listBibl>
@@ -123979,6 +123963,8 @@
                      <forename>Johann Jakob</forename>
                      <surname>Bodmer</surname>
                   </persName>
+                  <birth when="1698-07-19">1698-07-19</birth>
+                  <death when="1783-01-02">1783-01-02</death>
                   <note type="lifespan">1698-1783</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: brown;">Philologe</occupation>
@@ -123986,14 +123972,16 @@
                   <occupation style="background-color: dark-red;">Übersetzer</occupation>
                   <occupation style="background-color: red;">Historiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118512315</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q115588</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/151358/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q115588</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/151358</idno>
                </person>
                <person xml:id="hsl_person_id_10420" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Hermann Julius Theodor</forename>
                      <surname>Hettner</surname>
                   </persName>
+                  <birth when="1821-03-12">1821-03-12</birth>
+                  <death when="1882-05-29">1882-05-29</death>
                   <note type="lifespan">1821-1882</note>
                   <occupation style="background-color: dark-orange;">Kunsthistoriker</occupation>
                   <occupation style="background-color: dark-red;">Literaturhistoriker</occupation>
@@ -124001,8 +123989,8 @@
                   <occupation style="background-color: pink;">Museumsdirektor</occupation>
                   <occupation style="background-color: green;">Hochschullehrer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118704281</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q76145</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/135122/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q76145</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/135122</idno>
                </person>
                <person xml:id="hsl_person_id_10421" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124013,14 +124001,16 @@
                      <forename/>
                      <surname>Bergin; Pergin</surname>
                   </persName>
+                  <birth when="1732-07-25">1732-07-25</birth>
+                  <death when="1800-03-12">1800-03-12</death>
                   <note type="lifespan">1732-1800</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1246956284</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q135482489</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q135482489</idno>
                </person>
                <person xml:id="hsl_person_id_10422" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename/>
-                     <surname>Haus-Abbé?</surname>
+                     <surname>?Haus-Abbé</surname>
                   </persName>
                </person>
                <person xml:id="hsl_person_id_10423" resp="#awilfing" cert="medium">
@@ -124032,22 +124022,26 @@
                      <forename/>
                      <surname>Johann Joseph Anton</surname>
                   </persName>
+                  <birth when="1711-07-02">1711-07-02</birth>
+                  <death when="1788-05-24">1788-05-24</death>
                   <note type="lifespan">1711-1788</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/133161293</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q69823081</idno>
-                  <idno type="URI" subtype="OEML">https://dx.doi.org/10.1553/0x0001e48d</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q69823081</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_T/Thun_Familie.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10424" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Pasquale</forename>
                      <surname>Bondini</surname>
                   </persName>
+                  <birth notBefore="1737-01-01" notAfter="1737-12-31">1737</birth>
+                  <death when="1789-10-30">1789-10-30</death>
                   <note type="lifespan">1737-1789</note>
                   <occupation style="background-color: dark-blue;">Theaterdirektor</occupation>
                   <occupation style="background-color: dark-gray;">Sänger (Bassist)</occupation>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116237929</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3897007</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3897007</idno>
                </person>
                <person xml:id="hsl_person_id_10425" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124058,13 +124052,15 @@
                      <forename/>
                      <surname>Duschek</surname>
                   </persName>
+                  <birth when="1731-12-08">1731-12-08</birth>
+                  <death when="1799-02-12">1799-02-12</death>
                   <note type="lifespan">1731-1799</note>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
                   <occupation style="background-color: light-red;">Musiklehrer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118122274</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1449616</idno>
-                  <idno type="URI" subtype="OEML">https://dx.doi.org/10.1553/0x0001cc26</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1449616</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_D/Duschek_Ehepaar.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10426" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124075,13 +124071,15 @@
                      <forename/>
                      <surname>Duschek; Josephine</surname>
                   </persName>
+                  <birth when="1754-03-06">1754-03-06</birth>
+                  <death when="1824-01-08">1824-01-08</death>
                   <note type="lifespan">1754-1824</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <occupation style="background-color: orange;">Komponistin</occupation>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/135729572</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q12026918</idno>
-                  <idno type="URI" subtype="OEML">https://dx.doi.org/10.1553/0x0001cc26</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q12026918</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_D/Duschek_Ehepaar.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10427" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124092,6 +124090,8 @@
                      <forename/>
                      <surname>Stepanek</surname>
                   </persName>
+                  <birth when="1783-05-19">1783-05-19</birth>
+                  <death when="1844-02-12">1844-02-12</death>
                   <note type="lifespan">1783-1844</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: dark-red;">Übersetzer</occupation>
@@ -124099,7 +124099,8 @@
                   <occupation style="background-color: gray;">Regisseur</occupation>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/139587853</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3507431</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3507431</idno>
+                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_S/Stepanek_Jan-Nep_1783_1844.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10428" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124110,13 +124111,15 @@
                      <forename/>
                      <surname>Niemetschek</surname>
                   </persName>
+                  <birth when="1766-07-27">1766-07-27</birth>
+                  <death when="1849-03-19">1849-03-19</death>
                   <note type="lifespan">1766-1849</note>
                   <occupation style="background-color: light-purple;">Pädagoge</occupation>
                   <occupation style="background-color: light-red;">Musiker</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117002356</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2472032</idno>
-                  <idno type="URI" subtype="OEML">https://dx.doi.org/10.1553/0x0001db4a</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q2472032</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_N/Niemetschek_Franz.xml</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_N/Niemetschek_Franz_1766_1849.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10429" resp="#awilfing" cert="medium">
@@ -124124,12 +124127,14 @@
                      <forename>Anton</forename>
                      <surname>Genast</surname>
                   </persName>
+                  <birth notBefore="1765-01-01" notAfter="1765-12-31">1765</birth>
+                  <death when="1831-01-01">1831-01-01</death>
                   <note type="lifespan">1765-1831</note>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <occupation style="background-color: gray;">Regisseur</occupation>
                   <occupation style="background-color: darker-orange;">Sänger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/11653978X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q99559</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q99559</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/28422/</idno>
                </person>
                <person xml:id="hsl_person_id_10430" resp="#awilfing" cert="medium">
@@ -124137,23 +124142,27 @@
                      <forename>Johann Joseph</forename>
                      <surname>Strobach</surname>
                   </persName>
+                  <birth when="1731-12-02">1731-12-02</birth>
+                  <death when="1794-12-10">1794-12-10</death>
                   <note type="lifespan">1731-1794</note>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: brown;">Geiger</occupation>
                   <occupation style="background-color: blue;">Musikdirektor</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1330450221</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q94525979</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94525979</idno>
                </person>
                <person xml:id="hsl_person_id_10431" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Wilhelm</forename>
                      <surname>Hartlaub</surname>
                   </persName>
+                  <birth when="1804-05-29">1804-05-29</birth>
+                  <death when="1885-07-10">1885-07-10</death>
                   <note type="lifespan">1804-1885</note>
                   <occupation style="background-color: orange;">Pfarrer</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116491116</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q55851417</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q55851417</idno>
                </person>
                <person xml:id="hsl_person_id_10432" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124166,12 +124175,14 @@
                      <forename>Hermann</forename>
                      <surname>Kerber</surname>
                   </persName>
+                  <birth when="1849-05-04">1849-05-04</birth>
+                  <death when="1935-01-01">1935-01-01</death>
                   <note type="lifespan">1849-1935</note>
                   <occupation style="background-color: dark-brown;">Buchhändler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1013284429</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q60815472</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/160781/</idno>
-                  <idno type="URI" subtype="OEML">https://dx.doi.org/10.1553/0x0001d414</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q60815472</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/160781</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_K/Kerber_Familie.xml</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_K/Kerber_Hermann_1849_1935.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10434" resp="#awilfing" cert="medium">
@@ -124179,12 +124190,14 @@
                      <forename>Karl Wilhelm Ferdinand</forename>
                      <surname>Unzelmann</surname>
                   </persName>
+                  <birth when="1753-07-01">1753-07-01</birth>
+                  <death when="1832-04-21">1832-04-21</death>
                   <note type="lifespan">1753-1832</note>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <occupation style="background-color: darker-orange;">Sänger</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118625543</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1733402</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/116324/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1733402</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/116324</idno>
                </person>
                <person xml:id="hsl_person_id_10435" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124205,6 +124218,8 @@
                      <forename/>
                      <surname>da Ponte; Fanny</surname>
                   </persName>
+                  <birth notBefore="1799-01-01" notAfter="1799-12-31">1799</birth>
+                  <death when="1844-01-01">1844-01-01</death>
                   <note type="lifespan">1799-1844</note>
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q136825905</idno>
                </person>
@@ -124213,6 +124228,8 @@
                      <forename>Henry James</forename>
                      <surname>Anderson</surname>
                   </persName>
+                  <birth when="1799-02-06">1799-02-06</birth>
+                  <death when="1875-10-19">1875-10-19</death>
                   <note type="lifespan">1799-1875</note>
                   <occupation style="background-color: darker-green;">Astronom</occupation>
                   <occupation style="background-color: darker-cyan;">Geologe</occupation>
@@ -124231,12 +124248,15 @@
                      <forename>Frederick</forename>
                      <surname>Marryat</surname>
                   </persName>
+                  <birth when="1792-07-10">1792-07-10</birth>
+                  <death when="1848-08-09">1848-08-09</death>
                   <note type="lifespan">1792-1848</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: dark-pink;">Seefahrer</occupation>
                   <occupation style="background-color: light-gray;">Offizier</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/11878207X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q467770</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q467770</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/115356</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_8018">Japhet, in Search of a Father</bibl>
                   </listBibl>
@@ -124259,22 +124279,27 @@
                      <forename/>
                      <surname>Filippi</surname>
                   </persName>
+                  <birth when="1853-06-06">1853-06-06</birth>
+                  <death when="1922-03-09">1922-03-09</death>
                   <note type="lifespan">1853-1922</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1038243130</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3544128</idno>
-                  <idno type="URI" subtype="OEML">https://musiklexikon.ac.at/ml/musik_M/Myschuha_Oleksander.xml</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3544128</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_M/Myschuha_Oleksander.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10442" resp="#awilfing" cert="high">
                   <persName type="main">
                      <forename>Ladislaus Gundaccar von</forename>
                      <surname>Wurmbrand-Stuppach</surname>
                   </persName>
+                  <birth when="1838-05-09">1838-05-09</birth>
+                  <death when="1901-03-26">1901-03-26</death>
                   <note type="lifespan">1838-1901</note>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <occupation style="background-color: yellow;">Anthropologe</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/117665398</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q8503464</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q8503464</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/116628</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_W/Wurmbrand-Stuppach_Gundaker_1838_1901.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10443" resp="#awilfing" cert="high">
@@ -124282,12 +124307,14 @@
                      <forename>Ludwig</forename>
                      <surname>Baer</surname>
                   </persName>
+                  <birth when="1844-11-24">1844-11-24</birth>
+                  <death when="1900-12-23">1900-12-23</death>
                   <note type="lifespan">1844-1900</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                   <occupation style="background-color: light-gray;">Violinist</occupation>
                   <occupation style="background-color: darker-yellow;">Gesangslehrer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116036508</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q17577819</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q17577819</idno>
                </person>
                <person xml:id="hsl_person_id_10444" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124314,10 +124341,12 @@
                      <forename>Jean Baptiste Prosper</forename>
                      <surname>Bressant</surname>
                   </persName>
+                  <birth when="1815-10-24">1815-10-24</birth>
+                  <death when="1886-01-23">1886-01-23</death>
                   <note type="lifespan">1815-1886</note>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1180510399</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3407771</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3407771</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/156944/</idno>
                </person>
                <person xml:id="hsl_person_id_10447" resp="#awilfing" cert="medium">
@@ -124329,13 +124358,15 @@
                      <forename/>
                      <surname>Fèbvre</surname>
                   </persName>
+                  <birth when="1833-02-20">1833-02-20</birth>
+                  <death when="1916-12-15">1916-12-15</death>
                   <note type="lifespan">1833-1916</note>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1258741121</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3089807</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/148631/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3089807</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/148631</idno>
                </person>
                <person xml:id="hsl_person_id_10448" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124346,6 +124377,8 @@
                      <forename/>
                      <surname>Joanny</surname>
                   </persName>
+                  <birth when="1775-07-02">1775-07-02</birth>
+                  <death when="1849-01-06">1849-01-06</death>
                   <note type="lifespan">1775-1849</note>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <idno type="URI" subtype="GND">https://pmb.acdh.oeaw.ac.at/entity/156944/</idno>
@@ -124356,35 +124389,41 @@
                      <forename>Pierre</forename>
                      <surname>Berton</surname>
                   </persName>
+                  <birth when="1842-03-06">1842-03-06</birth>
+                  <death when="1912-10-24">1912-10-24</death>
                   <note type="lifespan">1842-1912</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <occupation style="background-color: darker-brown;">Dramaturg</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1020505656</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3383955</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/6284/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3383955</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/6284</idno>
                </person>
                <person xml:id="hsl_person_id_10450" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Jeanne Julia</forename>
                      <surname>Bartet</surname>
                   </persName>
+                  <birth when="1854-01-01">1854-01-01</birth>
+                  <death when="1941-01-01">1941-01-01</death>
                   <note type="lifespan">1854-1941</note>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116062940</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3189025</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/159242/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3189025</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/159242</idno>
                </person>
                <person xml:id="hsl_person_id_10451" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Etienne</forename>
                      <surname>Arnal</surname>
                   </persName>
+                  <birth when="1794-02-01">1794-02-01</birth>
+                  <death when="1872-12-10">1872-12-10</death>
                   <note type="lifespan">1794-1872</note>
                   <occupation style="background-color: light-blue;">Schauspieler</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116341742</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3592048</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3592048</idno>
                </person>
                <person xml:id="hsl_person_id_10452" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124444,10 +124483,12 @@
                      <forename>Alxandre</forename>
                      <surname>Guiraud</surname>
                   </persName>
+                  <birth when="1788-12-24">1788-12-24</birth>
+                  <death when="1847-02-24">1847-02-24</death>
                   <note type="lifespan">1788-1847</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116924020</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2833737</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q2833737</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_8030">Virginie</bibl>
                   </listBibl>
@@ -124457,30 +124498,36 @@
                      <forename>Christoph Friedrich</forename>
                      <surname>Nicolai</surname>
                   </persName>
+                  <birth when="1733-03-18">1733-03-18</birth>
+                  <death when="1811-01-08">1811-01-08</death>
                   <note type="lifespan">1733-1811</note>
                   <occupation style="background-color: darker-red;">Musikverleger</occupation>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: blue;">Kritiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118587668</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q215853</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/21933/</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q215853</idno>
+                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/21933</idno>
                </person>
                <person xml:id="hsl_person_id_10459" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Maximilian Ulrich von</forename>
                      <surname>Kaunitz-Rietberg</surname>
                   </persName>
+                  <birth when="1679-03-27">1679-03-27</birth>
+                  <death when="1746-09-10">1746-09-10</death>
                   <note type="lifespan">1679-1746</note>
                   <occupation style="background-color: light-gray;">Beamter</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/137727429</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1914101</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1914101</idno>
                </person>
                <person xml:id="hsl_person_id_10460" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Hans Adam</forename>
                      <surname>Gluck</surname>
                   </persName>
+                  <birth notBefore="1649-01-01" notAfter="1649-12-31">1649</birth>
+                  <death notBefore="1722-01-01" notAfter="1722-12-31">1722</death>
                   <note type="lifespan">1649-1722</note>
                   <occupation style="background-color: dark-red;">Förster</occupation>
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q138864195</idno>
@@ -124490,11 +124537,13 @@
                      <forename>Madeleine Sophie</forename>
                      <surname>Arnould</surname>
                   </persName>
+                  <birth notBefore="1744-01-01" notAfter="1744-12-31">1744</birth>
+                  <death when="1802-10-22">1802-10-22</death>
                   <note type="lifespan">1744-1802</note>
                   <occupation style="background-color: dark-red;">Schauspielerin</occupation>
                   <occupation style="background-color: yellow;">Opernsängerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116352345</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q435935</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q435935</idno>
                </person>
                <person xml:id="hsl_person_id_10462" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124505,11 +124554,13 @@
                      <forename>Rosalie</forename>
                      <surname>Levasseur</surname>
                   </persName>
+                  <birth when="1749-10-08">1749-10-08</birth>
+                  <death when="1826-05-06">1826-05-06</death>
                   <note type="lifespan">1749-1826</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <occupation style="background-color: yellow;">Opernsängerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/136493068</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3442215</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3442215</idno>
                </person>
                <person xml:id="hsl_person_id_10463" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124520,11 +124571,13 @@
                      <forename/>
                      <surname>Clavel</surname>
                   </persName>
+                  <birth when="1756-12-15">1756-12-15</birth>
+                  <death when="1812-07-22">1812-07-22</death>
                   <note type="lifespan">1756-1812</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <occupation style="background-color: yellow;">Opernsängerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/172393248</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2856972</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q2856972</idno>
                </person>
                <person xml:id="hsl_person_id_10464" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124535,10 +124588,12 @@
                      <forename/>
                      <surname>Merci-Argenteau</surname>
                   </persName>
+                  <birth when="1727-04-20">1727-04-20</birth>
+                  <death when="1794-08-25">1794-08-25</death>
                   <note type="lifespan">1727-1794</note>
                   <occupation style="background-color: dark-red;">Diplomat</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/124246567</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q138769</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q138769</idno>
                </person>
                <person xml:id="hsl_person_id_10465" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124563,24 +124618,28 @@
                      <forename>Stéphanie Félicité de</forename>
                      <surname>Genlis</surname>
                   </persName>
+                  <birth when="1746-01-25">1746-01-25</birth>
+                  <death when="1830-12-31">1830-12-31</death>
                   <note type="lifespan">1746-1830</note>
                   <occupation style="background-color: gray;">Schriftstellerin</occupation>
                   <occupation style="background-color: light-blue;">Erzieherin</occupation>
                   <occupation style="background-color: gray;">Harfenistin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118716816</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q55037230</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q55037230</idno>
                </person>
                <person xml:id="hsl_person_id_10468" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename>Emmanuel Louis Henri de Launay d'</forename>
                      <surname>Antraigues</surname>
                   </persName>
+                  <birth when="1753-12-25">1753-12-25</birth>
+                  <death when="1812-07-22">1812-07-22</death>
                   <note type="lifespan">1753-1812</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
                   <occupation style="background-color: purple;">Spion</occupation>
                   <occupation style="background-color: dark-gray;">Politiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118847805</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2714816</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q2714816</idno>
                </person>
                <person xml:id="hsl_person_id_10469" resp="#awilfing" cert="medium">
                   <persName type="main">
@@ -124632,18 +124691,22 @@
                      <forename>Johann Ladislaus</forename>
                      <surname>Dussek</surname>
                   </persName>
+                  <birth when="1760-02-12">1760-02-12</birth>
+                  <death when="1812-03-20">1812-03-20</death>
                   <note type="lifespan">1760-1812</note>
                   <occupation style="background-color: dark-orange;">Pianist</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/11867286X</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q357172</idno>
-                  <idno type="URI" subtype="OEML">https://musiklexikon.ac.at/ml/musik_D/Dussek_Familie.xml</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q357172</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_D/Dussek_Familie.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10476" resp="#awilfing" cert="high">
                   <persName type="main">
                      <forename>Josef Theodor Richard</forename>
                      <surname>Björksten</surname>
                   </persName>
+                  <birth notBefore="1858-01-01" notAfter="1858-12-31">1858</birth>
+                  <death notBefore="1946-01-01" notAfter="1946-12-31">1946</death>
                   <note type="lifespan">1858-1946</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                   <occupation style="background-color: darker-yellow;">Gesangslehrer</occupation>
@@ -124653,11 +124716,13 @@
                      <forename>Anders</forename>
                      <surname>Fryxell</surname>
                   </persName>
+                  <birth notBefore="1795-01-01" notAfter="1795-12-31">1795</birth>
+                  <death when="1881-03-21">1881-03-21</death>
                   <note type="lifespan">1795-1881</note>
                   <occupation style="background-color: purple;">Priester</occupation>
                   <occupation style="background-color: red;">Historiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116843446</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1959091</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1959091</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_8059">Ack, Värmeland, du sköna</bibl>
                   </listBibl>
@@ -124667,20 +124732,35 @@
                      <forename>Felix</forename>
                      <surname>Dreyschock</surname>
                   </persName>
+                  <birth when="1860-12-27">1860-12-27</birth>
+                  <death when="1906-08-01">1906-08-01</death>
                   <note type="lifespan">1860-1906</note>
                   <occupation style="background-color: dark-orange;">Pianist</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <occupation style="background-color: light-red;">Musiklehrer</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116222786</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q4167586</idno>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q4167586</idno>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_D/Dreyschock_Brueder.xml</idno>
                </person>
                <person xml:id="hsl_person_id_10479" resp="#awilfing" cert="high">
                   <persName type="main">
                      <forename>Beatrix</forename>
                      <surname>Friedländer</surname>
                   </persName>
+                  <birth notBefore="1853-01-01" notAfter="1853-12-31">1853</birth>
+                  <death notBefore="1919-01-01" notAfter="1919-12-31">1919</death>
                   <note type="lifespan">1853-1919</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
+               </person>
+               <person xml:id="hsl_person_id_10480" resp="#awilfing" cert="medium">
+                  <persName type="main">
+                     <forename>Antonio Maria</forename>
+                     <surname>Melzi d'Eril</surname>
+                  </persName>
+                  <birth notBefore="1672-01-01" notAfter="1672-12-31">1672</birth>
+                  <death notBefore="1748-01-01" notAfter="1748-12-31">1748</death>
+                  <note type="lifespan">1672-1748</note>
+                  <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml</idno>
                </person>
             </listPerson>
          </div>
