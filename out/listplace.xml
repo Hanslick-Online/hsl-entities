@@ -162,8 +162,8 @@
                   <location type="coords">
                      <geo>48.00543, 16.23264</geo>
                   </location>
-                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2782067/</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q21879715</idno>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/7872834/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q486450</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4004168-2</idno>
                </place>
                <place xml:id="hsl_place_id_6" resp="#awilfing" cert="high">
@@ -262,16 +262,9 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4010877-6</idno>
                </place>
                <place xml:id="hsl_place_id_13" resp="#awilfing" cert="high">
-                  <settlement type="P">
-                     <placeName type="main">Darmstadt</placeName>
-                  </settlement>
-                  <desc type="entity_type">city, village,...</desc>
-                  <country>DE, Germany</country>
-                  <location type="coords">
-                     <geo>49.87167, 8.65027</geo>
-                  </location>
-                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2938913/</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q32067893</idno>
+                  <placeName type="main">Darmstadt</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3220962/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2973</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4011077-1</idno>
                </place>
                <place xml:id="hsl_place_id_14" resp="#awilfing" cert="high">
@@ -336,8 +329,8 @@
                   <location type="coords">
                      <geo>49.59099, 11.00783</geo>
                   </location>
-                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2929567/</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q117751880</idno>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/6556830/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3126</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4015299-6</idno>
                </place>
                <place xml:id="hsl_place_id_19" resp="#awilfing" cert="high">
@@ -914,17 +907,9 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4243297-2</idno>
                </place>
                <place xml:id="hsl_place_id_64" resp="#awilfing" cert="medium">
-                  <settlement type="A">
-                     <placeName type="main">Nordrhein-Westfalen</placeName>
-                  </settlement>
-                  <desc type="entity_type">country, state, region,...</desc>
-                  <country>DE, Germany</country>
-                  <location type="coords">
-                     <geo>51.21895, 6.76339</geo>
-                  </location>
-                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2861876/</idno>
-                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q1198</idno>
-                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4042570-8</idno>
+                  <placeName type="main">Westfalen</placeName>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q153943</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4065783-8</idno>
                </place>
                <place xml:id="hsl_place_id_65" resp="#awilfing" cert="medium">
                   <settlement type="T">
@@ -12571,6 +12556,19 @@
                   <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3143244/</idno>
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q585</idno>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4043968-9</idno>
+               </place>
+               <place xml:id="hsl_place_id_1764" resp="#awilfing" cert="high">
+                  <placeName type="main">Salzburg</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/2766823/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q43325</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4051423-7</idno>
+               </place>
+               <place xml:id="hsl_place_id_1765" resp="#awilfing" cert="high">
+                  <placeName type="main">Lysá nad Labem</placeName>
+                     <placeName type="alternative">Lissa</placeName>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/3071304/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1018859</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4596269-8</idno>
                </place>
             </listPlace>
          </div>

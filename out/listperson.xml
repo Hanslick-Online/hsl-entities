@@ -267,10 +267,6 @@
                </person>
                <person xml:id="hsl_person_id_8" resp="#awilfing" cert="high">
                   <persName type="main">
-                     <forename>Josef</forename>
-                     <surname>Staudigl</surname>
-                  </persName>
-                  <persName type="alternative">
                      <forename>Joseph</forename>
                      <surname>Staudigl</surname>
                   </persName>
@@ -560,8 +556,8 @@
                </person>
                <person xml:id="hsl_person_id_13" resp="#awilfing" cert="high">
                   <persName type="main">
-                     <forename>Mathilde Gabriele von</forename>
-                     <surname>Erlanger</surname>
+                     <forename>Mathilde</forename>
+                     <surname>Sessi</surname>
                   </persName>
                   <persName type="alternative">
                      <forename/>
@@ -570,7 +566,8 @@
                   <birth when="1846-05-23">1846-05-23</birth>
                   <death when="1934-12-27">1934-12-27</death>
                   <note type="lifespan">1846-1934</note>
-                  <occupation style="background-color: gray;">Sängerin</occupation>
+                  <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
+                  <occupation style="background-color: dark-blue;">Pianistin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1182058906</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q64152821</idno>
                </person>
@@ -780,7 +777,6 @@
                      <bibl n="hsl_work_id_347">Das wohltemperierte Klavier, BWV846–893</bibl>
                      <bibl n="hsl_work_id_372">Präludium und Fuge für Klavier in C-Dur, BWV846</bibl>
                      <bibl n="hsl_work_id_483">Weihnachtsoratorium, BWV248</bibl>
-                     <bibl n="hsl_work_id_657">Suite</bibl>
                      <bibl n="hsl_work_id_671">Konzert für Violine und Orchester in a-Moll, BWV1041</bibl>
                      <bibl n="hsl_work_id_675">Konzert für Violine und Orchester in E-Dur, BWV1042</bibl>
                      <bibl n="hsl_work_id_689">Präludium und Fuge für Klavier in cis-Moll, BWV849</bibl>
@@ -2219,8 +2215,8 @@
                      <forename>Joseph</forename>
                      <surname>Derffel</surname>
                   </persName>
-                  <birth notBefore="1823-01-01" notAfter="1823-12-31">1823</birth>
-                  <death notBefore="1884-01-01" notAfter="1884-12-31">1884</death>
+                  <birth when="1823-09-29">1823-09-29</birth>
+                  <death when="1884-12-05">1884-12-05</death>
                   <note type="lifespan">1823-1884</note>
                   <occupation style="background-color: dark-orange;">Pianist</occupation>
                   <occupation style="background-color: light-gray;">Komponist</occupation>
@@ -2652,6 +2648,7 @@
                      <bibl n="hsl_work_id_5519">Frühlingslied</bibl>
                      <bibl n="hsl_work_id_7917">Suite für Orchester Nr. 1 in F-Dur, op. 70 (Fassung für Klavier zu 4 Händen)</bibl>
                      <bibl n="hsl_work_id_7918">Suite für Orchester Nr. 2 in a-Moll, op. 75 (Fassung für Klavier zu 4 Händen)</bibl>
+                     <bibl n="hsl_work_id_8093">Chor</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_75" resp="#awilfing" cert="high">
@@ -2964,7 +2961,7 @@
                   </persName>
                   <birth when="1834-08-19">1834-08-19</birth>
                   <death when="1892-04-30">1892-04-30</death>
-                  <note type="lifespan">1833-1892</note>
+                  <note type="lifespan">1834-1892</note>
                   <occupation style="background-color: dark-red;">Schauspielerin</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116333316</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q191696</idno>
@@ -3243,7 +3240,7 @@
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_G/Goldmark_Carl.xml</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_G/Goldmark_Karl_1830_1915.xml</idno>
                   <listBibl type="authorOf">
-                     <bibl n="hsl_work_id_43">Suite für Violine und Klavier Nr. 1 in D-Dur, op. 11</bibl>
+                     <bibl n="hsl_work_id_43">Suite für Violine und Klavier Nr. 1 in E-Dur, op. 11</bibl>
                      <bibl n="hsl_work_id_592">Penthesilea, op. 31</bibl>
                      <bibl n="hsl_work_id_718">Sakuntala, op. 13</bibl>
                      <bibl n="hsl_work_id_1032">Symphonie Nr. 1 in Es-Dur, op. 26</bibl>
@@ -3543,6 +3540,7 @@
                      <bibl n="hsl_work_id_6791">Suite für Klavier in d-Moll</bibl>
                      <bibl n="hsl_work_id_6838">Blessed are They that Considereth the Poor, HWV268</bibl>
                      <bibl n="hsl_work_id_7328">Rodrigo</bibl>
+                     <bibl n="hsl_work_id_8095">Die durch Blut und Mord erlangte Liebe, oder: Nero, HWV2</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_109" resp="#awilfing" cert="high">
@@ -3630,7 +3628,7 @@
                   <death when="1882-03-20">1882-03-20</death>
                   <note type="lifespan">1836-1882</note>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
-                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1050476735</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1257702580</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q31817395</idno>
                </person>
                <person xml:id="hsl_person_id_114" resp="#awilfing" cert="high">
@@ -3949,6 +3947,7 @@
                      <bibl n="hsl_work_id_5871">Die hohe Jagd</bibl>
                      <bibl n="hsl_work_id_5873">Wanderlust</bibl>
                      <bibl n="hsl_work_id_7896">O lieber Herre Gott</bibl>
+                     <bibl n="hsl_work_id_8094">Chor</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_122" resp="#awilfing" cert="high">
@@ -3989,8 +3988,8 @@
                   <death when="1869-08-13">1869-08-13</death>
                   <note type="lifespan">1808-1869</note>
                   <occupation style="background-color: blue;">Schriftsteller</occupation>
-                  <occupation style="background-color: light-orange;">Librettist</occupation>
                   <occupation style="background-color: dark-red;">Übersetzer</occupation>
+                  <occupation style="background-color: gray;">Regisseur</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/141577568</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q94918641</idno>
                </person>
@@ -4161,7 +4160,7 @@
                </person>
                <person xml:id="hsl_person_id_130" resp="#awilfing" cert="high">
                   <persName type="main">
-                     <forename>Franz</forename>
+                     <forename>Franz Seraph</forename>
                      <surname>Hrabanek</surname>
                   </persName>
                   <birth when="1831-07-04">1831-07-04</birth>
@@ -4552,7 +4551,7 @@
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_K/Kreissle_Heinrich.xml</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_K/Kreissle-Hellborn_Heinrich_1822_1869.xml</idno>
                   <listBibl type="authorOf">
-                     <bibl n="hsl_work_id_193">Franz Schubert. Eine biografische Skizze</bibl>
+                     <bibl n="hsl_work_id_193">Franz Schubert. Eine biographische Skizze</bibl>
                      <bibl n="hsl_work_id_640">Franz Schubert</bibl>
                   </listBibl>
                </person>
@@ -4595,7 +4594,7 @@
                </person>
                <person xml:id="hsl_person_id_151" resp="#awilfing" cert="high">
                   <persName type="main">
-                     <forename>Franz</forename>
+                     <forename>Franz Paul</forename>
                      <surname>Lachner</surname>
                   </persName>
                   <birth when="1803-04-02">1803-04-02</birth>
@@ -5214,13 +5213,14 @@
                      <forename/>
                      <surname>Markl-Wiswe</surname>
                   </persName>
-                  <note type="lifespan">unbekannt (19. Jhdt.)</note>
+                  <death when="1893-07-10">1893-07-10</death>
+                  <note type="lifespan">1837-1893</note>
                   <occupation style="background-color: dark-blue;">Pianistin</occupation>
                </person>
                <person xml:id="hsl_person_id_172" resp="#awilfing" cert="high">
                   <persName type="main">
-                     <forename>Nicolas de l'</forename>
-                     <surname>Hospital</surname>
+                     <forename>Nicolas de</forename>
+                     <surname>L'Hospital</surname>
                   </persName>
                   <birth notBefore="1581-01-01" notAfter="1581-12-31">1581</birth>
                   <death when="1644-09-28">1644-09-28</death>
@@ -5352,7 +5352,7 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118782843</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q364020</idno>
                   <listBibl type="authorOf">
-                     <bibl n="hsl_work_id_164">La chasse du jeune Henri</bibl>
+                     <bibl n="hsl_work_id_164">La jeune Henri</bibl>
                      <bibl n="hsl_work_id_643">Joseph</bibl>
                      <bibl n="hsl_work_id_1721">Uthal</bibl>
                      <bibl n="hsl_work_id_1727">Ariodant</bibl>
@@ -5751,7 +5751,6 @@
                      <bibl n="hsl_work_id_7062">Konzert für Klavier und Orchester Nr. 23 in A-Dur, KV488</bibl>
                      <bibl n="hsl_work_id_7063">Eine kleine Nachtmusik, KV525</bibl>
                      <bibl n="hsl_work_id_7064">Non più! Tutto ascoltai, KV490</bibl>
-                     <bibl n="hsl_work_id_7684">Der Hölle Rache kocht in meinem Herzen</bibl>
                      <bibl n="hsl_work_id_7721">Symphonie Nr. 31 in D-Dur, KV297</bibl>
                      <bibl n="hsl_work_id_7866">La finta semplice, KV 51/46 a</bibl>
                      <bibl n="hsl_work_id_8024">?Jubiläumsausgabe 1887</bibl>
@@ -6456,6 +6455,7 @@
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q742</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/115802</idno>
                   <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_259">Athalie, MWV M 16</bibl>
                      <bibl n="hsl_work_id_292">Iphigénie</bibl>
                      <bibl n="hsl_work_id_542">Britannicus</bibl>
                      <bibl n="hsl_work_id_880">Phèdre</bibl>
@@ -6607,7 +6607,8 @@
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q213742</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_R/Reichardt_Johann.xml</idno>
                   <listBibl type="authorOf">
-                     <bibl n="hsl_work_id_652">Johann Friedrich Reichardt. Eine Musikerjugend im 18. Jahrhundert</bibl>
+                     <bibl n="hsl_work_id_161">Joh. Friedrich Reichardt. Sein Leben und seine Werke</bibl>
+                     <bibl n="hsl_work_id_684">Berlinische Musikalische Zeitung</bibl>
                      <bibl n="hsl_work_id_706">Bradamante</bibl>
                      <bibl n="hsl_work_id_1231">Vertraute Briefe geschrieben auf einer Reise nach Wien und den Oesterreichischen Staaten zu Ende des Jahres 1808 und zu Anfang 1809</bibl>
                      <bibl n="hsl_work_id_1902">Johann Friedrich Reichardt's vertraute Briefe aus Paris, geschrieben in den Jahren 1802 und 1803</bibl>
@@ -8366,7 +8367,7 @@
                </person>
                <person xml:id="hsl_person_id_301" resp="#awilfing" cert="high">
                   <persName type="main">
-                     <forename>Emmanuel von</forename>
+                     <forename>Emmanuel</forename>
                      <surname>Swedenborg</surname>
                   </persName>
                   <birth when="1688-01-29">1688-01-29</birth>
@@ -8973,10 +8974,9 @@
                   </persName>
                   <birth when="1801-06-05">1801-06-05</birth>
                   <death when="1871-02-13">1871-02-13</death>
-                  <note type="lifespan">1801-1871</note>
-                  <occupation style="background-color: darker-cyan;">Maler</occupation>
-                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q26234773</idno>
-                  <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_W/Weidner_Josef_1801_1871.xml</idno>
+                  <note type="lifespan">?-1891</note>
+                  <occupation style="background-color: dark-orange;">Pianist</occupation>
+                  <occupation style="background-color: light-red;">Musiklehrer</occupation>
                </person>
                <person xml:id="hsl_person_id_323" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -10822,6 +10822,7 @@
                      <forename>Adolph</forename>
                      <surname>Schultner</surname>
                   </persName>
+                  <birth when="1838-11-30">1838-11-30</birth>
                   <note type="lifespan">1838-nach 1913</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                </person>
@@ -11059,15 +11060,6 @@
                      <bibl n="hsl_work_id_186">Guillaume Tell</bibl>
                   </listBibl>
                </person>
-               <person xml:id="hsl_person_id_444" role="fictional" resp="#awilfing" cert="high">
-                  <persName type="main">
-                     <forename/>
-                     <surname>Arthur</surname>
-                  </persName>
-                  <listBibl type="characterOf">
-                     <bibl n="hsl_work_id_686">Die Matrosen</bibl>
-                  </listBibl>
-               </person>
                <person xml:id="hsl_person_id_445" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
                      <forename/>
@@ -11169,15 +11161,6 @@
                   </persName>
                   <listBibl type="characterOf">
                      <bibl n="hsl_work_id_118">Le domino noir</bibl>
-                  </listBibl>
-               </person>
-               <person xml:id="hsl_person_id_456" role="fictional" resp="#awilfing" cert="high">
-                  <persName type="main">
-                     <forename/>
-                     <surname>Bruder Tuck</surname>
-                  </persName>
-                  <listBibl type="characterOf">
-                     <bibl n="hsl_work_id_514">Robin Hood, op. 34</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_457" role="fictional" resp="#awilfing" cert="high">
@@ -12829,6 +12812,10 @@
                </person>
                <person xml:id="hsl_person_id_615" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
+                     <forename/>
+                     <surname>Lord</surname>
+                  </persName>
+                  <persName type="alternative">
                      <forename/>
                      <surname>Laros</surname>
                   </persName>
@@ -15705,6 +15692,7 @@
                      <bibl n="hsl_work_id_498">Uriel Acosta</bibl>
                      <bibl n="hsl_work_id_4742">Briefe aus Paris</bibl>
                      <bibl n="hsl_work_id_6396">Wally</bibl>
+                     <bibl n="hsl_work_id_8099">Nero</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_849" role="fictional" resp="#awilfing" cert="high">
@@ -16515,9 +16503,6 @@
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116112425</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q565548</idno>
-                  <listBibl type="authorOf">
-                     <bibl n="hsl_work_id_514">Robin Hood, op. 34</bibl>
-                  </listBibl>
                </person>
                <person xml:id="hsl_person_id_917" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -19344,6 +19329,7 @@
                   <note type="lifespan">1839-1926</note>
                   <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
                   <occupation style="background-color: gray;">Violinistin</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1327513021</idno>
                   <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3534139</idno>
                </person>
                <person xml:id="hsl_person_id_1104" resp="#awilfing" cert="high">
@@ -19668,11 +19654,12 @@
                </person>
                <person xml:id="hsl_person_id_1125" resp="#awilfing" cert="medium">
                   <persName type="main">
-                     <forename>R.</forename>
+                     <forename>Rudolph</forename>
                      <surname>Schiele</surname>
                   </persName>
                   <note type="lifespan">ca. 1816-1849</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
+                  <occupation style="background-color: darker-yellow;">Gesangslehrer</occupation>
                </person>
                <person xml:id="hsl_person_id_1126" role="fictional" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -27601,6 +27588,10 @@
                      <forename>Hans</forename>
                      <surname>Bronsart von Schellendorf</surname>
                   </persName>
+                  <persName type="alternative">
+                     <forename>Hanns von</forename>
+                     <surname>Bronsart</surname>
+                  </persName>
                   <birth when="1830-02-11">1830-02-11</birth>
                   <death when="1913-11-03">1913-11-03</death>
                   <note type="lifespan">1830-1913</note>
@@ -32014,7 +32005,6 @@
                      <bibl n="hsl_work_id_5116">Die Lyranten oder das lustige Elend</bibl>
                      <bibl n="hsl_work_id_6970">Der Zauberflöte zweyter Theil. Das Labyrinth oder Der Kampf mit den Elementen</bibl>
                      <bibl n="hsl_work_id_7082">Babilons Piramiden</bibl>
-                     <bibl n="hsl_work_id_7684">Der Hölle Rache kocht in meinem Herzen</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_1982" resp="#awilfing" cert="high">
@@ -34020,7 +34010,7 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118864815</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1355203</idno>
                   <listBibl type="authorOf">
-                     <bibl n="hsl_work_id_164">La chasse du jeune Henri</bibl>
+                     <bibl n="hsl_work_id_164">La jeune Henri</bibl>
                      <bibl n="hsl_work_id_559">Les deux journées</bibl>
                      <bibl n="hsl_work_id_1729">Une folie</bibl>
                      <bibl n="hsl_work_id_4397">Le séjour militaire, AWV3</bibl>
@@ -36518,6 +36508,7 @@
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q2460930</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_M/Maffei_Andrea_1798_1885.xml</idno>
                   <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_94">Macbeth, H46</bibl>
                      <bibl n="hsl_work_id_178">I masnadieri, H47</bibl>
                      <bibl n="hsl_work_id_2753">Guglielmo Ratcliff</bibl>
                      <bibl n="hsl_work_id_2754">Guglielmo Ratcliff</bibl>
@@ -41326,7 +41317,7 @@
                      <forename>Anna</forename>
                      <surname>Aigner</surname>
                   </persName>
-                  <note type="lifespan">unbekannt (19.)</note>
+                  <note type="lifespan">unbekannt (19. Jhdt.)</note>
                   <occupation style="background-color: gray;">Sängerin</occupation>
                </person>
                <person xml:id="hsl_person_id_2606" resp="#awilfing" cert="high">
@@ -41380,7 +41371,7 @@
                      <forename>Anton</forename>
                      <surname>Ausim</surname>
                   </persName>
-                  <note type="lifespan">unbekannt (19.)</note>
+                  <note type="lifespan">unbekannt (19. Jhdt.)</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                </person>
                <person xml:id="hsl_person_id_2611" resp="#awilfing" cert="high">
@@ -50905,7 +50896,6 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/122196295</idno>
                   <listBibl type="characterOf">
                      <bibl n="hsl_work_id_350">Die Zauberflöte, KV620</bibl>
-                     <bibl n="hsl_work_id_7684">Der Hölle Rache kocht in meinem Herzen</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_3310" role="fictional" resp="#awilfing" cert="high">
@@ -59767,6 +59757,7 @@
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q57281</idno>
                   <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/24212</idno>
                   <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_2047">Ein Sommernachtstraum, MWV M 13 (Schauspielmusik)</bibl>
                      <bibl n="hsl_work_id_4717">Ständchen, D889</bibl>
                      <bibl n="hsl_work_id_7759">Shakspeare's dramatische Werke, 12. Bd.</bibl>
                   </listBibl>
@@ -67304,7 +67295,7 @@
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_6836">Między nami nic nie było, op. 13 Nr. 4</bibl>
                      <bibl n="hsl_work_id_6837">Śpiewnik na jeden głos No.1, op. 13</bibl>
-                     <bibl n="hsl_work_id_7727">Mazurka für Violine und Klavier Nr. 1 in G-Dur, op. 26</bibl>
+                     <bibl n="hsl_work_id_7727">Mazurka für Violine und Orchester Nr. 1 in G-Dur, op. 26</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_4544" resp="#awilfing" cert="high">
@@ -76605,23 +76596,6 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/119186497</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q704645</idno>
                </person>
-               <person xml:id="hsl_person_id_5261" resp="#awilfing" cert="high">
-                  <persName type="main">
-                     <forename>Reinhard</forename>
-                     <surname>Mosen</surname>
-                  </persName>
-                  <birth when="1843-08-21">1843-08-21</birth>
-                  <death when="1907-01-01">1907-01-01</death>
-                  <note type="lifespan">1841-1907</note>
-                  <occupation style="background-color: darker-purple;">Bibliothekar</occupation>
-                  <occupation style="background-color: blue;">Schriftsteller</occupation>
-                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/116936576</idno>
-                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q50184696</idno>
-                  <idno type="URI" subtype="PMB">https://pmb.acdh.oeaw.ac.at/entity/161398</idno>
-                  <listBibl type="authorOf">
-                     <bibl n="hsl_work_id_514">Robin Hood, op. 34</bibl>
-                  </listBibl>
-               </person>
                <person xml:id="hsl_person_id_5262" resp="#awilfing" cert="high">
                   <persName type="main">
                      <forename>Luigi</forename>
@@ -84087,6 +84061,10 @@
                      <forename>Cornelia</forename>
                      <surname>Schmitt-Csányi</surname>
                   </persName>
+                  <persName type="alternative">
+                     <forename/>
+                     <surname>Cjany-Schmitt</surname>
+                  </persName>
                   <birth when="1851-12-06">1851-12-06</birth>
                   <death when="1906-10-11">1906-10-11</death>
                   <note type="lifespan">1851-1906</note>
@@ -89067,23 +89045,6 @@
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q64556</idno>
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_H/Hering_Ewald_1834_1918.xml</idno>
                </person>
-               <person xml:id="hsl_person_id_6270" resp="#awilfing" cert="high">
-                  <persName type="main">
-                     <forename>Mathilde</forename>
-                     <surname>Sessi</surname>
-                  </persName>
-                  <persName type="alternative">
-                     <forename/>
-                     <surname>Alexander</surname>
-                  </persName>
-                  <birth when="1846-05-23">1846-05-23</birth>
-                  <death when="1934-12-27">1934-12-27</death>
-                  <note type="lifespan">1846-1934</note>
-                  <occupation style="background-color: green;">Sängerin (Sopran)</occupation>
-                  <occupation style="background-color: dark-blue;">Pianistin</occupation>
-                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1182058906</idno>
-                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q64152821</idno>
-               </person>
                <person xml:id="hsl_person_id_6271" resp="#awilfing" cert="high">
                   <persName type="main">
                      <forename>Imperatrice</forename>
@@ -90998,7 +90959,7 @@
                      <forename>Sinopensis</forename>
                      <surname>Diogenes</surname>
                   </persName>
-                  <note type="lifespan">unbekannt (5.-4. Jhdt. v.u.Z.)</note>
+                  <note type="lifespan">unbekannt (4.-5. Jhdt. v.u.Z.)</note>
                   <occupation style="background-color: light-orange;">Philosoph</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118525867</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q59180</idno>
@@ -104424,7 +104385,7 @@
                      <forename/>
                      <surname>Euclid</surname>
                   </persName>
-                  <note type="lifespan">(unbekannt) 3. Jhdt. v.u.Z.</note>
+                  <note type="lifespan">unbekannt (3. Jhdt. v.u.Z.)</note>
                   <occupation style="background-color: dark-brown;">Mathematiker</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/118638955</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q8747</idno>
@@ -105611,6 +105572,7 @@
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q107834</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_5609">Almira, HWV1</bibl>
+                     <bibl n="hsl_work_id_8095">Die durch Blut und Mord erlangte Liebe, oder: Nero, HWV2</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_7949" resp="#awilfing" cert="high">
@@ -111175,6 +111137,7 @@
                   <birth when="1799-03-03">1799-03-03</birth>
                   <death when="1858-11-09">1858-11-09</death>
                   <note type="lifespan">1799-1858</note>
+                  <occupation style="background-color: light-gray;">Beamter</occupation>
                   <occupation style="background-color: light-gray;">Violinist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/116971509</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1731688</idno>
@@ -111261,6 +111224,9 @@
                   <occupation style="background-color: light-gray;">Komponist</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/104207019</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q953519</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_8098">Nerone</bibl>
+                  </listBibl>
                </person>
                <person xml:id="hsl_person_id_8657" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -112904,7 +112870,7 @@
                      <forename>von Arimathäa</forename>
                      <surname>Joseph</surname>
                   </persName>
-                  <note type="lifespan">(unbekannt) 1. Jhdt.</note>
+                  <note type="lifespan">unbekannt (1. Jhdt.)</note>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/132697661</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q271474</idno>
                </person>
@@ -113528,7 +113494,7 @@
                      <forename>?</forename>
                      <surname>Malacelli</surname>
                   </persName>
-                  <note type="lifespan">unbekannt (14. Jhdt. v.u.Z.)</note>
+                  <note type="lifespan">unbekannt (14. Jhdt.)</note>
                   <occupation style="background-color: dark-cyan;">Adeliger</occupation>
                   <occupation style="background-color: darker-brown;">Seeräuber</occupation>
                </person>
@@ -116567,7 +116533,7 @@
                   </persName>
                   <birth when="1855-12-06">1855-12-06</birth>
                   <death notBefore="1914-01-01" notAfter="1914-12-31">1914</death>
-                  <note type="lifespan">1854-1914</note>
+                  <note type="lifespan">1855-1914</note>
                   <occupation style="background-color: light-red;">Sänger (Tenor)</occupation>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/134545079</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q5860351</idno>
@@ -116975,6 +116941,7 @@
                   <idno type="URI" subtype="OEBL">https://www.biographien.ac.at/oebl/oebl_W/Wilbrandt_Adolf_1837_1911.xml</idno>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7034">Arria und Messalina</bibl>
+                     <bibl n="hsl_work_id_8100">Nero</bibl>
                   </listBibl>
                </person>
                <person xml:id="hsl_person_id_9473" resp="#awilfing" cert="high">
@@ -122274,6 +122241,9 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/12390921X</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q545451</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_P/Perti_Giacomo.xml</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_8096">Nerone fatto Cesare</bibl>
+                  </listBibl>
                </person>
                <person xml:id="hsl_person_id_10280" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122288,6 +122258,9 @@
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/134000358</idno>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q594181</idno>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml/musik_O/Orlandini_Giuseppe.xml</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_8097">Nerone</bibl>
+                  </listBibl>
                </person>
                <person xml:id="hsl_person_id_10281" resp="#awilfing" cert="high">
                   <persName type="main">
@@ -122728,7 +122701,7 @@
                      <forename>Ludwig von</forename>
                      <surname>Herbeck</surname>
                   </persName>
-                  <note type="lifespan">unbekannt (19. Jdht.)</note>
+                  <note type="lifespan">unbekannt (19. Jhdt.)</note>
                   <occupation style="background-color: light-gray;">Musikautor</occupation>
                   <listBibl type="authorOf">
                      <bibl n="hsl_work_id_7895">Johann Herbeck. Ein Lebensbild</bibl>
@@ -122739,7 +122712,7 @@
                      <forename>Maria von</forename>
                      <surname>Herbeck</surname>
                   </persName>
-                  <note type="lifespan">unbekannt (19. Jdht.)</note>
+                  <note type="lifespan">unbekannt (19. Jhdt.)</note>
                   <occupation style="background-color: darker-orange;">unbekannt</occupation>
                </person>
                <person xml:id="hsl_person_id_10324" resp="#awilfing" cert="high">
@@ -123022,6 +122995,10 @@
                   <persName type="main">
                      <forename>König von Polen</forename>
                      <surname>August II.</surname>
+                  </persName>
+                  <persName type="alternative">
+                     <forename/>
+                     <surname>Friedrich August II.</surname>
                   </persName>
                   <birth when="1670-05-12">1670-05-12</birth>
                   <death when="1733-02-01">1733-02-01</death>
@@ -123920,6 +123897,10 @@
                      <forename>Gustav</forename>
                      <surname>Deycks</surname>
                   </persName>
+                  <persName type="alternative">
+                     <forename/>
+                     <surname>Deyck</surname>
+                  </persName>
                   <note type="lifespan">unbekannt (19. Jhdt.)</note>
                   <occupation style="background-color: light-blue;">Sänger (Bariton)</occupation>
                </person>
@@ -124010,7 +123991,7 @@
                <person xml:id="hsl_person_id_10422" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename/>
-                     <surname>?Haus-Abbé</surname>
+                     <surname>Haus-Abbé</surname>
                   </persName>
                </person>
                <person xml:id="hsl_person_id_10423" resp="#awilfing" cert="medium">
@@ -124319,7 +124300,7 @@
                <person xml:id="hsl_person_id_10444" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename/>
-                     <surname>?Cavaliere di Rivafinoli</surname>
+                     <surname>Cavaliere di Rivafinoli</surname>
                   </persName>
                   <persName type="alternative">
                      <forename/>
@@ -124329,7 +124310,7 @@
                <person xml:id="hsl_person_id_10445" role="fictional" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename/>
-                     <surname>?Clélia</surname>
+                     <surname>Clélia</surname>
                   </persName>
                   <persName type="alternative">
                      <forename/>
@@ -124656,7 +124637,7 @@
                <person xml:id="hsl_person_id_10471" resp="#awilfing" cert="medium">
                   <persName type="main">
                      <forename/>
-                     <surname>?Geschäftsmann</surname>
+                     <surname>Geschäftsmann</surname>
                   </persName>
                </person>
                <person xml:id="hsl_person_id_10472" role="fictional" resp="#awilfing" cert="medium">
@@ -124761,6 +124742,142 @@
                   <death notBefore="1748-01-01" notAfter="1748-12-31">1748</death>
                   <note type="lifespan">1672-1748</note>
                   <idno type="URI" subtype="OEML">https://www.musiklexikon.ac.at/ml</idno>
+               </person>
+               <person xml:id="hsl_person_id_10514" role="fictional" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename/>
+                     <surname>Der feindliche Anführer</surname>
+                  </persName>
+                  <listBibl type="characterOf">
+                     <bibl n="hsl_work_id_241">Das Glück von Edenhall, op. 143</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10515" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>Johann Jacob Christian</forename>
+                     <surname>Donner</surname>
+                  </persName>
+                  <note type="lifespan">1799-1875</note>
+                  <occupation style="background-color: brown;">Philologe</occupation>
+                  <occupation style="background-color: dark-red;">Übersetzer</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/116178728</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q406583</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_78">Oedipus in Kolonos, MWV M 14</bibl>
+                     <bibl n="hsl_work_id_262">Antigone, MWV M 12</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10516" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>August</forename>
+                     <surname>Böckh</surname>
+                  </persName>
+                  <note type="lifespan">1785-1867</note>
+                  <occupation style="background-color: brown;">Philologe</occupation>
+                  <occupation style="background-color: dark-cyan;">Antiquar</occupation>
+                  <occupation style="background-color: dark-red;">Übersetzer</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/118808850</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q63183</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_262">Antigone, MWV M 12</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10517" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>Franz</forename>
+                     <surname>Fritze</surname>
+                  </persName>
+                  <note type="lifespan">1809-1860</note>
+                  <occupation style="background-color: green;">Jurist</occupation>
+                  <occupation style="background-color: brown;">Philologe</occupation>
+                  <occupation style="background-color: dark-red;">Übersetzer</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/117538299</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q55910959</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_78">Oedipus in Kolonos, MWV M 14</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10518" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>Eleonora</forename>
+                     <surname>Galigai</surname>
+                  </persName>
+                  <note type="lifespan">1568-1617</note>
+                  <occupation style="background-color: light-blue;">Adelige</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/124869300</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q291133</idno>
+               </person>
+               <person xml:id="hsl_person_id_10519" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>Arrigo</forename>
+                     <surname>Concini</surname>
+                  </persName>
+                  <persName type="alternative">
+                     <forename>Henri</forename>
+                     <surname>Concini</surname>
+                  </persName>
+                  <note type="lifespan">1603-1631</note>
+                  <occupation style="background-color: dark-cyan;">Adeliger</occupation>
+               </person>
+               <person xml:id="hsl_person_id_10520" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>Matteo</forename>
+                     <surname>Noris</surname>
+                  </persName>
+                  <note type="lifespan">1640-1714</note>
+                  <occupation style="background-color: blue;">Schriftsteller</occupation>
+                  <occupation style="background-color: light-orange;">Librettist</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/134968328</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q3299633</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_8096">Nerone fatto Cesare</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10521" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>Agostino</forename>
+                     <surname>Piovene</surname>
+                  </persName>
+                  <note type="lifespan">1671-1721</note>
+                  <occupation style="background-color: blue;">Schriftsteller</occupation>
+                  <occupation style="background-color: light-orange;">Librettist</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/13149970X</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q20750793</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_8097">Nerone</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10522" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename>Francesco</forename>
+                     <surname>Silvani</surname>
+                  </persName>
+                  <note type="lifespan">1660-1728</note>
+                  <occupation style="background-color: blue;">Schriftsteller</occupation>
+                  <occupation style="background-color: light-orange;">Librettist</occupation>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/135144957</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1441226</idno>
+                  <listBibl type="authorOf">
+                     <bibl n="hsl_work_id_8098">Nerone</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10523" role="fictional" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename/>
+                     <surname>Nero</surname>
+                  </persName>
+                  <listBibl type="characterOf">
+                     <bibl n="hsl_work_id_8100">Nero</bibl>
+                  </listBibl>
+               </person>
+               <person xml:id="hsl_person_id_10524" role="fictional" resp="#awilfing" cert="high">
+                  <persName type="main">
+                     <forename/>
+                     <surname>Agrippina</surname>
+                  </persName>
+                  <listBibl type="characterOf">
+                     <bibl n="hsl_work_id_8100">Nero</bibl>
+                  </listBibl>
                </person>
             </listPerson>
          </div>

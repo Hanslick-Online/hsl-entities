@@ -477,7 +477,7 @@
                <title type="main">Suite für Orchester Nr. 2 in e-Moll, op. 115</title>
                <title type="alias" subtype="original">Suiten, Orchester, Nr. 2, op. 115 (e-Moll)</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1169676316</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.2%2C_Op.115_(Lachner%2C_Franz_Paul)</idno>
@@ -690,7 +690,7 @@
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_43" resp="#awilfing" cert="high">
-               <title type="main">Suite für Violine und Klavier Nr. 1 in D-Dur, op. 11</title>
+               <title type="main">Suite für Violine und Klavier Nr. 1 in E-Dur, op. 11</title>
                <title type="alias" subtype="original">Suiten, Violine, Klavier, Nr. 1, op. 11 (E-Dur)</title>
                <title type="alias" subtype="other">Suiten, Vl, Kl, op. 11</title>
                <author ref="#hsl_person_id_101">
@@ -703,7 +703,7 @@
                <title type="main">Suite für Orchester Nr. 1 in d-Moll, op. 113</title>
                <title type="alias" subtype="original">Suiten, Orchester, Nr. 1, op. 113 (d-Moll)</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1155879031</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.1%2C_Op.113_(Lachner%2C_Franz_Paul)</idno>
@@ -822,7 +822,7 @@
                <author ref="#hsl_person_id_159">
                   <persName>Lermontov, Michail Jurʹevič</persName>
                </author>
-               <idno type="URL" subtype="Digitalisat">https://ru.wikisource.org/wiki/%D0%A0%D1%83%D1%81%D0%B0%D0%BB%D0%BA%D0%B0_(%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2)</idno>
+               <idno type="URL" subtype="Digitalisat">https://rvb.ru/19vek/lermontov/ss4/vol1/poems/303.html</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_55" resp="#awilfing" cert="high">
                <title type="main">Roméo et Juliette, H79</title>
@@ -877,7 +877,7 @@
                <title type="alternative">Romeo und Julia; Romeo und Julie</title>
                <title type="alias" xml:lang="de">Romeo und Julia</title>
                <title type="alias" xml:lang="en">Una excelente tragedia engreída de Romeo y Iuliet; La excelentísima y lamentable tragedia de Romeo y Julieta; La tragedia de Romeo y Julieta</title>
-               <title type="alias" subtype="other">An excellent conceited tragedie of Romeo and Juliet; Romeo und Julie; The tragedy of Romeo and Juliet; Romeo und Juliette; Die Tragödie von Romeo und Julia</title>
+               <title type="alias" subtype="other">An excellent conceited tragedie of Romeo and Juliet; Roméo et Juliette; Romeo und Julie; The tragedy of Romeo and Juliet; Romeo und Juliette; Die Tragödie von Romeo und Julia</title>
                <author ref="#hsl_person_id_287">
                   <persName>Shakespeare, William</persName>
                </author>
@@ -978,7 +978,7 @@
                <title type="alias" subtype="original">Sinfonien, Nr. 5, op. 52 (C-Dur)</title>
                <title type="alias" subtype="other">Passionata</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1169675921</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Symphony_No.5,_Op.52_(Lachner,_Franz_Paul)</idno>
@@ -1142,6 +1142,12 @@
                </author>
                <author ref="#hsl_person_id_368">
                   <persName>Sophocles</persName>
+               </author>
+               <author ref="#hsl_person_id_10515">
+                  <persName>Donner, Johann Jacob Christian</persName>
+               </author>
+               <author ref="#hsl_person_id_10517">
+                  <persName>Fritze, Franz</persName>
                </author>
                <name type="character" ref="#hsl_person_id_6376">Oedipus</name>
                <name type="character" ref="#hsl_person_id_6377">Antigone</name>
@@ -1383,6 +1389,9 @@
             <bibl xml:id="hsl_work_id_93" resp="#awilfing" cert="high">
                <title type="main">König Nomans Zins</title>
                <title type="alternative">König Nomann's Zins</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_6896">Gedichte und Gedenkblätter</note>
+               </noteGrp>
                <author ref="#hsl_person_id_714">
                   <persName>Geibel, Emanuel</persName>
                </author>
@@ -1396,6 +1405,9 @@
                </author>
                <author ref="#hsl_person_id_2072">
                   <persName>Piave, Francesco Maria</persName>
+               </author>
+               <author ref="#hsl_person_id_2243">
+                  <persName>Maffei, Andrea</persName>
                </author>
                <name type="character" ref="#hsl_person_id_6557">Macbeth</name>
                <name type="character" ref="#hsl_person_id_6558">Lady Macbeth</name>
@@ -1564,7 +1576,7 @@
             <bibl xml:id="hsl_work_id_107" resp="#awilfing" cert="high">
                <title type="main">Les fées du Rhin</title>
                <title type="alternative">Rheinnixe; Rheinnixen; Rhein-Nixen</title>
-               <title type="alias" xml:lang="de">Die Rheinnixen</title>
+               <title type="alias" subtype="original">Die Rheinnixen</title>
                <author ref="#hsl_person_id_202">
                   <persName>Offenbach, Jacques</persName>
                </author>
@@ -1971,7 +1983,7 @@
                   <persName>Maquet, Auguste</persName>
                </author>
                <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q111366719</idno>
-               <idno type="URL" subtype="Digitalisat">https://gallica.bnf.fr/ark:/12148/bpt6k5834334t</idno>
+               <idno type="URL" subtype="Digitalisat">https://hdl.handle.net/21.11113/0000-000F-F322-8</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_130" resp="#awilfing" cert="high">
                <title type="main">La Gerusalemme liberata</title>
@@ -2348,6 +2360,9 @@
             <bibl xml:id="hsl_work_id_161" resp="#awilfing" cert="high">
                <title type="main">Joh. Friedrich Reichardt. Sein Leben und seine Werke</title>
                <title type="alternative">Johann Friedrich Reichardt. Erster Band</title>
+               <author ref="#hsl_person_id_233">
+                  <persName>Reichardt, Johann Friedrich</persName>
+               </author>
                <author ref="#hsl_person_id_251">
                   <persName>Schletterer, Hans Michel</persName>
                </author>
@@ -2378,8 +2393,8 @@
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_164" resp="#awilfing" cert="high">
-               <title type="main">La chasse du jeune Henri</title>
-               <title type="alternative">Jagd-Ouvertüre; Jagd-Symphonie</title>
+               <title type="main">La jeune Henri</title>
+               <title type="alternative">La chasse du jeune Henri; Jagd-Ouvertüre; Jagd-Symphonie</title>
                <title type="alias" subtype="original">Le jeune Henri. Ouverture</title>
                <title type="alias" xml:lang="de">Le jeune Henri</title>
                <title type="alias" subtype="other">La chasse du jeune Henri. Ouverture; Der junge Heinrich. Ouvertüre</title>
@@ -2438,6 +2453,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_168" resp="#awilfing" cert="high">
                <title type="main">Io ti lascio, o cara, addio, KV621a Anh.245</title>
+               <title type="alternative">Schöpfer unklar</title>
                <title type="alias" subtype="original">Io ti lascio, o cara, addio</title>
                <title type="alias" subtype="other">Scheiden müssen wir, Geliebte; Io ti lascio KV Anh. 245; Io ti lascio; Io ti lascio, oh cara, addio</title>
                <author ref="#hsl_person_id_137">
@@ -2797,7 +2813,7 @@
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_193" resp="#awilfing" cert="high">
-               <title type="main">Franz Schubert. Eine biografische Skizze</title>
+               <title type="main">Franz Schubert. Eine biographische Skizze</title>
                <author ref="#hsl_person_id_149">
                   <persName>Kreissle von Hellborn, Heinrich</persName>
                </author>
@@ -3091,7 +3107,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_210" resp="#awilfing" cert="high">
                <title type="main">Doctor Heine. Ein Rigorosum im Sommer</title>
-               <title type="alternative">Das Rigorosum im Sommer</title>
+               <title type="alternative">Doctor Heine oder Ein Rigorosum im Sommer; Das Rigorosum im Sommer</title>
                <author ref="#hsl_person_id_274">
                   <persName>Schön, Eduard</persName>
                </author>
@@ -3153,6 +3169,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_213" resp="#awilfing" cert="high">
                <title type="main">Die verlorene Handschrift</title>
+               <title type="alternative">Die verlorne Handschrift</title>
                <title type="alias" subtype="other">The lost manuscript; Die verlorene Handschrift : Roman in fünf Büchern</title>
                <author ref="#hsl_person_id_82">
                   <persName>Freytag, Gustav</persName>
@@ -3345,6 +3362,9 @@
             </bibl>
             <bibl xml:id="hsl_work_id_225" resp="#awilfing" cert="high">
                <title type="main">Die Blutrache</title>
+               <noteGrp type="Werkbezug">
+                  <note type="Werkbezug" target="hsl_work_id_6896">Gedichte und Gedenkblätter</note>
+               </noteGrp>
                <author ref="#hsl_person_id_714">
                   <persName>Geibel, Emanuel</persName>
                </author>
@@ -3621,8 +3641,9 @@
                <author ref="#hsl_person_id_310">
                   <persName>Uhland, Ludwig</persName>
                </author>
-               <name type="character" ref="#hsl_person_id_615">Laros</name>
+               <name type="character" ref="#hsl_person_id_615">Lord</name>
                <name type="character" ref="#hsl_person_id_656">Schenk</name>
+               <name type="character" ref="#hsl_person_id_10514">Der feindliche Anführer</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/30014525X</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Das_Gl%C3%BCck_von_Edenhall,_Op.143_(Schumann,_Robert)</idno>
             </bibl>
@@ -3733,6 +3754,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_254" resp="#awilfing" cert="high">
                <title type="main">Beethovens Leben, Bd. 1, Beethoven's Jugend</title>
+               <title type="alternative">Beethoven's Jugendjahre</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_3710">Beethovens Leben</note>
                </noteGrp>
@@ -3812,6 +3834,9 @@
                <author ref="#hsl_person_id_21">
                   <persName>Mendelssohn Bartholdy, Felix</persName>
                </author>
+               <author ref="#hsl_person_id_223">
+                  <persName>Racine, Jean</persName>
+               </author>
                <author ref="#hsl_person_id_3265">
                   <persName>Raupach, Ernst Benjamin Salomo</persName>
                </author>
@@ -3865,6 +3890,12 @@
                </author>
                <author ref="#hsl_person_id_368">
                   <persName>Sophocles</persName>
+               </author>
+               <author ref="#hsl_person_id_10515">
+                  <persName>Donner, Johann Jacob Christian</persName>
+               </author>
+               <author ref="#hsl_person_id_10516">
+                  <persName>Böckh, August</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300362846</idno>
                <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q21998347</idno>
@@ -4514,7 +4545,7 @@
                <title type="main">Sturmesmythe, op. 112</title>
                <title type="alias" subtype="original">Sturmesmythe</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_375">
                   <persName>Lenau, Nikolaus</persName>
@@ -5721,8 +5752,10 @@
             <bibl xml:id="hsl_work_id_429" resp="#awilfing" cert="high">
                <title type="main">Sonate für Klavier Nr. 8 in c-Moll, op. 13</title>
                <title type="alternative">Sonate pathétique</title>
+               <title type="alias" subtype="original">Sonaten, Klavier, op. 13 (c-Moll)</title>
                <title type="alias" xml:lang="de">Klaviersonate Nr. 8; Pathétique; Grande Sonate Pathétique</title>
                <title type="alias" xml:lang="en">Piano Sonata No. 8; Piano Sonata No. 8 in C Minor, Op. 13; Sonata Pathétique</title>
+               <title type="alias" subtype="other">Sonaten, Kl op. 13; Sonate pathétique; Pathétique sonata; Sonaten, Kl, op. 13</title>
                <author ref="#hsl_person_id_25">
                   <persName>Beethoven, Ludwig van</persName>
                </author>
@@ -6102,8 +6135,10 @@
             <bibl xml:id="hsl_work_id_471" resp="#awilfing" cert="high">
                <title type="main">Sonate für Klavier Nr. 26 in Es-Dur, op. 81a</title>
                <title type="alternative">Adieu, absence et retour</title>
+               <title type="alias" subtype="original">Sonaten, Klavier, op. 81a (Es-Dur)</title>
                <title type="alias" xml:lang="de">Klaviersonate Nr. 26</title>
                <title type="alias" xml:lang="en">Piano Sonata No. 26; Piano Sonata No. 26 in E-flat Major, Op. 81a; Les Adieux</title>
+               <title type="alias" subtype="other">Sonata no. 26 in E-flat major; Les adieux, l&amp;#39;absence et le retour; Das Lebewohl; Das Lebewohl, Abwesenheit und Wiedersehn (Es-Dur); Sonaten, Kl op. 81a; Sonaten, Kl, op. 81a</title>
                <author ref="#hsl_person_id_25">
                   <persName>Beethoven, Ludwig van</persName>
                </author>
@@ -6543,22 +6578,6 @@
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/4280631-8</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q466752</idno>
                <idno type="URL" subtype="Digitalisat">https://www.digitale-sammlungen.de/de/details/bsb10109174</idno>
-            </bibl>
-            <bibl xml:id="hsl_work_id_514" resp="#awilfing" cert="high">
-               <title type="main">Robin Hood, op. 34</title>
-               <title type="alias" subtype="original">Robin Hood op.34</title>
-               <title type="alias" xml:lang="de">Robin Hood (Oper)</title>
-               <title type="alias" xml:lang="en">Robin Hood</title>
-               <author ref="#hsl_person_id_916">
-                  <persName>Dietrich, Albert Hermann</persName>
-               </author>
-               <author ref="#hsl_person_id_5261">
-                  <persName>Mosen, Reinhard</persName>
-               </author>
-               <name type="character" ref="#hsl_person_id_456">Bruder Tuck</name>
-               <idno type="URI" subtype="GND">https://d-nb.info/gnd/7758386-3</idno>
-               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q2159792</idno>
-               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Robin_Hood,_Op.34_(Dietrich,_Albert_Hermann)</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_515" resp="#awilfing" cert="high">
                <title type="main">Rolandslied</title>
@@ -7646,7 +7665,7 @@
             <bibl xml:id="hsl_work_id_619" resp="#awilfing" cert="high">
                <title type="main">Es tönt ein voller Harfenklang, op. 17 Nr. 1</title>
                <title type="alias" subtype="original">Gesänge, Frauenchor, Horn (2), Harfe, op. 17. Es tönt ein voller Harfenklang</title>
-               <title type="alias" subtype="other">Gesänge, Frauenchor, Hr 1 2, Hf, op. 17. Es tönt ein voller Harfenklang; Lieder und Gesänge, op. 17 &amp;lt;Es tönt ein voller Harfenklang&amp;gt;; Gesänge op. 17,1; Es tönt ein voller Harfenklang</title>
+               <title type="alias" subtype="other">Gesänge, Frauenchor, Hr 1 2, Hf, op. 17. Es tönt ein voller Harfenklang; Gesänge op. 17,1; Lieder und Gesänge, op. 17 &amp;lt;Es tönt ein voller Harfenklang&amp;gt;; Es tönt ein voller Harfenklang</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_3254">4 Gesänge für Frauenchor, 2 Hörner und Harfe, op. 17</note>
                </noteGrp>
@@ -8009,12 +8028,6 @@
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q736576</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Inno_delle_nazioni_(Verdi,_Giuseppe)</idno>
             </bibl>
-            <bibl xml:id="hsl_work_id_652" resp="#awilfing" cert="high">
-               <title type="main">Johann Friedrich Reichardt. Eine Musikerjugend im 18. Jahrhundert</title>
-               <author ref="#hsl_person_id_233">
-                  <persName>Reichardt, Johann Friedrich</persName>
-               </author>
-            </bibl>
             <bibl xml:id="hsl_work_id_656" resp="#awilfing" cert="high">
                <title type="main">Suite für Orchester Nr. 1 in F-Dur, op. 70</title>
                <title type="alias" subtype="original">Suiten, Orchester, Nr. 1, op. 70 (F-Dur)</title>
@@ -8023,13 +8036,6 @@
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1296592731</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.1,_Op.70_(Esser,_Heinrich)</idno>
-            </bibl>
-            <bibl xml:id="hsl_work_id_657" resp="#awilfing" cert="high">
-               <title type="main">Suite</title>
-               <title type="alternative">unklarer Bezug</title>
-               <author ref="#hsl_person_id_18">
-                  <persName>Bach, Johann Sebastian</persName>
-               </author>
             </bibl>
             <bibl xml:id="hsl_work_id_658" resp="#awilfing" cert="high">
                <title type="main">Chronologisch-thematisches Verzeichniss sämmtlicher Tonwerke Wolfgang Amade Mozart's</title>
@@ -8329,6 +8335,9 @@
             </bibl>
             <bibl xml:id="hsl_work_id_684" resp="#awilfing" cert="high">
                <title type="main">Berlinische Musikalische Zeitung</title>
+               <author ref="#hsl_person_id_233">
+                  <persName>Reichardt, Johann Friedrich</persName>
+               </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/4271979-3</idno>
                <idno type="URL" subtype="Digitalisat">https://digipress.digitale-sammlungen.de/view/bsb10528074_00015_u001?page=,1</idno>
             </bibl>
@@ -8347,7 +8356,6 @@
                <author ref="#hsl_person_id_2132">
                   <persName>Riese, Friedrich Wilhelm</persName>
                </author>
-               <name type="character" ref="#hsl_person_id_444">Arthur</name>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1077264925</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_688" resp="#awilfing" cert="high">
@@ -9170,7 +9178,7 @@
             <bibl xml:id="hsl_work_id_760" resp="#awilfing" cert="high">
                <title type="main">Serenade für Orchester Nr. 1 in D-Dur, op. 11</title>
                <title type="alias" subtype="original">Serenaden, Orchester, Nr. 1, op. 11 (D-Dur)</title>
-               <title type="alias" xml:lang="de">1. Serenade</title>
+               <title type="alias" xml:lang="de">Serenade Nr. 1</title>
                <title type="alias" xml:lang="en">Serenade No. 1; Serenade No. 1 in D Major, Op. 11</title>
                <title type="alias" subtype="other">Serenaden op. 11; Serenaden, Orch, op. 11; Serenade, op. 11 (D-dur)</title>
                <author ref="#hsl_person_id_41">
@@ -9638,8 +9646,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_799" resp="#awilfing" cert="high">
                <title type="main">Symphonie Nr. 4 in d-Moll, op. 120</title>
+               <title type="alias" subtype="original">Sinfonien, Nr. 4, op. 120 (d-Moll)</title>
                <title type="alias" xml:lang="de">4. Sinfonie</title>
                <title type="alias" xml:lang="en">Symphony No. 4; Symphony No. 4 in D Minor, Op. 120</title>
+               <title type="alias" subtype="other">Sinfonien, op. 120; Sinfonie, Nr. 4; Sinfonien op. 120</title>
                <author ref="#hsl_person_id_282">
                   <persName>Schumann, Robert</persName>
                </author>
@@ -9865,6 +9875,7 @@
                <title type="alternative">Heilige Schrift</title>
                <title type="alias" xml:lang="de">die Heilige Schrift; Buch der Bücher</title>
                <title type="alias" xml:lang="en">Bible; Holy Bible; Christian scriptures; The Bible; The Holy Bible; Holy Scriptures; God&amp;#39;s Word; Judaeo-Christian Bible; Christian scripture</title>
+               <title type="alias" subtype="other">La Soncha Scrittüra; Biblí svatá; Die Heiligen Schriften; Heilige Schrift (Bibel); Biblia Sacra; Kitāb-i muqaddas; Die Heiligen Schriften des Alten und Neuen Bundes; Bībele; Biblija; Die gantze Heilige Schrifft Deudsch; Sveto pismo Staroga i Novoga zaveta; La Sacra Bibbia; Beibel; Die Bibel; al- Kitab al-muqaddas; Seisho; La Bible; Biblia święta; La Sainte Bible; Die ganze Heilige Schrifft; Biblia; La Santa Biblia; Müqäddäs kitab</title>
                <name type="character" ref="#hsl_person_id_416">Gott</name>
                <name type="character" ref="#hsl_person_id_469">Delila</name>
                <name type="character" ref="#hsl_person_id_658">Simson</name>
@@ -9994,8 +10005,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_826" resp="#awilfing" cert="high">
                <title type="main">Neues Testament</title>
+               <title type="alias" subtype="original">Bibel. Neues Testament</title>
                <title type="alias" xml:lang="de">Novum Testamentum; Christlich Griechische Schriften; Zweites Testament; NT</title>
                <title type="alias" xml:lang="en">New Testament; Greek Scriptures; New Covenant</title>
+               <title type="alias" subtype="other">Tèstamènt nobo; Hab-berit ha-ḥadaša; Novʹy Zákon; Testamentum novum; Ds Nöie Teschtamänt; U`j Testamentom; Snöie Teschdamänt; Det Ny Testamente; Niev Testament; Nuevo Testamento; Se Wsi Testamenti; Sifrê hab-berit ha-ḥadaša; Novyj Zapovit; U`j Szövetség; Die Heilige Schrift des Neuen Testaments; al- ʿAhd al-ǧadīd; Novyj Zavet; Il Nouv Testamaint; Novum Testamentum Graece; Il Nuovo Testamento; Novijat Zavet; Novi Javjet; Mkpaman Elat; The New Testament; Novum Testamentum Graece et Latine; Das Neue Testament; Nowý Zákon; Bible. N.T.; Nor Ktakaran; The Greek New Testament; Uus Testament; Le Nouveau Testament; Det Nya Testamentet; Nowy Testament; Novo Testamento; E Kainē diathēkē; al- ʿAhd al-ǧadīd li rabbinā wa muḫalliṣinā Yasūʿa ăl-masīḥ</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_820">Bibel</note>
                </noteGrp>
@@ -10601,6 +10614,8 @@
             </bibl>
             <bibl xml:id="hsl_work_id_877" resp="#awilfing" cert="high">
                <title type="main">Vineta, op. 42 Nr. 2</title>
+               <title type="alias" subtype="original">Gesänge, Chor, op. 42. Vineta</title>
+               <title type="alias" subtype="other">Aus des Meeres tiefem, tiefem Grunde; Vineta</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_3388">3 Gesänge für gemischten Chor, op. 42</note>
                </noteGrp>
@@ -10629,8 +10644,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_879" resp="#awilfing" cert="high">
                <title type="main">Konzert für Klavier und Orchester Nr. 5 in Es-Dur, op. 73</title>
+               <title type="alias" subtype="original">Konzerte, Klavier, Orchester, Nr. 5, op. 73 (Es-Dur)</title>
                <title type="alias" xml:lang="de">5. Klavierkonzert; Klavierkonzert Nr. 5; Klavierkonzert Es-Dur; Klavierkonzert in Es-Dur</title>
                <title type="alias" xml:lang="en">Piano Concerto No. 5; Piano Concerto No. 5 in E-flat Major, Op. 73; Emperor Concerto; Piano Concerto in E-flat major; Beethoven, Ludwig van, 1770-1827. Imperatore; Beethoven, Ludwig van, 1770-1827. Concerto, piano, no. 5, op. 73, E♭ major; Beethoven, Ludwig van, 1770-1827. Imperial; Beethoven, Ludwig van, 1770-1827. Emperor; Beethoven, Ludwig van, 1770-1827. Empereur; Beethoven, Ludwig van, 1770-1827. Emperor concerto</title>
+               <title type="alias" subtype="other">Konzerte, Kl Orch, op. 73; Klavierkonzert, Nr. 5</title>
                <author ref="#hsl_person_id_25">
                   <persName>Beethoven, Ludwig van</persName>
                </author>
@@ -10835,6 +10852,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_895" resp="#awilfing" cert="high">
                <title type="main">Hamlet</title>
+               <title type="alias" subtype="other">Hamlet (Oper)</title>
                <author ref="#hsl_person_id_84">
                   <persName>Carré, Michel</persName>
                </author>
@@ -10965,8 +10983,10 @@
             <bibl xml:id="hsl_work_id_904" resp="#awilfing" cert="high">
                <title type="main">Polednice, B196</title>
                <title type="alternative">Die Mittagshexe</title>
+               <title type="alias" subtype="original">Polednice</title>
                <title type="alias" xml:lang="de">Die Mittagshexe</title>
                <title type="alias" xml:lang="en">The Noon Witch</title>
+               <title type="alias" subtype="other">The noonday witch; La fee de midi; La sorcière de midi; La strega di mezzodì</title>
                <author ref="#hsl_person_id_1265">
                   <persName>Dvořák, Antonín</persName>
                </author>
@@ -11383,7 +11403,7 @@
                <title type="alternative">Schlafe sanft, mein Kind!</title>
                <title type="alias" subtype="original">Intermezzi, Klavier, op. 117. Nr. 1</title>
                <title type="alias" xml:lang="de">Drei Intermezzi; Drei Intermezzi op. 117</title>
-               <title type="alias" xml:lang="en">Three Intermezzi for piano, Op. 117; Three Intermezzi, for piano; op. 117</title>
+               <title type="alias" xml:lang="en">Three Intermezzi for piano, Op. 117; Three Intermezzi, for piano; op. 117; 3 Intermezzi, Op. 117</title>
                <author ref="#hsl_person_id_41">
                   <persName>Brahms, Johannes</persName>
                </author>
@@ -11437,8 +11457,10 @@
             <bibl xml:id="hsl_work_id_934" resp="#awilfing" cert="high">
                <title type="main">La clemenza di Tito, KV621</title>
                <title type="alternative">Titus</title>
-               <title type="alias" xml:lang="de">La clemenza di Tito; KV 621; Titus</title>
+               <title type="alias" subtype="original">La clemenza di Tito</title>
+               <title type="alias" xml:lang="de">KV 621; Titus</title>
                <title type="alias" xml:lang="en">The Clemency of Titus</title>
+               <title type="alias" subtype="other">Titus der Großmütige; Titus der Gütige; Titus der Großmüthige</title>
                <author ref="#hsl_person_id_189">
                   <persName>Mozart, Wolfgang Amadeus</persName>
                </author>
@@ -11583,6 +11605,8 @@
             <bibl xml:id="hsl_work_id_945" resp="#awilfing" cert="high">
                <title type="main">Der deutsche Rhein, WoO1</title>
                <title type="alternative">Rheinlied</title>
+               <title type="alias" subtype="original">Patriotisches Lied</title>
+               <title type="alias" subtype="other">Sie sollen ihn nicht haben, den freien deutschen Rhein; Der deutsche Rhein</title>
                <author ref="#hsl_person_id_282">
                   <persName>Schumann, Robert</persName>
                </author>
@@ -12095,8 +12119,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_987" resp="#awilfing" cert="high">
                <title type="main">Quartett für 2 Violinen, Viola und Cello in d-Moll, KV173</title>
+               <title type="alias" subtype="original">Quartette, Violine (2), Viola, Violoncello, KV 173 (d-Moll)</title>
                <title type="alias" xml:lang="de">13. Streichquartett</title>
                <title type="alias" xml:lang="en">String Quartet No. 13; K.173</title>
+               <title type="alias" subtype="other">Quartette, Vl 1 2, Va, Vc, KV 173; Quartette, Vl 1 2 Va Vc KV 173</title>
                <author ref="#hsl_person_id_189">
                   <persName>Mozart, Wolfgang Amadeus</persName>
                </author>
@@ -12120,8 +12146,9 @@
             <bibl xml:id="hsl_work_id_989" resp="#awilfing" cert="high">
                <title type="main">Le carnaval romain, H95</title>
                <title type="alternative">Römischer Carneval</title>
-               <title type="alias" xml:lang="de">Le carnaval romain</title>
+               <title type="alias" subtype="original">Le carnaval romain</title>
                <title type="alias" xml:lang="en">Le carnaval romain, ouverture caractéristique, Op. 9</title>
+               <title type="alias" subtype="other">The Roman carnival overture; Römischer Karneval; Ouverture caractéristique, op. 9; Roman carnival; Ouverture du carnaval romain</title>
                <author ref="#hsl_person_id_28">
                   <persName>Berlioz, Hector</persName>
                </author>
@@ -14157,7 +14184,7 @@
                <title type="main">3 Intermezzi für Klavier, op. 117</title>
                <title type="alias" subtype="original">Intermezzi, Klavier, op. 117</title>
                <title type="alias" xml:lang="de">Drei Intermezzi; Drei Intermezzi op. 117</title>
-               <title type="alias" xml:lang="en">Three Intermezzi for piano, Op. 117; Three Intermezzi, for piano; op. 117</title>
+               <title type="alias" xml:lang="en">Three Intermezzi for piano, Op. 117; Three Intermezzi, for piano; op. 117; 3 Intermezzi, Op. 117</title>
                <title type="alias" subtype="other">Drei Intermezzi für Klavier</title>
                <author ref="#hsl_person_id_41">
                   <persName>Brahms, Johannes</persName>
@@ -14367,7 +14394,7 @@
                <title type="alias" subtype="original">Catarina Cornaro, Königin von Cypern</title>
                <title type="alias" subtype="other">Katharina Cornaro; Catharina Cornaro; Catharina Cornaro, Königin von Zypern; Catarina Cornaro</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_5173">
                   <persName>Büssel, Alois Josef</persName>
@@ -15161,7 +15188,8 @@
             <bibl xml:id="hsl_work_id_1239" resp="#awilfing" cert="high">
                <title type="main">Libuše, JB1:102</title>
                <title type="alternative">Libussa</title>
-               <title type="alias" xml:lang="de">Libuše; Libussa</title>
+               <title type="alias" subtype="original">Libuše</title>
+               <title type="alias" xml:lang="de">Libussa</title>
                <author ref="#hsl_person_id_1617">
                   <persName>Smetana, Bedřich</persName>
                </author>
@@ -15375,7 +15403,7 @@
                <title type="main">Suite für Orchester Nr. 3 in f-Moll, op. 122</title>
                <title type="alias" subtype="original">Suiten, Orchester, Nr. 3, op. 122 (f-Moll)</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1169676359</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.3%2C_Op.122_(Lachner%2C_Franz_Paul)</idno>
@@ -15384,7 +15412,7 @@
                <title type="main">Suite für Orchester Nr. 4 in Es-Dur, op. 129</title>
                <title type="alias" subtype="original">Suiten, Orchester, Nr. 4, op. 129 (Es-Dur)</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1155936213</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.4%2C_Op.129_(Lachner%2C_Franz_Paul)</idno>
@@ -15425,6 +15453,8 @@
             <bibl xml:id="hsl_work_id_1260" resp="#awilfing" cert="high">
                <title type="main">Si oiseau j'étais, à toi je volerais!, op. 2 Nr. 6</title>
                <title type="alternative">Vögelein</title>
+               <title type="alias" subtype="original">Études caractéristiques. Si oiseau j&amp;#39;étais à toi je volerais</title>
+               <title type="alias" subtype="other">Si oiseau j&amp;#39;étais à toi je volerais; Etüden, Kl, op. 2,6; Konzertetüden. Si oiseau j&amp;#39;étais à toi je volerais; Douze études caractéristiques, op. 2. Si oiseau j&amp;#39;étais à toi je volerais; Wenn ich ein Vöglein wär’; Etüden, Klavier, op. 2. Si oiseau j&amp;#39;étais à toi je volerais; Etudes caractéristiques. Si oiseau j&amp;#39;étais</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_3539">12 Études caractéristiques de concert für Klavier, op. 2</note>
                </noteGrp>
@@ -15437,6 +15467,8 @@
             <bibl xml:id="hsl_work_id_1262" resp="#awilfing" cert="high">
                <title type="main">Phantasiestücke für Violine, Cello und Klavier, op. 88</title>
                <title type="alternative">Fantasiestücke</title>
+               <title type="alias" subtype="original">Fantasiestücke, Violine, Violoncello, Klavier, op. 88</title>
+               <title type="alias" subtype="other">Fantasiestücke, Vl, Vc, Kl, op. 88; Fantasiestücke, Vl Vc Kl op. 88</title>
                <author ref="#hsl_person_id_282">
                   <persName>Schumann, Robert</persName>
                </author>
@@ -15732,8 +15764,10 @@
             <bibl xml:id="hsl_work_id_1291" resp="#awilfing" cert="high">
                <title type="main">Thamos, König in Ägypten, KV345</title>
                <title type="alternative">König Thamos</title>
+               <title type="alias" subtype="original">Thamos, König in Aegypten</title>
                <title type="alias" xml:lang="de">Thamos, König in Ägypten; Thamos</title>
                <title type="alias" xml:lang="en">Thamos, King of Egypt</title>
+               <title type="alias" subtype="other">Chöre und Zwischenakte zum heroischen Drama &amp;#34;Thamos, König in Aegypten&amp;#34;</title>
                <author ref="#hsl_person_id_189">
                   <persName>Mozart, Wolfgang Amadeus</persName>
                </author>
@@ -20530,7 +20564,7 @@
                <title type="main">Kriegers Gebet, op. 89</title>
                <title type="alias" subtype="original">Kriegers Gebet</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_3269">
                   <persName>Prokesch von Osten, Anton</persName>
@@ -22335,7 +22369,7 @@
             <bibl xml:id="hsl_work_id_1876" resp="#awilfing" cert="high">
                <title type="main">Variationen über ein eigenes Thema für Viola und Klavier in E-Dur, op. 10</title>
                <title type="alias" subtype="original">Variationen über ein eigenes Thema</title>
-               <title type="alias" subtype="other">Variationen, Va, Kl, op. 10</title>
+               <title type="alias" subtype="other">Variationen, Viola, Klavier, op. 10; Variations on an original theme</title>
                <author ref="#hsl_person_id_140">
                   <persName>Joachim, Joseph</persName>
                </author>
@@ -23282,7 +23316,7 @@
                <title type="main">Foran sydens kloster, op. 20</title>
                <title type="alternative">Vor der Klosterpforte</title>
                <title type="alias" subtype="original">Foran sydens kloster</title>
-               <title type="alias" subtype="other">At the cloister gate; A la porte du cloître; Wer klopft an der Pforte zu später Zeit?; Vor der Klosterpforte</title>
+               <title type="alias" subtype="other">At the cloister gate; A la porte du cloître; Vor der Klosterpforte</title>
                <author ref="#hsl_person_id_1042">
                   <persName>Grieg, Edvard</persName>
                </author>
@@ -23768,7 +23802,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_2003" resp="#awilfing" cert="high">
                <title type="main">Allegretto für Klavier in c-Moll, D915</title>
-               <title type="alias" subtype="original">Allegretto, Klavier, D 915 (c-Moll)</title>
+               <title type="alias" subtype="original">Allegretto, Klavier, D 915</title>
                <title type="alias" subtype="other">Allegretto, Kl, D 915; Allegretto D 915</title>
                <author ref="#hsl_person_id_279">
                   <persName>Schubert, Franz</persName>
@@ -24173,6 +24207,9 @@
                </author>
                <author ref="#hsl_person_id_287">
                   <persName>Shakespeare, William</persName>
+               </author>
+               <author ref="#hsl_person_id_3945">
+                  <persName>Schlegel, August Wilhelm von</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300102682</idno>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q42192954</idno>
@@ -24892,7 +24929,7 @@
                <title type="main">Am Tage Aller Seelen, D343</title>
                <title type="alternative">Litaney auf das Fest Aller Seelen; Litanei auf das Fest Aller Seelen</title>
                <title type="alias" subtype="original">Am Tage Aller Seelen</title>
-               <title type="alias" subtype="other">Ruh&amp;#39;n in Frieden alle Seelen; Ruhn in Frieden alle Seelen; Litany for the Feast of All Souls; Litaney auf das Fest Aller Seelen; Am Tage Allerseelen; Litanei auf das Fest Aller Seelen</title>
+               <title type="alias" subtype="other">Ruh&amp;#39;n in Frieden alle Seelen; Ruhn in Frieden alle Seelen; Litany for the Feast of All Souls; Litanei (aller Seelen); Litaney auf das Fest Aller Seelen; Am Tage Allerseelen; Litanei auf das Fest Aller Seelen</title>
                <author ref="#hsl_person_id_279">
                   <persName>Schubert, Franz</persName>
                </author>
@@ -27109,7 +27146,7 @@
             <bibl xml:id="hsl_work_id_2313" resp="#awilfing" cert="high">
                <title type="main">Weihgesang bei Eröffnung des Saales der Gesellschaft der Musikfreunde</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_721">
                   <persName>Grillparzer, Franz</persName>
@@ -29117,8 +29154,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_2518" resp="#awilfing" cert="high">
                <title type="main">Konzert für Klarinette und Orchester Nr. 2 in Es-Dur, J118</title>
+               <title type="alias" subtype="original">Konzerte, Klarinette, Orchester, J 118 (Es-Dur)</title>
                <title type="alias" xml:lang="de">2. Klarinettenkonzert</title>
                <title type="alias" xml:lang="en">Clarinet Concerto No. 2</title>
+               <title type="alias" subtype="other">Konzerte, Klar, Orch, J 118; Konzerte, Klar Orch J 118; Konzerte, Klarinette, Orchester, Nr. 2, op. 74 (Es-Dur)</title>
                <author ref="#hsl_person_id_321">
                   <persName>Weber, Carl Maria von</persName>
                </author>
@@ -29646,6 +29685,7 @@
                <title type="alternative">Wallenstein's Lager</title>
                <title type="alias" xml:lang="de">Wallensteins Lager (Drama); Kapuzinerpredigt</title>
                <title type="alias" xml:lang="en">Wallenstein&amp;#39;s Camp</title>
+               <title type="alias" subtype="other">El Campamento de Wallenstein; The camp of Wallenstein; Obóz Wallensteina; Le Camp de Wallenstein; Wallenstein, 1; Das Lager</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_742">Wallenstein</note>
                </noteGrp>
@@ -29773,6 +29813,8 @@
             </bibl>
             <bibl xml:id="hsl_work_id_2581" resp="#awilfing" cert="high">
                <title type="main">Nachtstück, D672</title>
+               <title type="alias" subtype="original">Nachtstücke, Singstimme, Klavier, D 672</title>
+               <title type="alias" subtype="other">Wenn über Berge sich der Nebel breitet; Wann über Berge sich der Nebel breitet; Wenn über Bergen</title>
                <author ref="#hsl_person_id_184">
                   <persName>Mayrhofer, Johann</persName>
                </author>
@@ -30293,6 +30335,7 @@
                <title type="main">Elisabetta, regina d'Inghilterra</title>
                <title type="alternative">Elisabeth, Königin von England</title>
                <title type="alias" xml:lang="de">Elisabetta regina d’Inghilterra</title>
+               <title type="alias" subtype="other">Elisabeta; Elisabella; Elisabetta</title>
                <author ref="#hsl_person_id_241">
                   <persName>Rossini, Gioachino</persName>
                </author>
@@ -30306,7 +30349,9 @@
             <bibl xml:id="hsl_work_id_2620" resp="#awilfing" cert="high">
                <title type="main">Matilde di Shabran, ossia Bellezza, e cuor di ferro</title>
                <title type="alternative">Corradino; Matilda di Sabran</title>
-               <title type="alias" xml:lang="de">Matilde di Shabran; Matilde Shabran</title>
+               <title type="alias" subtype="original">Matilde Shabran</title>
+               <title type="alias" xml:lang="de">Matilde di Shabran</title>
+               <title type="alias" subtype="other">Matilde di Schabran ...; Matilde di Shabran ossia bellezza, e cuor di ferro; Matilde di Shabran ...; Corradino; Mathilde von Shabran; Bellezza, e cuor di ferro</title>
                <author ref="#hsl_person_id_241">
                   <persName>Rossini, Gioachino</persName>
                </author>
@@ -30669,6 +30714,8 @@
             </bibl>
             <bibl xml:id="hsl_work_id_2650" resp="#awilfing" cert="high">
                <title type="main">Serenata andaluza, op. 28</title>
+               <title type="alias" subtype="original">Sérénade andalouse</title>
+               <title type="alias" subtype="other">Serenata andaluza</title>
                <author ref="#hsl_person_id_3505">
                   <persName>Sarasate, Pablo de</persName>
                </author>
@@ -32042,7 +32089,7 @@
                <title type="alias" subtype="original">Quartette, Violine (2), Viola, Violoncello, Nr. 1 (e-Moll)</title>
                <title type="alias" xml:lang="de">1. Streichquartett; Aus meinem Leben</title>
                <title type="alias" xml:lang="en">String Quartet No. 1; From My Life</title>
-               <title type="alias" subtype="other">Quartette, Vl 1 2 Va Vc e-Moll; Smyčcový kvartet; Z mého života; Streichquartett; De ma vie</title>
+               <title type="alias" subtype="other">Z mého života; Quartette, Vl 1 2 Va Vc e-Moll; Smyčcový kvartet; Streichquartett; De ma vie</title>
                <author ref="#hsl_person_id_1617">
                   <persName>Smetana, Bedřich</persName>
                </author>
@@ -32636,7 +32683,7 @@
                <title type="alternative">Fantasie</title>
                <title type="alias" subtype="original">Fantasien, Klavier, op. 17 (C-Dur)</title>
                <title type="alias" xml:lang="de">Fantasie C-Dur; Fantasie C-Dur op. 17</title>
-               <title type="alias" xml:lang="en">Fantasie in C; Fantasy in C Major, Op. 17; Fantasie in C major</title>
+               <title type="alias" xml:lang="en">Fantasie in C major; Fantasy in C Major, Op. 17</title>
                <title type="alias" subtype="other">Fantasien, Kl op. 17; Fantasien, Kl, op. 17</title>
                <author ref="#hsl_person_id_282">
                   <persName>Schumann, Robert</persName>
@@ -35382,8 +35429,10 @@
             <bibl xml:id="hsl_work_id_3100" resp="#awilfing" cert="high">
                <title type="main">Slovanské tance, B83 (Orchesterfassung)</title>
                <title type="alternative">Slavische Tänze; Slawische Tänze</title>
+               <title type="alias" subtype="original">Slovanské tance, B 83</title>
                <title type="alias" xml:lang="de">Slawische Tänze</title>
                <title type="alias" xml:lang="en">Slavonic Dances; B. 78; B. 145; Slavonic Dances, Op. 46 and Op. 72</title>
+               <title type="alias" subtype="other">Slawische Tänze op. 46. Orch; Slovanské tance B 83</title>
                <author ref="#hsl_person_id_1265">
                   <persName>Dvořák, Antonín</persName>
                </author>
@@ -35590,7 +35639,7 @@
                <title type="alias" subtype="original">Sinfonien, B 112 (D-Dur)</title>
                <title type="alias" xml:lang="de">6. Sinfonie</title>
                <title type="alias" xml:lang="en">Symphony No. 6; Symphony No. 6 in D Major, Op. 60</title>
-               <title type="alias" subtype="other">Sinfonie, Nr. 6; Sinfonien, B 112; Sinfonien B 112</title>
+               <title type="alias" subtype="other">Sinfonien, op. 60 (D-Dur); Sinfonien, B 112; Sinfonien, Nr. 6, op. 60 (D-Dur); Sinfonien B 112</title>
                <author ref="#hsl_person_id_1265">
                   <persName>Dvořák, Antonín</persName>
                </author>
@@ -40188,7 +40237,7 @@
             <bibl xml:id="hsl_work_id_3555" resp="#awilfing" cert="high">
                <title type="main">Kriegsgesang, op. 181</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_970">
                   <persName>Freiligrath, Ferdinand</persName>
@@ -40451,7 +40500,7 @@
                <title type="main">Abendfriede, op. 140</title>
                <title type="alias" subtype="original">Abendfriede</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_375">
                   <persName>Lenau, Nikolaus</persName>
@@ -42019,7 +42068,7 @@
                <title type="main">Toccata für Klavier in d-Moll</title>
                <title type="alternative">unklarer Bezug</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_3754" resp="#awilfing" cert="high">
@@ -43455,6 +43504,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3901" resp="#awilfing" cert="high">
                <title type="main">Die Königsbraut, op. 46</title>
+               <title type="alias" subtype="original">Die Königsbraut</title>
                <author ref="#hsl_person_id_1017">
                   <persName>Fuchs, Robert</persName>
                </author>
@@ -43592,7 +43642,9 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3915" resp="#awilfing" cert="high">
                <title type="main">Konzert für Violine und Orchester Nr. 2 in C-Dur, op. 58</title>
+               <title type="alias" subtype="original">Konzerte, Violine, Orchester, R 184 (C-Dur)</title>
                <title type="alias" xml:lang="en">Violin Concerto No. 2; Violin Concerto No. 2 in C major</title>
+               <title type="alias" subtype="other">Konzerte, Violine, Orchester, Nr. 2, op. 58 (C-Dur); Konzerte, Vl Orch op. 58; Violinkonzert Nr. 2</title>
                <author ref="#hsl_person_id_1658">
                   <persName>Saint-Saëns, Camille</persName>
                </author>
@@ -43770,8 +43822,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3929" resp="#awilfing" cert="high">
                <title type="main">Sonate für Klavier Nr. 1 in c-Moll, op. 4</title>
+               <title type="alias" subtype="original">Sonaten, Klavier, op. 4 (c-Moll)</title>
                <title type="alias" xml:lang="de">Klaviersonate Nr. 1 (Chopin)</title>
                <title type="alias" xml:lang="en">Piano Sonata No. 1 in C minor, Op. 4; Sonata for Piano no. 1 in C minor, op. 4; Piano Sonata No.1, Op.4; Sonatas, piano, no. 1, op. 4, C minor; Grande sonate</title>
+               <title type="alias" subtype="other">Sonaten, Kl, op. 4</title>
                <author ref="#hsl_person_id_48">
                   <persName>Chopin, Frédéric</persName>
                </author>
@@ -43797,8 +43851,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3931" resp="#awilfing" cert="high">
                <title type="main">3 Walzer für Klavier, op. 70</title>
+               <title type="alias" subtype="original">Walzer, Klavier, op. 70</title>
                <title type="alias" xml:lang="de">Walzer op. 70 (Chopin)</title>
                <title type="alias" xml:lang="en">Waltzes, Op. Posth. 70; Waltzes, op. 70; Waltzes, piano, op. 70</title>
+               <title type="alias" subtype="other">Walzer, Kl op. 70</title>
                <author ref="#hsl_person_id_48">
                   <persName>Chopin, Frédéric</persName>
                </author>
@@ -43822,7 +43878,9 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3933" resp="#awilfing" cert="high">
                <title type="main">Walzer für Klavier in Des-Dur, op. 70 Nr. 3</title>
+               <title type="alias" subtype="original">Walzer, Klavier, op. 70. Nr. 3</title>
                <title type="alias" xml:lang="en">Waltz No. 13 in D-flat major, Op. 70, No. 3; Waltzes, piano, op. 70. No. 3; Waltzes, piano, no. 13, op. 70, no. 3, D♭ major</title>
+               <title type="alias" subtype="other">Walzer, Kl, op. 70, 3; Walzer, Kl op. 70, 3</title>
                <noteGrp type="Werkbezug">
                   <note type="Werkbezug" target="hsl_work_id_3931">3 Walzer für Klavier, op. 70</note>
                </noteGrp>
@@ -43835,8 +43893,10 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3935" resp="#awilfing" cert="high">
                <title type="main">Années de pèlerinage. Deuxième Année (Italie), S161</title>
+               <title type="alias" subtype="original">Années de pèlerinage. année 2</title>
                <title type="alias" xml:lang="de">Années de pèlerinage</title>
                <title type="alias" xml:lang="en">Annees de pelerinage</title>
+               <title type="alias" subtype="other">Italie</title>
                <author ref="#hsl_person_id_164">
                   <persName>Liszt, Franz</persName>
                </author>
@@ -43862,6 +43922,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3937" resp="#awilfing" cert="high">
                <title type="main">Konzert für Klavier und Orchester Nr. 1 in b-Moll, op. 32</title>
+               <title type="alias" subtype="original">Konzerte, Klavier, Orchester, op. 32</title>
                <title type="alias" xml:lang="de">1. Klavierkonzert; Klavierkonzert Nr. 1; Klavierkonzert in b-Moll; Klavierkonzert b-Moll; Klavierkonzert op. 32</title>
                <title type="alias" xml:lang="en">Piano Concerto No. 1; Piano Concerto in B-flat minor; Piano Concerto, op. 32; Piano Concerto No. 1 in B-flat minor, Op. 32; Concerto for piano &amp;amp; orchestra No. 1 in B flat minor, Op.32</title>
                <author ref="#hsl_person_id_5744">
@@ -43958,6 +44019,7 @@
                <title type="main">Patience</title>
                <title type="alias" xml:lang="de">Patience oder Bunthornes Braut</title>
                <title type="alias" xml:lang="en">Bunthorne&amp;#39;s Bride</title>
+               <title type="alias" subtype="other">Patience, or Bunthorne’s bride</title>
                <author ref="#hsl_person_id_2623">
                   <persName>Sullivan, Arthur</persName>
                </author>
@@ -43999,6 +44061,8 @@
             </bibl>
             <bibl xml:id="hsl_work_id_3949" resp="#awilfing" cert="high">
                <title type="main">Sextett für 2 Violinen, 2 Violen und 2 Celli in C-Dur, op. 140</title>
+               <title type="alias" subtype="original">Sextette, Violine (2), Viola (2), Violoncello (2), op. 140 (C-Dur)</title>
+               <title type="alias" subtype="other">Sextette, Vl 1 2, Va 1 2, Vc 1 2, op. 140; Sextette, Vl 1 2 Va 1 2 Vc 1 2 op. 140</title>
                <author ref="#hsl_person_id_293">
                   <persName>Spohr, Louis</persName>
                </author>
@@ -44133,8 +44197,10 @@
             <bibl xml:id="hsl_work_id_3961" resp="#awilfing" cert="high">
                <title type="main">Te Deum in D-Dur, HWV278</title>
                <title type="alternative">Utrechter Tedeum</title>
+               <title type="alias" subtype="original">Te Deum, HWV 278</title>
                <title type="alias" xml:lang="de">Utrechter Te Deum und Jubilate; Utrechter Te Deum</title>
                <title type="alias" xml:lang="en">Utrecht Te Deum and Jubilate</title>
+               <title type="alias" subtype="other">Te Deum HWV, 278; Utrecht Te Deum; Te Deum für den Frieden von Utrecht; Te Deum zur Feier des Friedens von Utrecht; Für den Frieden von Utrecht; Te Deum HWV 278</title>
                <author ref="#hsl_person_id_108">
                   <persName>Händel, Georg Friedrich</persName>
                </author>
@@ -44640,7 +44706,7 @@
                <title type="main">Suite für Orchester Nr. 5 in c-Moll, op. 135</title>
                <title type="alias" subtype="original">Suiten, Orchester, Nr. 5, op. 135 (c-Moll)</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1155878248</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.5%2C_Op.135_(Lachner%2C_Franz_Paul)</idno>
@@ -45005,7 +45071,7 @@
                <title type="main">Am Tage Aller Seelen, D343 (Chorfassung)</title>
                <title type="alternative">Allerseelen-Litanei; Litaney auf das Fest Aller Seelen; Litanei auf das Fest Aller Seelen</title>
                <title type="alias" subtype="original">Am Tage Aller Seelen</title>
-               <title type="alias" subtype="other">Ruh&amp;#39;n in Frieden alle Seelen; Ruhn in Frieden alle Seelen; Litany for the Feast of All Souls; Litaney auf das Fest Aller Seelen; Am Tage Allerseelen; Litanei auf das Fest Aller Seelen</title>
+               <title type="alias" subtype="other">Ruh&amp;#39;n in Frieden alle Seelen; Ruhn in Frieden alle Seelen; Litany for the Feast of All Souls; Litanei (aller Seelen); Litaney auf das Fest Aller Seelen; Am Tage Allerseelen; Litanei auf das Fest Aller Seelen</title>
                <author ref="#hsl_person_id_121">
                   <persName>Herbeck, Johann von</persName>
                </author>
@@ -49547,7 +49613,7 @@
                <title type="main">Suite für Orchester Nr. 6 in C-Dur, op. 150</title>
                <title type="alias" subtype="original">Suiten, Orchester, Nr. 6, op. 150 (C-Dur)</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1151715182</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Suite_No.6%2C_Op.150_(Lachner%2C_Franz_Paul)</idno>
@@ -52813,7 +52879,7 @@
             </bibl>
             <bibl xml:id="hsl_work_id_4852" resp="#awilfing" cert="high">
                <title type="main">Hoheslied</title>
-               <title type="alternative">Hohenlied</title>
+               <title type="alternative">Hohe Lied; Hohenlied</title>
                <title type="alias" subtype="original">Bibel. Hoheslied</title>
                <title type="alias" xml:lang="de">Hohelied; Hoheslied Salomos; Hohes Lied</title>
                <title type="alias" xml:lang="en">Song of Songs; Song of Solomon; Canticles; Song</title>
@@ -53000,7 +53066,7 @@
                <title type="alias" subtype="original">Requiem</title>
                <title type="alias" xml:lang="en">Rèquiem</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300233787</idno>
                <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q21086153</idno>
@@ -53461,8 +53527,9 @@
             </bibl>
             <bibl xml:id="hsl_work_id_4917" resp="#awilfing" cert="high">
                <title type="main">O ewiges Feuer, o Ursprung der Liebe, BWV34</title>
+               <title type="alias" subtype="original">O ewiges Feuer, o Ursprung der Liebe, BWV 34</title>
                <title type="alias" xml:lang="de">O ewiges Feuer, o Ursprung der Liebe; BWV 34</title>
-               <title type="alias" xml:lang="en">O ewiges Feuer, o Ursprung der Liebe, BWV 34</title>
+               <title type="alias" subtype="other">Kantaten BWV 34; O fire everlasting, o fount of affection; O eternal fire, o source of love; O ewiges Feuer, o Ursprung der Liebe, BWV 34.1</title>
                <author ref="#hsl_person_id_18">
                   <persName>Bach, Johann Sebastian</persName>
                </author>
@@ -53711,7 +53778,7 @@
                   <note type="Werkbezug" target="hsl_work_id_4938">3 Chöre für Männerchor, op. 167</note>
                </noteGrp>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_2230">
                   <persName>Mörike, Eduard</persName>
@@ -53721,7 +53788,7 @@
             <bibl xml:id="hsl_work_id_4938" resp="#awilfing" cert="high">
                <title type="main">3 Chöre für Männerchor, op. 167</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_2230">
                   <persName>Mörike, Eduard</persName>
@@ -53860,6 +53927,8 @@
             <bibl xml:id="hsl_work_id_4950" resp="#awilfing" cert="high">
                <title type="main">Neue Davidsbündlertänze, op. 17</title>
                <title type="alternative">12 Charakterstücke für Klavier</title>
+               <title type="alias" subtype="original">Neue Davidsbündlertänze</title>
+               <title type="alias" subtype="other">Zwölf Charakterstücke für Klavier op. 17</title>
                <author ref="#hsl_person_id_144">
                   <persName>Kirchner, Theodor</persName>
                </author>
@@ -54184,7 +54253,7 @@
             <bibl xml:id="hsl_work_id_4984" resp="#awilfing" cert="high">
                <title type="main">Um Mitternacht</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_2230">
                   <persName>Mörike, Eduard</persName>
@@ -54682,7 +54751,7 @@
                   <note type="Werkbezug" target="hsl_work_id_5063">3 Gesänge für 4 Männerstimmen, op. 64</note>
                </noteGrp>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_2226">
                   <persName>Seidl, Johann Gabriel</persName>
@@ -54691,7 +54760,7 @@
             <bibl xml:id="hsl_work_id_5063" resp="#awilfing" cert="high">
                <title type="main">3 Gesänge für 4 Männerstimmen, op. 64</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
             </bibl>
             <bibl xml:id="hsl_work_id_5064" resp="#awilfing" cert="high">
@@ -56053,7 +56122,7 @@
             <bibl xml:id="hsl_work_id_5271" resp="#awilfing" cert="high">
                <title type="main">Festchor zu Mozart's Säcularfeier, op. 103</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_7522">
                   <persName>Beck, Friedrich</persName>
@@ -59198,6 +59267,8 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_5937" resp="#awilfing" cert="high">
                <title type="main">Quintett für 2 Violinen, Viola und 2 Celli in G-Dur, op. 10</title>
+               <title type="alias" subtype="original">Quintette, Violine (2), Viola, Violoncelle (2), op. 10 (G-Dur)</title>
+               <title type="alias" subtype="other">Quintett für zwei Violinen, Bratsche und zwei Violoncelle, op. 10</title>
                <author ref="#hsl_person_id_56">
                   <persName>Dessoff, Felix Otto</persName>
                </author>
@@ -59386,6 +59457,7 @@ immerwährender Streit</title>
             <bibl xml:id="hsl_work_id_5957" resp="#awilfing" cert="high">
                <title type="main">Idoménée</title>
                <title type="alias" xml:lang="en">Idomenee</title>
+               <title type="alias" subtype="other">Idomeneus</title>
                <author ref="#hsl_person_id_7898">
                   <persName>Campra, André</persName>
                </author>
@@ -59398,8 +59470,10 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_5958" resp="#awilfing" cert="high">
                <title type="main">Konzert für Klavier und Orchester Nr. 2 in c-Moll, op. 56</title>
+               <title type="alias" subtype="original">Konzerte, Klavier, Orchester, Nr. 2, ScharWV 126 (c-Moll)</title>
                <title type="alias" xml:lang="de">2. Klavierkonzert; Klavierkonzert Nr. 2; Klavierkonzert c-Moll; Klavierkonzert in c-Moll</title>
                <title type="alias" xml:lang="en">Piano Concerto No. 2; Piano Concerto in C minor</title>
+               <title type="alias" subtype="other">Konzerte, Kl Orch op. 56</title>
                <author ref="#hsl_person_id_5744">
                   <persName>Scharwenka, Xaver</persName>
                </author>
@@ -59612,6 +59686,7 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_6006" resp="#awilfing" cert="high">
                <title type="main">Introduction et rondo capriccioso für Violine und Orchester, op. 28</title>
+               <title type="alternative">Rondo cappriccioso</title>
                <title type="alias" subtype="original">Introduction et rondo capriccioso</title>
                <title type="alias" xml:lang="en">Introduction and Rondo Capriccioso; Introduction and Rondo Capriccioso in A minor, Op. 28</title>
                <title type="alias" subtype="other">Introduction et rondo capriccioso, Violine, Orchester, op. 28; Introduktion und Rondo capriccioso, Vl Orch op. 28; Introduction et rondo capriccioso, Violine, Orchester, R 188</title>
@@ -59647,6 +59722,8 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_6011" resp="#awilfing" cert="high">
                <title type="main">Thema und Variationen für Klavier in d-Moll, op. 48</title>
+               <title type="alias" subtype="original">Variationen, Klavier, op. 48</title>
+               <title type="alias" subtype="other">Thema u. Variationen (Dm.) f. Pfte</title>
                <author ref="#hsl_person_id_5744">
                   <persName>Scharwenka, Xaver</persName>
                </author>
@@ -64959,6 +65036,7 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_6798" resp="#awilfing" cert="high">
                <title type="main">Therese</title>
+               <title type="alias" subtype="other">Du milchjunger Knabe</title>
                <author ref="#hsl_person_id_2514">
                   <persName>Keller, Gottfried</persName>
                </author>
@@ -68885,7 +68963,7 @@ immerwährender Streit</title>
                <title type="main">Mirjams Siegesgesang, D942 (Bearbeitung für Orchester)</title>
                <title type="alternative">Mirjam's Siegesgesang; Siegesgesang Mirjam's</title>
                <author ref="#hsl_person_id_151">
-                  <persName>Lachner, Franz</persName>
+                  <persName>Lachner, Franz Paul</persName>
                </author>
                <author ref="#hsl_person_id_279">
                   <persName>Schubert, Franz</persName>
@@ -69216,7 +69294,7 @@ immerwährender Streit</title>
                <title type="alias" subtype="original">Ouvertüren, BWV 1066 (C-Dur)</title>
                <title type="alias" xml:lang="de">Ouvertüre in C; Orchestersuite Nr. 1</title>
                <title type="alias" xml:lang="en">Suite No. 1; Orchestral Suite No. 1 in C Major, BWV 1066; Orchestral Suite No. 1</title>
-               <title type="alias" subtype="other">Ouvertüre in C, BWV 1066; Suiten, Orchester, BWV 1066; Suiten, Orch BWV 1066; Ouvertüre C-Dur, BWV 1066; Ouvertüren, BWV 1066; Ouvertüre, Nr. 1</title>
+               <title type="alias" subtype="other">Ouvertüre in C, BWV 1066; Suiten, Orchester, BWV 1066; Ouvertüre C-Dur, BWV 1066; Suiten, Orch BWV 1066; Ouvertüren, BWV 1066; Ouvertüre, Nr. 1</title>
                <author ref="#hsl_person_id_18">
                   <persName>Bach, Johann Sebastian</persName>
                </author>
@@ -69614,27 +69692,6 @@ immerwährender Streit</title>
                <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1573010</idno>
                <idno type="URL" subtype="Digitalisat">https://zeitungen.sub.uni-hamburg.de/recherche?tx_dlf_listview%5Baction%5D=main&amp;tx_dlf_listview%5Bcontroller%5D=ListView&amp;tx_dlf_listview%5Bpage%5D=1&amp;tx_dlf_listview%5Bsearch%5D%5Bcollection%5D=337&amp;cHash=c68531cd012c9e00d117b15fc21b867b</idno>
             </bibl>
-            <bibl xml:id="hsl_work_id_7684" resp="#awilfing" cert="medium">
-               <title type="main">Der Hölle Rache kocht in meinem Herzen</title>
-               <title type="alternative">Arie der Königin der Nacht</title>
-               <title type="alias" subtype="original">Die Zauberflöte. Der Hölle Rache kocht in meinem Herzen</title>
-               <title type="alias" xml:lang="de">Der Hölle Rache</title>
-               <title type="alias" xml:lang="en">Queen of the Night aria; Hölle Rache; Hell&amp;#39;s vengeance boils in my heart</title>
-               <title type="alias" subtype="other">Rachearie; Die Zauberflöte (Der Hölle Rache kocht in meinem Herzen)</title>
-               <noteGrp type="Werkbezug">
-                  <note type="Werkbezug" target="hsl_work_id_350">Die Zauberflöte, KV620</note>
-               </noteGrp>
-               <author ref="#hsl_person_id_189">
-                  <persName>Mozart, Wolfgang Amadeus</persName>
-               </author>
-               <author ref="#hsl_person_id_1981">
-                  <persName>Schikaneder, Emanuel</persName>
-               </author>
-               <name type="character" ref="#hsl_person_id_3309">Königin der Nacht</name>
-               <idno type="URI" subtype="GND">https://d-nb.info/gnd/300112106</idno>
-               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1194515</idno>
-               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Die_Zauberflöte%2C_K.620_(Mozart%2C_Wolfgang_Amadeus)</idno>
-            </bibl>
             <bibl xml:id="hsl_work_id_7685" resp="#awilfing" cert="high">
                <title type="main">Jugendbriefe von Robert Schumann</title>
                <author ref="#hsl_person_id_281">
@@ -69792,7 +69849,6 @@ immerwährender Streit</title>
                <title type="main">Variationen über einen Walzer von Anton Diabelli in c-Moll, D 718 (1821)</title>
                <title type="alternative">Ländler in c-moll</title>
                <title type="alias" subtype="original">Variation über einen Walzer von Anton Diabelli</title>
-               <title type="alias" subtype="other">Variationen, Klavier, D 718 (c-Moll)</title>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/300196504</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Variation_on_a_Waltz_by_Diabelli,_D.718_(Schubert,_Franz)</idno>
             </bibl>
@@ -69998,7 +70054,7 @@ immerwährender Streit</title>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Jota_Aragonesa,_Op.27_(Sarasate,_Pablo_de)</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_7727" resp="#awilfing" cert="high">
-               <title type="main">Mazurka für Violine und Klavier Nr. 1 in G-Dur, op. 26</title>
+               <title type="main">Mazurka für Violine und Orchester Nr. 1 in G-Dur, op. 26</title>
                <title type="alias" subtype="original">Mazurken, Vl Kl, op. 26</title>
                <title type="alias" subtype="other">Mazurken, Vl Kl op. 26</title>
                <author ref="#hsl_person_id_4543">
@@ -70905,6 +70961,7 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_7913" resp="#awilfing" cert="high">
                <title type="main">Kirchliche Fest-Ouvertüre, op. 31</title>
+               <title type="alternative">Kirchliche Festouvertüre</title>
                <title type="alias" subtype="original">Kirchliche Fest-Ouvertüre</title>
                <title type="alias" subtype="other">Church Festival Overture; Ein feste Burg ist unser Gott; Kirchliche Fest-Ouvertüre über den Choral &amp;#34;Ein feste Burg ist unser Gott&amp;#34;; Kirchliche Festouvertüre über den Choral &amp;#34;Ein feste Burg ist unser Gott&amp;#34;; Kirchliche Festouverture über den Choral &amp;#34;Ein feste Burg ist unser Gott&amp;#34;; Ouverture &amp;#34;Ein feste Burg ist unser Gott&amp;#34;; Kirchliche Fest-Ouverture</title>
                <author ref="#hsl_person_id_169">
@@ -71914,9 +71971,12 @@ immerwährender Streit</title>
             <bibl xml:id="hsl_work_id_8019" resp="#awilfing" cert="high">
                <title type="main">E mi lasci così?, op. 71</title>
                <title type="alternative">Tu m'abbandoni ingrato</title>
+               <title type="alias" subtype="original">E mi lasci cosí</title>
+               <title type="alias" subtype="other">Und so schnöde Barbar; Szene und Arie, op. 71; Scena ed Aria per il Soprano coll&amp;#39;accompagnto d&amp;#39;Orchestre; Tu m’abbandoni ingrato; Du weihtest mich, Verräter, dem Schmerz allein</title>
                <author ref="#hsl_person_id_293">
                   <persName>Spohr, Louis</persName>
                </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/138941020X</idno>
             </bibl>
             <bibl xml:id="hsl_work_id_8020" resp="#awilfing" cert="high">
                <title type="main">Infelice, MWV H 5</title>
@@ -72074,7 +72134,6 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_8036" resp="#awilfing" cert="high">
                <title type="main">Dem aufgehenden Vollmonde, op. 3 Nr. 1</title>
-               <title type="alternative">Dem aufgehenden Vollmond</title>
                <title type="alias" subtype="original">Dem aufgehenden Vollmonde</title>
                <title type="alias" xml:lang="de">Lieder, op. 3. Nr. 1</title>
                <title type="alias" subtype="other">Lieder, Mezzosopran, Violine, Klavier, op. 3, Nr. 1; Willst du mich sogleich verlassen?</title>
@@ -72126,6 +72185,7 @@ immerwährender Streit</title>
             </bibl>
             <bibl xml:id="hsl_work_id_8039" resp="#awilfing" cert="high">
                <title type="main">10 Variationen über ein Thema von G. Fr. Händel für Klavier in g-Moll, op. 6</title>
+               <title type="alternative">Zehn Variationen über ein Händel’sches Thema</title>
                <title type="alias" subtype="original">Variationen, Klavier, op. 6</title>
                <title type="alias" subtype="other">Variationen, Kl op. 6; 10 Variationen über ein Thema von Händel op. 6; Händel-Variationen (g-Moll), op. 6</title>
                <author ref="#hsl_person_id_2391">
@@ -72143,10 +72203,6 @@ immerwährender Streit</title>
                </author>
                <idno type="URI" subtype="GND">https://d-nb.info/gnd/1204669775</idno>
                <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/30_Variationen_%C3%BCber_ein_Thema_von_G._Fr._H%C3%A4ndel%2C_Op.5_(Mandyczewski%2C_Eusebius)</idno>
-            </bibl>
-            <bibl xml:id="hsl_work_id_8042" resp="#awilfing" cert="high">
-               <title type="main">Noveletten</title>
-               <title type="alternative">unklarer Bezug</title>
             </bibl>
             <bibl xml:id="hsl_work_id_8043" resp="#awilfing" cert="high">
                <title type="main">Quintett für 2 Violinen, 2 Violen und Cello in F-Dur, op. 4</title>
@@ -72328,6 +72384,80 @@ immerwährender Streit</title>
                <author ref="#hsl_person_id_260">
                   <persName>Heißler, Karl</persName>
                </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8093" resp="#awilfing" cert="high">
+               <title type="main">Chor</title>
+               <title type="alternative">unklarer Bezug</title>
+               <author ref="#hsl_person_id_74">
+                  <persName>Esser, Heinrich</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8094" resp="#awilfing" cert="high">
+               <title type="main">Chor</title>
+               <title type="alternative">unklarer Bezug</title>
+               <author ref="#hsl_person_id_121">
+                  <persName>Herbeck, Johann von</persName>
+               </author>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8095" resp="#awilfing" cert="high">
+               <title type="main">Die durch Blut und Mord erlangte Liebe, oder: Nero, HWV2</title>
+               <title type="alias" xml:lang="de">Nero; Die durch Blut und Mord erlangte Liebe</title>
+               <title type="alias" xml:lang="en">Nero (opera)</title>
+               <author ref="#hsl_person_id_108">
+                  <persName>Händel, Georg Friedrich</persName>
+               </author>
+               <author ref="#hsl_person_id_7948">
+                  <persName>Feustking, Friedrich Christian</persName>
+               </author>
+               <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/wiki/Q1767158</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8096" resp="#awilfing" cert="high">
+               <title type="main">Nerone fatto Cesare</title>
+               <author ref="#hsl_person_id_10279">
+                  <persName>Perti, Giacomo Antonio</persName>
+               </author>
+               <author ref="#hsl_person_id_10520">
+                  <persName>Noris, Matteo</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1073293971</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8097" resp="#awilfing" cert="high">
+               <title type="main">Nerone</title>
+               <title type="alias" subtype="other">Nero</title>
+               <author ref="#hsl_person_id_10280">
+                  <persName>Orlandini, Giuseppe Maria</persName>
+               </author>
+               <author ref="#hsl_person_id_10521">
+                  <persName>Piovene, Agostino</persName>
+               </author>
+               <idno type="URI" subtype="GND">https://d-nb.info/gnd/1044008873</idno>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Nerone_(Orlandini%2C_Giuseppe_Maria)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8098" resp="#awilfing" cert="high">
+               <title type="main">Nerone</title>
+               <author ref="#hsl_person_id_8656">
+                  <persName>Duni, Egidio</persName>
+               </author>
+               <author ref="#hsl_person_id_10522">
+                  <persName>Silvani, Francesco</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://imslp.org/wiki/Nerone_(Duni,_Egidio)</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8099" resp="#awilfing" cert="high">
+               <title type="main">Nero</title>
+               <author ref="#hsl_person_id_848">
+                  <persName>Gutzkow, Karl</persName>
+               </author>
+               <idno type="URL" subtype="Digitalisat">https://gutzkow.de/pages/digitale-gesamtausgabe/dramatische-werke/nero.html</idno>
+            </bibl>
+            <bibl xml:id="hsl_work_id_8100" resp="#awilfing" cert="high">
+               <title type="main">Nero</title>
+               <author ref="#hsl_person_id_9472">
+                  <persName>Wilbrandt, Adolf von</persName>
+               </author>
+               <name type="character" ref="#hsl_person_id_10523">Nero</name>
+               <name type="character" ref="#hsl_person_id_10524">Agrippina</name>
+               <idno type="URL" subtype="Digitalisat">https://www.digitale-sammlungen.de/de/details/bsb11333920</idno>
             </bibl>
       </listBibl>
       </body>
